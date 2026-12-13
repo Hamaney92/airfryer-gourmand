@@ -183,3 +183,10 @@ export function isoDuration(minutes: number) {
 export function totalTime(r: Recipe) {
   return (r.data.prepTime ?? 0) + (r.data.cookTime ?? 0);
 }
+
+export async function getPublishedEditorials() {
+  const now = Date.now();
+  return (await getCollection('editorials'))
+    .filter((entry) => entry.data.pubDate.getTime() <= now)
+    .sort((a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime());
+}

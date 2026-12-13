@@ -1,5 +1,5 @@
 import type { APIRoute } from 'astro';
-import { SITE, getPublishedRecipes, catInfo } from '../lib/site';
+import { SITE, getPublishedRecipes, getPublishedEditorials, catInfo } from '../lib/site';
 
 export const GET: APIRoute = async () => {
   const recipes = await getPublishedRecipes();
@@ -10,7 +10,7 @@ export const GET: APIRoute = async () => {
   const globToPaths = (mods: Record<string, unknown>, base: string) =>
     Object.keys(mods)
       .map((file) => file.split('/').pop()!.replace(/\.astro$/, ''))
-      .filter((slug) => slug !== 'index')
+      .filter((slug) => slug !== 'index' && !slug.startsWith('['))
       .sort()
       .map((slug) => base + slug + '/');
 
@@ -27,6 +27,9 @@ export const GET: APIRoute = async () => {
   // Omettre lastmod lorsqu'aucune date fiable n'est enregistrée pour une page statique.
   const entries: { path: string; lastmod?: string }[] =
     [...new Set(staticPaths)].map((path) => ({ path }));
+  for (const article of await getPublishedEditorials()) {
+    entries.push({ path: '/dossiers/' + article.id + '/' });
+  }
   for (const recipe of recipes) {
     const published = recipe.data.pubDate;
     const updated = recipe.data.updatedDate;

@@ -1,71 +1,28 @@
 ---
-title: "Pilons de poulet au air fryer : croustillants et laqués"
-metaTitle: "Pilon de poulet air fryer : temps de cuisson"
-description: "Le temps de cuisson exact des pilons de poulet au air fryer : 200 °C, 20 à 25 min, peau croustillante et chair juteuse. Marinés ou laqués BBQ, sans four."
+title: "Pilons de poulet à l’air fryer au citron et au paprika"
+metaTitle: "Pilons de poulet air fryer : cuisson et température à cœur"
+description: "Prépare quatre pilons au citron et au paprika. Utilise le repère Moulinex pour un lot comparable et contrôle chaque morceau à cœur."
 category: "Volaille"
-image: "/img/pilon-de-poulet-air-fryer.jpg"
-keyword: "pilon de poulet air fryer"
-rating: 4.9
-reviews: 217
+keyword: "pilons de poulet air fryer"
 prepTime: 10
-cookTime: 22
-servings: 4
+cookTime: 16
+servings: 2
 temp: "200 °C"
-quickAnswer: "Cuis les pilons de poulet au air fryer 20 à 25 min à 200 °C, en les retournant à mi-cuisson, jusqu'à ce que la peau soit dorée et croustillante. Vise 75 °C à cœur. Badigeonne de sauce BBQ ou miel-soja les 5 dernières minutes pour les laquer."
+quickAnswer: "Pour quatre pilons, Moulinex indique 16 min à 200 °C sur Easy Fry Compact. Retourne à mi-cuisson et prolonge au besoin jusqu’à 74 °C à cœur pour chaque morceau."
 ingredients:
-  - "6 à 8 pilons de poulet"
-  - "1 c. à soupe d'huile"
-  - "Paprika, ail en poudre, sel, poivre"
-  - "Optionnel : sauce BBQ, miel-soja ou marinade"
+  - "4 pilons de poulet"
+  - "1 cuillère à soupe d’huile"
+  - "1 cuillère à café de paprika doux"
+  - "1 pincée d’ail en poudre"
+  - "1 demi-citron, sel et poivre"
 steps:
-  - "Sèche les pilons, badigeonne d'huile et masse avec les épices."
-  - "Dispose-les dans le panier, sans trop les superposer."
-  - "Cuis 20 à 25 min à 200 °C, en les retournant à mi-cuisson."
-  - "Optionnel : badigeonne de sauce les 5 dernières minutes pour laquer."
-  - "Vérifie 75 °C à cœur. La chair doit se détacher facilement de l'os."
-tips:
-  - "Sèche bien la peau : c'est l'humidité qui empêche le croustillant."
-  - "Ajoute la sauce sucrée en fin de cuisson : trop tôt, elle brûle."
-  - "Un thermomètre confirme les 75 °C à cœur, gage de sécurité pour la volaille."
-faq:
-  - q: "Combien de temps cuire des pilons de poulet au air fryer ?"
-    a: "20 à 25 minutes à 200 °C, en les retournant à mi-cuisson. Ils sont cuits quand la peau est dorée, la chair se détache de l'os et la température atteint 75 °C à cœur."
-  - q: "Comment rendre les pilons de poulet croustillants au air fryer ?"
-    a: "Séchez bien la peau avant cuisson, badigeonnez d'un peu d'huile, et espacez les pilons dans le panier. La peau croustille naturellement à 200 °C sans bain d'huile."
-  - q: "Comment faire des pilons de poulet laqués (BBQ, miel-soja) au air fryer ?"
-    a: "Cuisez les pilons nature, puis badigeonnez-les de sauce BBQ ou miel-soja les 5 dernières minutes de cuisson. La sauce caramélise en une laque brillante. Ajoutée trop tôt, le sucre brûlerait."
-  - q: "Faut-il retourner les pilons de poulet ?"
-    a: "Oui, une fois à mi-cuisson, pour que la peau dore uniformément sur toutes les faces. Sans cela, le dessous cuit plus vite que le dessus."
-  - q: "Peut-on cuire des pilons de poulet marinés au air fryer ?"
-    a: "Oui : une marinade (soja, miel, ail, épices) de quelques heures parfume la chair. Épongez l'excès de marinade avant cuisson pour que les pilons dorent au lieu de bouillir."
-pubDate: 2099-01-01
+  - "Enrobe les pilons d’huile, de paprika, d’ail, de sel et de poivre. Dispose-les en une couche."
+  - "Pour un lot comparable sur Easy Fry Compact, commence avec le repère de 16 min à 200 °C et retourne à mi-cuisson."
+  - "Vérifie chaque morceau au thermomètre dans la partie la plus épaisse sans toucher l’os. Prolonge jusqu’à atteindre 74 °C à cœur. Nettoie la sonde après contact avec une viande insuffisamment cuite."
+  - "Presse le citron sur les pilons cuits et sers aussitôt."
+pubDate: 2026-12-14
 ---
 
-Les pilons de poulet au air fryer, c'est le plat convivial et économique par excellence : **une peau dorée et croustillante, une chair juteuse qui se détache de l'os**, en une vingtaine de minutes. Nature, marinés ou laqués, ils font toujours l'unanimité.
+Le réglage vient des [pilons tandoori Moulinex sur Easy Fry Compact](https://www.moulinex.fr/recette/detail/PRO/pilons-de-poulet-tandoori/2768497). La taille des pilons, le chargement du panier et le modèle modifient la durée nécessaire. Évite de superposer les morceaux et lave les mains et les ustensiles après avoir manipulé le poulet cru. [Températures sécuritaires de Santé Canada](https://www.canada.ca/fr/sante-canada/services/conseils-generaux-salubrite/temperatures-securitaires-cuisson-interne.html).
 
-Le secret de pilons réussis : une **peau sèche** et la sauce ajoutée **en fin de cuisson**.
-
-## Temps de cuisson
-
-À 200 °C, en retournant à mi-cuisson. Vise 75 °C à cœur.
-
-| Étape | Température | Durée |
-|---|---|---|
-| Cuisson | 200 °C | 18–20 min |
-| Laque (avec sauce) | 200 °C | +5 min |
-
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
-
-## Le piège à éviter : la sauce ajoutée trop tôt
-
-Les sauces à pilons (BBQ, miel-soja, teriyaki) sont **sucrées** : mises dès le départ, elles noircissent et deviennent amères. Cuis d'abord les pilons nature (ou marinés), puis **badigeonne les 5 dernières minutes** pour une laque caramélisée et brillante. Et sèche bien la **peau** avant cuisson : c'est la clé du croustillant.
-
-## Croustillants et juteux
-
-Le pilon a l'avantage de rester **moelleux** même bien cuit, grâce à sa chair proche de l'os. Vise quand même **75 °C à cœur** pour la sécurité (volaille), en vérifiant que la chair se détache facilement. Sur un air fryer Ninja, Moulinex ou Cosori, le réglage reste 200 °C.
-
-## Pour aller plus loin
-
-- avec des [frites maison](/recettes/frites-maison-air-fryer/) et une sauce à tremper ;
-- pour d'autres morceaux, vois les [cuisses](/recettes/cuisse-de-poulet-air-fryer/) et les [ailes de poulet au air fryer](/recettes/ailes-de-poulet-air-fryer/) ;
-- une marinade coréenne (gochujang) pour changer du BBQ.
+Sers avec des [frites maison](/recettes/frites-maison-air-fryer/) ou des [légumes rôtis](/recettes/legumes-rotis-air-fryer/). Pour un autre morceau, retrouve les [cuisses de poulet](/recettes/cuisse-de-poulet-air-fryer/).

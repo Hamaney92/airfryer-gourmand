@@ -1,5 +1,8 @@
 ---
 import Base from '../../layouts/Base.astro';
+import { getPublishedEditorials } from '../../lib/site';
+
+const editorials = await getPublishedEditorials();
 
 const guides = [
   ['accessoires', 'Cadeaux cuisine pour Noël : 8 idées utiles', 'Choisir selon les habitudes, les dimensions et le matériel déjà disponible.', '/guides/cadeaux-cuisine-noel/'],
@@ -40,6 +43,15 @@ const guides = [
           <li><a href="/guides/air-fryer-sante/">Comprendre les recherches sur l’air fryer et la santé</a></li>
         </ul>
       </section>
+
+      {editorials.length > 0 && (
+        <section aria-labelledby="dossiers-pratiques">
+          <h2 class="h2" id="dossiers-pratiques">Dossiers pratiques</h2>
+          <ul>
+            {editorials.map(({ id, data }) => <li><a href={`/dossiers/${id}/`}>{data.title}</a></li>)}
+          </ul>
+        </section>
+      )}
 
       <div class="cards">
         {guides.map(([visual, t, d, url]) => (

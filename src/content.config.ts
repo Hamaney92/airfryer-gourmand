@@ -31,4 +31,13 @@ const recipes = defineCollection({
   }),
 });
 
-export const collections = { recipes };
+const editorials = defineCollection({
+  loader: glob({ pattern: '*.md', base: './src/content/editorials' }),
+  schema: z.object({
+    title: z.string(),
+    description: z.string(),
+    pubDate: z.coerce.date(),
+  }),
+});
+
+export const collections = { recipes, editorials };

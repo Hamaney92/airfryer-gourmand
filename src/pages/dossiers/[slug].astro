@@ -1,0 +1,36 @@
+---
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { getPublishedEditorials, SITE } from '../../lib/site';
+
+export async function getStaticPaths() {
+  return (await getPublishedEditorials()).map((entry) => ({
+    params: { slug: entry.id },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+const { title, description, pubDate } = entry.data;
+const { Content } = await render(entry);
+const path = `/dossiers/${entry.id}/`;
+const datePublished = pubDate.toISOString().slice(0, 10);
+const articleSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: title,
+  description,
+  datePublished,
+  mainEntityOfPage: SITE.url + path,
+  author: { '@type': 'Organization', name: "L’équipe Airfryer Gourmand", url: SITE.url + '/a-propos/' },
+};
+---
+<Base title={title} description={description} path={path} jsonLd={[articleSchema]} pageType="dossier">
+  <div class="wrap">
+    <article class="article">
+      <p><a href="/guides/">Guides et dossiers</a></p>
+      <h1>{title}</h1>
+      <Content />
+    </article>
+  </div>
+</Base>
