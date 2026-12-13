@@ -1,0 +1,33 @@
+---
+import Base from '../../layouts/Base.astro';
+
+const title = 'Mon air fryer ne s’allume pas ou ne chauffe pas';
+const description = 'Écran éteint, programme qui ne démarre pas ou panier qui reste froid : vérifie les réglages et la notice avant de contacter le SAV.';
+---
+
+<Base title={title} description={description} pageType="guide">
+  <div class="wrap">
+    <article class="article">
+      <h1>{title}</h1>
+      <p>Un écran éteint, un cycle qui refuse de démarrer et un panier qui reste froid demandent des vérifications différentes. Repère le symptôme, puis consulte la notice de ta référence.</p>
+      <p><strong>Si le cordon est abîmé, si tu vois des étincelles ou si une odeur de brûlé vient du boîtier, cesse d’utiliser l’appareil et contacte le SAV.</strong></p>
+
+      <h2>L’écran reste éteint</h2>
+      <p>Arrête l’appareil, débranche-le si tu peux le faire sans danger et laisse-le refroidir. Examine ensuite le cordon et la fiche à l’extérieur. S’ils sont intacts, rebranche la fiche à fond dans une prise adaptée à la notice. Si l’écran reste éteint malgré une alimentation fonctionnelle, contacte le SAV.</p>
+
+      <h2>L’écran s’allume mais la cuisson ne démarre pas</h2>
+      <p>Certains appareils empêchent le démarrage quand le panier ou la cuve sont mal positionnés. Remets la cuve en place sans forcer. Sélectionne un mode de cuisson, règle la durée et utilise la commande de démarrage décrite dans la notice.</p>
+
+      <h2>Le cycle démarre mais l’appareil reste froid</h2>
+      <p>Vérifie le mode et la température affichés. Si le défaut persiste avec un programme de cuisson, arrête l’appareil et contacte le SAV. Évite de toucher la résistance pour vérifier la chauffe. Si les aliments ont simplement besoin de plus de temps, vérifie aussi le réglage de température et le chargement du panier.</p>
+
+      <h2>Quoi indiquer au SAV</h2>
+      <p>Relève la référence exacte de l’appareil et note le mode choisi, le réglage et le code d’erreur éventuel. Laisse le boîtier fermé. Si tu découvres l’appareil, consulte le <a href="/guides/utiliser-air-fryer/">guide de prise en main</a>. En cas de fumée, suis les étapes du <a href="/guides/air-fryer-fume/">guide sur la fumée</a>.</p>
+
+      <ul>
+        <li><a href="https://dev.philips.fr/c-t/XC000003728/l-airfryer-philips-ne-fonctionne-pas-ou-ne-s-allume-pas">Aide Philips sur le démarrage et la chauffe</a></li>
+        <li><a href="https://support.electrolux.fr/support-articles/article/problemes-courants-des-friteuses-a-air-chaud-et-leurs-solutions">Dépannage Electrolux pour les friteuses à air chaud</a></li>
+      </ul>
+    </article>
+  </div>
+</Base>

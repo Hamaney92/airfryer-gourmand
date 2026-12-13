@@ -1,0 +1,28 @@
+---
+import Base from '../../layouts/Base.astro';
+
+const title = 'Mon air fryer fait du bruit, que vérifier ?';
+const description = 'Distingue le souffle habituel du ventilateur d’un claquement ou d’une vibration et repère les signes qui justifient un appel au SAV.';
+---
+
+<Base title={title} description={description} pageType="guide">
+  <div class="wrap">
+    <article class="article">
+      <h1>{title}</h1>
+      <p>Un souffle régulier pendant le fonctionnement peut venir du ventilateur. Philips le décrit pour les modèles couverts par sa fiche d’assistance. Compare le son à celui que tu entends d’habitude avec le même programme, puis consulte la notice si ton modèle est différent.</p>
+
+      <h2>Un claquement ou une vibration apparaît</h2>
+      <p>Arrête l’appareil, débranche-le si tu peux le faire sans danger et laisse-le refroidir. Regarde ensuite si le panier et la plaque amovible sont en place selon la notice. Si une pièce accessible semble abîmée ou si le bruit inhabituel persiste, contacte le SAV. Laisse le boîtier fermé.</p>
+
+      <h2>Le bruit s’accompagne d’une odeur électrique</h2>
+      <p>Si tu observes des étincelles ou des traces de surchauffe, ou si une odeur de brûlé vient du boîtier, cesse d’utiliser l’appareil et contacte le SAV. En présence de fumée, consulte les premiers gestes du <a href="/guides/air-fryer-fume/">guide sur la fumée</a>.</p>
+
+      <h2>Ce qu’il faut relever avant de contacter le SAV</h2>
+      <p>Note la référence exacte, le programme et le moment où le bruit est apparu. Indique s’il s’agissait d’un souffle, d’un claquement ou d’une vibration. Si le cycle s’arrête en même temps, appuie-toi aussi sur le <a href="/guides/air-fryer-ne-chauffe-pas/">guide sur le démarrage et la chauffe</a> pour décrire le symptôme.</p>
+
+      <ul>
+        <li><a href="https://www.usa.philips.com/c-t/XC000016471/my-philips-airfryer-makes-a-noise">Aide Philips sur le bruit du ventilateur et les claquements (en anglais)</a></li>
+      </ul>
+    </article>
+  </div>
+</Base>
