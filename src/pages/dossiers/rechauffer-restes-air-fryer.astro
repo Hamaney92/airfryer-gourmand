@@ -36,6 +36,10 @@ const faqSchema = {
 ---
 
 <Base title={title} description={description} pageType="dossier">
+  <Fragment slot="head">
+    <meta name="robots" content="max-image-preview:large" />
+    <meta property="og:image" content={new URL("/img/rechauffer-frites-air-fryer.jpg", Astro.site).href} />
+  </Fragment>
   <script slot="head" type="application/ld+json" set:html={JSON.stringify(articleSchema)} />
   <script slot="head" type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
   <div class="wrap">
