@@ -1,7 +1,7 @@
 ---
 title: "Pommes de terre grenaille à l'air fryer : dorées et fondantes"
 metaTitle: "Pommes de terre grenaille air fryer : temps de cuisson"
-description: "Cuire des pommes de terre grenaille à l'air fryer : temps de cuisson exact, croustillantes dehors et fondantes dedans, sans les éplucher. L'astuce pour une peau dorée et des herbes qui accrochent."
+description: "Fais dorer les grenailles avec leur peau en 18 à 22 min à 200 °C. Secoue le panier à mi-cuisson pour obtenir une peau dorée et un cœur fondant."
 category: "Accompagnement"
 image: "/img/pommes-de-terre-grenaille-air-fryer.jpg"
 keyword: "pommes de terre grenaille air fryer"

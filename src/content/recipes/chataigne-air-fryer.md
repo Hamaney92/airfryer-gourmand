@@ -1,7 +1,7 @@
 ---
 title: "Châtaignes à l'air fryer : cuisson et épluchage facile"
 metaTitle: "Châtaignes air fryer : cuisson à 200 °C et épluchage"
-description: "Châtaignes à l'air fryer : commencez par 12 à 15 min à 200 °C. Incision, trempage, épluchage et conseils pour les marrons surgelés ou déjà cuits."
+description: "Incise les châtaignes fraîches, puis commence par 12 à 15 min à 200 °C. Vérifie que la chair est tendre et épluche les châtaignes encore tièdes."
 category: "Accompagnement"
 image: "/img/chataigne-air-fryer.jpg"
 alt: "Châtaignes grillées à l'air fryer, avec la coque ouverte après incision"

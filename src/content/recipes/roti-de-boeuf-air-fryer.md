@@ -1,7 +1,7 @@
 ---
 title: "Rôti de bœuf au air fryer : rosbif saignant et doré"
 metaTitle: "Rôti de bœuf air fryer : temps de cuisson par poids"
-description: "Le temps de cuisson exact du rôti de bœuf au air fryer : 180 °C, environ 15-20 min par 500 g. Doré dehors, rosé dedans. Températures à cœur saignant à point."
+description: "Retrouve les repères de cuisson du rôti de bœuf selon son poids et les températures à cœur pour choisir entre une viande saignante et à point."
 category: "Viande"
 image: "/img/roti-de-boeuf-air-fryer.jpg"
 keyword: "roti de boeuf air fryer"

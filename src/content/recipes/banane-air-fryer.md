@@ -1,7 +1,7 @@
 ---
 title: "Banane au air fryer : caramélisée en 7 minutes"
 metaTitle: "Banane air fryer : temps de cuisson (caramélisée, rôtie)"
-description: "Le temps de cuisson exact de la banane au air fryer : 180-200 °C, 7 à 10 min, caramélisée et fondante. Le dessert minute sain, sans sucre ajouté."
+description: "Pour des bananes caramélisées, compte 7 min à 200 °C. Pour une texture plus fondante, essaie 8 à 10 min à 180 °C."
 category: "Dessert"
 image: "/img/banane-air-fryer.jpg"
 keyword: "banane air fryer"
