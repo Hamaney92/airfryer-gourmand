@@ -1,7 +1,7 @@
 ---
-title: "Pomme au four au air fryer : fondante et caramélisée"
+title: "Pommes au four au air fryer, fondantes à la cannelle"
 metaTitle: "Pomme au four air fryer : temps de cuisson"
-description: "Le temps de cuisson exact de la pomme au four au air fryer : 170-180 °C, 12 à 18 min. Fondante et caramélisée, farcie de sucre, cannelle et beurre. Dessert minute."
+description: "Des pommes fondantes à la cannelle en 12 à 18 min à 175 °C. Choisis des pommes qui tiennent à la cuisson et garnis-les avant de les cuire."
 category: "Dessert"
 image: "/img/pomme-au-four-air-fryer.jpg"
 keyword: "pomme au four air fryer"

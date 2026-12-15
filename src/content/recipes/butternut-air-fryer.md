@@ -1,7 +1,7 @@
 ---
-title: "Butternut à l'air fryer : fondant et caramélisé"
+title: "Butternut au air fryer en cubes dorés et fondants"
 metaTitle: "Butternut air fryer : temps de cuisson et température"
-description: "Le temps de cuisson exact de la butternut au air fryer : 200 °C, 15 à 20 min, fondante et caramélisée. En cubes, en frites ou rôtie, avec miel et épices."
+description: "Pour des cubes de butternut dorés et fondants, compte 15 à 20 min à 200 °C. Retrouve aussi le repère pour les bâtonnets."
 category: "Legume"
 image: "/img/butternut-air-fryer.jpg"
 keyword: "butternut air fryer"
