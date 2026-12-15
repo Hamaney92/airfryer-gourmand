@@ -1,7 +1,7 @@
 ---
 title: "Réchauffer croissants et pains au chocolat à l’air fryer"
 description: "Rafraîchis le feuilletage du croissant ou du pain au chocolat en surveillant la coloration."
-pubDate: 2026-12-19
+pubDate: 2026-12-15
 ---
 
 Utilise des viennoiseries nature ou au chocolat déjà cuites et correctement conservées. Dispose-les en une couche, avec un peu d’espace autour. Prends un réglage modéré ou le programme de réchauffage recommandé pour ton modèle et contrôle tôt, surtout si les pièces sont petites ou déjà bien dorées.

@@ -1,7 +1,7 @@
 ---
 title: "Trois lunchbox avec une source de protéines à l’air fryer"
 description: "Trois repas à emporter autour du poulet, du tofu ou des falafels, avec une préparation simple."
-pubDate: 2026-12-17
+pubDate: 2026-12-15
 ---
 
 Prépare une boîte à la fois avec une base protéinée, des légumes et un accompagnement. Utilise les quantités de la recette pour dimensionner la portion et ajuste l’accompagnement selon ton appétit.

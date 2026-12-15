@@ -1,7 +1,7 @@
 ---
 title: "Bol de tofu croustillant et légumes à l’air fryer"
 description: "Compose un repas complet avec tofu doré, légumes et féculent en gardant les textures séparées."
-pubDate: 2026-12-20
+pubDate: 2026-12-15
 ---
 
 Pour deux bols, prévois du tofu ferme, des légumes à rôtir et deux portions de boulgour déjà cuit ou préparé à côté. Égoutte et sèche le tofu, coupe-le en cubes réguliers et suis les repères de la [recette tofu à l’air fryer](/recettes/tofu-air-fryer/).

@@ -1,7 +1,7 @@
 ---
 title: "Quel moule choisir pour le Ninja FlexDrawer AF500EU ?"
 description: "Vérifie la référence Ninja et les dimensions utiles avec ou sans séparateur."
-pubDate: 2026-12-18
+pubDate: 2026-12-15
 ---
 
 Relève d’abord **AF500EU** sur l’étiquette. Le tiroir FlexDrawer peut fonctionner avec deux zones ou comme une seule grande zone selon la configuration prévue par Ninja. Mesure la configuration que tu comptes réellement utiliser.

@@ -1,7 +1,7 @@
 ---
 title: "Préparer deux repas avec un air fryer double zone"
 description: "Organise deux plats et deux fins de cuisson avec une méthode adaptable aux modèles double zone."
-pubDate: 2026-12-18
+pubDate: 2026-12-15
 ---
 
 Cuisine deux bases en parallèle quand ton modèle permet des programmes indépendants. Choisis par exemple du [poulet](/recettes/blanc-de-poulet-air-fryer/) pour un repas et des [légumes rôtis](/recettes/legumes-rotis-air-fryer/) pour l’autre. Vérifie que chaque lot tient à plat ou dans la disposition prévue par sa recette.

@@ -1,7 +1,7 @@
 ---
 title: "Chou-fleur surgelé croustillant à l’air fryer"
 description: "Pour 340 g de chou-fleur surgelé nature, compte 12 à 15 min à 190 °C. Découvre quand remuer les fleurettes et comment vérifier la cuisson."
-pubDate: 2026-12-16
+pubDate: 2026-12-15
 ---
 
 Pour 340 g de fleurettes de chou-fleur surgelées nature, compte **12 à 15 min à 190 °C**. Ce repère vient de la [recette de Fork in the Kitchen](https://www.forkinthekitchen.com/air-fryer-frozen-cauliflower/), sans préchauffage. Les consignes du sachet et de ton appareil restent prioritaires.

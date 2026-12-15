@@ -1,7 +1,7 @@
 ---
 title: "Galettes de lentilles à l’air fryer qui tiennent au panier"
 description: "Forme des galettes de lentilles cuites et ajuste la texture avant de lancer une fournée."
-pubDate: 2026-12-20
+pubDate: 2026-12-15
 ---
 
 Pour quatre petites galettes, égoutte environ 240 g de lentilles déjà cuites. Écrase-en une partie à la fourchette avec une cuillère à café de cumin. Incorpore un œuf et deux cuillères à soupe de flocons d’avoine fins. Laisse les flocons s’imbiber quelques minutes, puis vérifie que tu peux former une galette à la main. Ajoute un peu de flocons si le mélange se défait encore.

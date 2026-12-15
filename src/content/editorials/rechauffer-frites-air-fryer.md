@@ -1,7 +1,7 @@
 ---
 title: "Réchauffer des frites à l’air fryer pour les rendre croustillantes"
 description: "Travaille par petites portions et ajuste le réchauffage à l’épaisseur des frites."
-pubDate: 2026-12-19
+pubDate: 2026-12-15
 ---
 
 Prends des frites déjà cuites et correctement conservées. Sépare-les et retire la sauce avant de les étaler dans le panier. Utilise le mode réchauffage si ton modèle le prévoit.

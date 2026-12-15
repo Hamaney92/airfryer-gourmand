@@ -1,7 +1,7 @@
 ---
 title: "Deux menus à préparer et congeler pour deux personnes"
 description: "Prépare des portions doubles et organise le congélateur pour deux repas à réchauffer."
-pubDate: 2026-12-17
+pubDate: 2026-12-15
 ---
 
 Choisis deux bases et prépare quatre portions de chacune. Sers-en deux et range les deux autres par portions après refroidissement rapide. Utilise des contenants prévus pour la congélation et indique le plat et la date.

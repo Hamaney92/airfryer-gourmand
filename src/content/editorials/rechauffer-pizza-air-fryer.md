@@ -1,7 +1,7 @@
 ---
 title: "Réchauffer une pizza à l’air fryer sans ramollir la pâte"
 description: "Réchauffe une ou deux parts selon l’épaisseur de la pâte et de la garniture."
-pubDate: 2026-12-16
+pubDate: 2026-12-15
 ---
 
 Travaille avec des parts cuites qui ont été conservées correctement. Pose une ou deux parts à plat, sans les superposer. Prends le réglage de réchauffage de ta notice et inspecte une première part tôt pour ajuster les suivantes.
