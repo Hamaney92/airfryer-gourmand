@@ -47,6 +47,6 @@ Semoule fine, [ratatouille au air fryer](/recettes/ratatouille-air-fryer/), [lé
 
 ## Pour aller plus loin
 
-- La pièce entière : notre [gigot d'agneau au air fryer](/recettes/gigot-d-agneau-air-fryer/).
+- D'autres idées de viandes : notre [catégorie Viandes au air fryer](/categorie/viandes/).
 - Autre grillade familiale : les [merguez au air fryer](/recettes/merguez-air-fryer/).
 - Tous les réglages sur le [tableau des temps de cuisson](/tableau-temps-cuisson-air-fryer/).
