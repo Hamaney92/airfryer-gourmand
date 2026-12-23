@@ -11,17 +11,17 @@ import ContextualProducts from '../../components/ContextualProducts.astro';
 import { recipeOffers, bookFor } from '../../lib/commerce';
 import { render } from 'astro:content';
 import { SITE, catInfo, isoDuration, totalTime, fmtDate, getPublishedRecipes, pairingCategories, isMinceur } from '../../lib/site';
+import
+RecipeGuideBridge
+from
+'../../components/RecipeGuideBridge.astro';
 
 export async function getStaticPaths() {
   const recipes = await getPublishedRecipes();
   return recipes.map((recipe) => ({
     params: { slug: recipe.id },
     props: { recipe },
-    import
-    RecipeGuideBridge
-    from
-    '../../components/RecipeGuideBridge.astro';
-  }));
+   );
 }
 
 const { recipe } = Astro.props;
