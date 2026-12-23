@@ -21,7 +21,7 @@ export async function getStaticPaths() {
   return recipes.map((recipe) => ({
     params: { slug: recipe.id },
     props: { recipe },
-   );
+   }));
 }
 
 const { recipe } = Astro.props;
