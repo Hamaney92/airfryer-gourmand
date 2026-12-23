@@ -1,0 +1,117 @@
+---
+// Pont recettes -> pages argent : encadré contextuel affiché tôt (avant les ingrédients)
+// uniquement sur les recettes ciblées ci-dessous. Liens internes vers les guides,
+// aucun prix, aucun lien affilié direct.
+const { slug } = Astro.props;
+
+const GUIDES = {
+  xxl: { href: "/guides/air-fryer-xxl-familial/", label: "Voir le guide des air fryers XXL familiaux" },
+  double: { href: "/guides/meilleur-air-fryer-double-panier/", label: "Voir le guide des modèles double panier" },
+  accessoires: { href: "/guides/accessoires-air-fryer/", label: "Voir le guide des accessoires utiles" },
+  meilleur: { href: "/guides/meilleur-air-fryer-2026/", label: "Voir notre comparatif des meilleurs air fryers" },
+};
+
+const BRIDGES = {
+  "filet-mignon-air-fryer": {
+    title: "Un filet mignon entier demande de la place",
+    text: "Pour que l’air chaud circule autour de la pièce et que la cuisson reste régulière, le panier doit être assez grand pour ne pas serrer la viande. Si vous cuisinez souvent des pièces entières pour plusieurs personnes, un modèle familial vaut le coup d’œil.",
+    links: ["xxl", "meilleur"],
+  },
+  "chataignes-air-fryer": {
+    title: "Le petit matériel qui simplifie les châtaignes",
+    text: "Entaillez bien chaque châtaigne avant cuisson, puis secouez le panier à mi-parcours pour une cuisson homogène. Une grille ou un plat adapté à votre modèle peut aussi aider à manipuler les fournées sans vous brûler.",
+    links: ["accessoires", "meilleur"],
+  },
+  "merguez-air-fryer": {
+    title: "Merguez en quantité : pensez double panier",
+    text: "Les merguez rendent du gras et gagnent à cuire sans se chevaucher. Pour une tablée, un double panier permet de cuire les saucisses d’un côté et l’accompagnement de l’autre, sans enchaîner les fournées.",
+    links: ["double", "accessoires"],
+  },
+  "poulet-roti-air-fryer": {
+    title: "Un poulet rôti entier, c’est d’abord une question de volume",
+    text: "La volaille doit tenir dans le panier avec de l’air tout autour pour dorer uniformément. Si votre modèle est juste pour un poulet entier, regardez du côté des grands formats familiaux avant de forcer.",
+    links: ["xxl", "meilleur"],
+  },
+  "butternut-air-fryer": {
+    title: "Butternut en une couche, sinon ça vapeur",
+    text: "Les cubes de butternut caramélisent mieux étalés en une seule couche, sans entassement. Un grand panier ou un plat compatible facilite les grosses fournées et le nettoyage après cuisson.",
+    links: ["xxl", "accessoires"],
+  },
+  "poulet-entier-air-fryer": {
+    title: "Poulet entier : vérifiez la taille de votre panier",
+    text: "Un poulet entier a besoin d’espace au-dessus et sur les côtés pour une peau dorée partout. Les modèles XXL familiaux sont pensés pour ce type de pièce, sans avoir à la découper avant cuisson.",
+    links: ["xxl", "meilleur"],
+  },
+  "briouates-poulet-fromage-air-fryer": {
+    title: "Briouates pour le ftour : anticipez les fournées",
+    text: "Les briouates se cuisent vite mais en petites fournées si le panier est petit. Un double panier permet de lancer une deuxième série pendant que la première repose, pratique quand on reçoit pendant le Ramadan.",
+    links: ["double", "accessoires"],
+  },
+  "kefta-air-fryer": {
+    title: "Kefta en nombre : deux paniers changent la donne",
+    text: "Les boulettes de kefta doivent être espacées pour griller plutôt que mijoter dans leur jus. Avec un double panier, vous cuisez la viande d’un côté et les légumes ou le pain de l’autre, en même temps.",
+    links: ["double", "xxl"],
+  },
+  "maakouda-air-fryer": {
+    title: "Maakouda croustillante : espacez les galettes",
+    text: "Les galettes de maakouda dorent mieux sans se toucher, avec un léger voile d’huile. Pour en préparer pour toute la famille, un double panier ou des accessoires adaptés évitent les fournées interminables.",
+    links: ["double", "accessoires"],
+  },
+};
+
+const bridge = BRIDGES[slug];
+---
+
+{bridge && (
+  <aside class="recipe-guide-bridge" aria-label="Conseil matériel pour cette recette">
+    <p class="recipe-guide-bridge__kicker">Le bon matériel, au bon moment</p>
+    <h2>{bridge.title}</h2>
+    <p>{bridge.text}</p>
+    <p class="recipe-guide-bridge__links">
+      {bridge.links.map((key) => (
+        <a href={GUIDES[key].href}>{GUIDES[key].label} →</a>
+      ))}
+    </p>
+  </aside>
+)}
+
+<style>
+  .recipe-guide-bridge {
+    margin: 1.5rem 0;
+    padding: 1.1rem 1.2rem;
+    background: #fffaf2;
+    border: 1px solid rgba(216, 164, 65, 0.45);
+    border-radius: 18px;
+  }
+  .recipe-guide-bridge__kicker {
+    margin: 0 0 0.35rem;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #8a5a12;
+  }
+  .recipe-guide-bridge h2 {
+    margin: 0 0 0.5rem;
+    font-size: 1.15rem;
+    line-height: 1.3;
+    color: #173e32;
+  }
+  .recipe-guide-bridge p {
+    margin: 0;
+    line-height: 1.6;
+    color: #39423e;
+  }
+  .recipe-guide-bridge__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.2rem;
+    margin-top: 0.7rem;
+  }
+  .recipe-guide-bridge__links a {
+    font-weight: 700;
+    color: #173e32;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+</style>
