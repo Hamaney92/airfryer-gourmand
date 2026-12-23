@@ -17,6 +17,10 @@ export async function getStaticPaths() {
   return recipes.map((recipe) => ({
     params: { slug: recipe.id },
     props: { recipe },
+    import
+    RecipeGuideBridge
+    from
+    '../../components/RecipeGuideBridge.astro';
   }));
 }
 
@@ -171,7 +175,8 @@ const jsonLd = [recipeLd, breadcrumbLd, ...(faqLd ? [faqLd] : [])];
       <a href="#conseils">Conseils et variantes</a>
       <a href="#materiel">Matériel utile (facultatif)</a>
     </nav>
-
+<RecipeGuideBridge
+slug={recipe.id}/>
     {data.image ? (
       <picture>
         <source type="image/webp" srcset={`${webp380} 380w, ${webp760} 760w`} sizes="(max-width: 800px) 100vw, 760px" />
