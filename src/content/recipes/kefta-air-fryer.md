@@ -3,6 +3,7 @@ title: "Kefta à l'air fryer : brochettes marocaines dorées et juteuses"
 metaTitle: "Kefta air fryer : temps de cuisson des brochettes"
 description: "Kefta à l'air fryer : brochettes de bœuf haché aux herbes, 10 à 12 min à 200 °C, 71 °C à cœur. Oignon essoré, repos au frais et astuces pour qu'elle tienne sur le pic."
 category: "Viande"
+image: "/img/kefta-air-fryer.jpg"
 alt: "Brochettes de kefta grillées aux herbes avec tomates et oignon rouge, illustration"
 keyword: "kefta air fryer"
 prepTime: 20
