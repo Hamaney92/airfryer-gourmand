@@ -11,13 +11,17 @@ import ContextualProducts from '../../components/ContextualProducts.astro';
 import { recipeOffers, bookFor } from '../../lib/commerce';
 import { render } from 'astro:content';
 import { SITE, catInfo, isoDuration, totalTime, fmtDate, getPublishedRecipes, pairingCategories, isMinceur } from '../../lib/site';
+import
+RecipeGuideBridge
+from
+'../../components/RecipeGuideBridge.astro';
 
 export async function getStaticPaths() {
   const recipes = await getPublishedRecipes();
   return recipes.map((recipe) => ({
     params: { slug: recipe.id },
     props: { recipe },
-  }));
+   }));
 }
 
 const { recipe } = Astro.props;
@@ -171,7 +175,8 @@ const jsonLd = [recipeLd, breadcrumbLd, ...(faqLd ? [faqLd] : [])];
       <a href="#conseils">Conseils et variantes</a>
       <a href="#materiel">Matériel utile (facultatif)</a>
     </nav>
-
+<RecipeGuideBridge
+slug={recipe.id}/>
     {data.image ? (
       <picture>
         <source type="image/webp" srcset={`${webp380} 380w, ${webp760} 760w`} sizes="(max-width: 800px) 100vw, 760px" />
