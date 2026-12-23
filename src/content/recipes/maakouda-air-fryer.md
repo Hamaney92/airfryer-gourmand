@@ -3,7 +3,7 @@ title: "Maakouda à l'air fryer : galettes de pommes de terre dorées sans fritu
 metaTitle: "Maakouda air fryer : temps de cuisson"
 description: "Maakouda à l'air fryer : galettes marocaines de pommes de terre aux herbes, 12 à 15 min à 200 °C. Pâte asséchée, repos au frais, voile de farine pour une croûte dorée."
 category: "Accompagnement"
-image: "/img/maakouda-air-fryer.jpg"
+image: "/img/maakouda-air-fryer-v2.jpg"
 alt: "Galettes de maakouda dorées aux herbes avec sauce tomate épicée, illustration"
 keyword: "maakouda air fryer"
 prepTime: 20

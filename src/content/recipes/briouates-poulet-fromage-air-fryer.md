@@ -3,7 +3,7 @@ title: "Briouates poulet-fromage à l'air fryer : croustillantes, fraîches ou c
 metaTitle: "Briouates poulet-fromage air fryer : temps de cuisson"
 description: "Briouates poulet-fromage à l'air fryer : 12 à 15 min à 180 °C, 15 à 18 min si congelées. Farce sèche, pliage triangle, congélation à l'avance pour le ftour du Ramadan."
 category: "Apéro"
-image: "/img/briouates-poulet-fromage-air-fryer.jpg"
+image: "/img/briouates-poulet-fromage-air-fryer-v2.jpg"
 alt: "Briouates triangulaires dorées au poulet et fromage fondu, illustration"
 keyword: "briouates poulet fromage air fryer"
 prepTime: 25
