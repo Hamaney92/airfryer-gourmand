@@ -7,6 +7,7 @@ keyword: "brioche air fryer"
 prepTime: 10
 cookTime: 16
 servings: 6
+image: "/img/brioche-air-fryer.jpg"
 temp: "160 °C"
 quickAnswer: "Façonne des petites brioches, laisse-les lever selon les instructions de la pâte et espace-les. Une recette publiée sur Moulinex utilise 16 min à 160 °C pour des pièces individuelles."
 ingredients:
