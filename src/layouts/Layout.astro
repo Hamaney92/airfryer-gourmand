@@ -1,6 +1,6 @@
 ---
 import '../styles/global.css';
-import { primaryNavigation } from '../lib/primary-navigation.mjs';
+import SiteHeader from '../components/SiteHeader.astro';
 import NewYear from '../components/NewYear.astro';
 import ChristmasTheme from '../components/ChristmasTheme.astro';
 import Brand from '../components/Brand.astro';
@@ -48,7 +48,7 @@ const year = new Date().getFullYear();
     <ChristmasTheme head />
     <AdSenseVerification />
     <meta name="p:domain_verify" content="4b6b768b180fee1a16cbfade5fb7549f" />
-    <link rel="icon" href="/img/brand/afg-sourire-icon.png" type="image/png" sizes="64x64" />
+    <link rel="icon" href="/img/brand/airfryer-gourmand.svg" type="image/svg+xml" sizes="any" />
     <link rel="apple-touch-icon" href="/img/brand/afg-sourire-touch.png" sizes="180x180" />
     <!-- Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-J24QNEE9GV" is:inline></script>
@@ -90,20 +90,7 @@ const year = new Date().getFullYear();
       <nav aria-label="Le site"><a href="/a-propos/">À propos</a><a href="#dernieres-recettes">Nouveautés</a></nav>
     </div>
   </div>}
-  <header>
-      <div class="wrap bar">
-        <Brand />
-        <nav class="cats" id="primary-navigation" aria-label="Navigation principale">
- {primaryNavigation.map(([label, href]) => <a href={href} aria-current={Astro.url.pathname === href ? 'page' : undefined} data-book-entry={href === '/livre/' ? '' : undefined} data-placement={href === '/livre/' ? 'header' : undefined} data-page-type={href === '/livre/' ? pageType : undefined}>{label}</a>)}
- </nav>
-        <button class="icobtn mobile-menu-trigger" type="button" aria-label="Ouvrir le menu" aria-controls="primary-navigation" aria-expanded="false">
-          <span></span><span></span><span></span>
-        </button>
-      <a class="ag-find" href={pageType === 'homepage' ? '#meal-query' : '/recherche/'} aria-label="Rechercher une recette">
-        <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15.2 15.2 6 6"/></svg>
-      </a>
-      </div>
-    </header>
+  <SiteHeader pageType={pageType} />
     {!noindex && <NewYear />}
 
     {!noindex && pageType !== 'homepage' && <NewsletterBanner pageType={pageType} />}
