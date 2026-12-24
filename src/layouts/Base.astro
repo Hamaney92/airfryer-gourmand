@@ -52,12 +52,6 @@ const canonical = new URL(Astro.url.pathname, Astro.site).href;
 </head>
 <body data-page-type={pageType}>
   <a class="skip-link" href="#main-content">Aller au contenu</a>
-  {pageType === 'homepage' && <div class="ag-edition">
-    <div class="wrap">
-      <a href="/newsletter/">Recevoir les recettes de la semaine <span aria-hidden="true">→</span></a>
-      <nav aria-label="Le site"><a href="/a-propos/">À propos</a><a href="#dernieres-recettes">Nouveautés</a></nav>
-    </div>
-  </div>}
   <SiteHeader pageType={pageType} />
   <NewYear />
   <BooksBanner pageType={pageType} />

@@ -84,13 +84,7 @@ const year = new Date().getFullYear();
 </head>
   <body data-page-type={pageType}>
     <a class="skip-link" href="#main-content">Aller au contenu</a>
-    {pageType === 'homepage' && <div class="ag-edition">
-    <div class="wrap">
-      <a href="/newsletter/">Recevoir les recettes de la semaine <span aria-hidden="true">→</span></a>
-      <nav aria-label="Le site"><a href="/a-propos/">À propos</a><a href="#dernieres-recettes">Nouveautés</a></nav>
-    </div>
-  </div>}
-  <SiteHeader pageType={pageType} />
+    <SiteHeader pageType={pageType} />
     {!noindex && <NewYear />}
 
     {!noindex && pageType !== 'homepage' && pageType !== 'recipe' && <NewsletterBanner pageType={pageType} />}

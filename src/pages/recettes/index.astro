@@ -71,6 +71,11 @@ const itemListLd = {
     const duration = form.elements.namedItem('duration') as HTMLSelectElement;
     const portions = form.elements.namedItem('portions') as HTMLSelectElement;
     query.value = new URLSearchParams(location.search).get('q') || '';
+    try {
+      const term = sessionStorage.getItem('ag-catalog');
+      sessionStorage.removeItem('ag-catalog');
+      if(term && !location.search) query.value=term;
+    } catch {}
     const update = () => {
       let count = 0;
       for (const item of results) {

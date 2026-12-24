@@ -40,4 +40,13 @@ const isRecipe = pageType === 'recipe';
     .newsletter-microcopy{grid-column:1/-1;grid-row:3;font-size:.75rem}
     .recipe-banner-action noscript{grid-column:1/-1;grid-row:4;max-width:none}
   }
+
+  :global(body[data-page-type="homepage"]) .newsletter-banner{--brand-d:#ffdf20;--muted:#e3e3e3;--ink:white;background:#242424;color:white;border:0}
+  :global(body[data-page-type="homepage"]) .newsletter-banner-inner{display:flex;justify-content:center;padding-block:24px;gap:24px}
+  :global(body[data-page-type="homepage"]) .newsletter-kicker{font:900 clamp(1.35rem,2vw,1.8rem) system-ui;text-transform:none;letter-spacing:-.035em;color:white}
+  :global(body[data-page-type="homepage"]) .newsletter-banner-cta{background:#ffdf20;color:#222;border-radius:0;box-shadow:none}
+  :global(body[data-page-type="homepage"]) .newsletter-banner-cta:hover{background:#ffc629}
+  @media(max-width:780px){
+    :global(body[data-page-type="homepage"]) .newsletter-banner-inner{flex-direction:column;text-align:center;gap:10px}
+  }
 </style>
