@@ -50,9 +50,9 @@ La kefta marocaine — bœuf haché, oignon, persil, coriandre, cumin et paprika
 
 Ne serrez pas les brochettes : laissez au moins 1 cm entre elles, quitte à cuire en deux fournées. Entassées, elles cuisent à la vapeur et restent grises.
 
-## Les deux gestes qui changent tout
+## Les deux gestes qui font tenir la kefta
 
-D'abord **essorer l'oignon râpé** dans un linge, en pressant fort : c'est ce qui distingue une kefta qui tient d'une kefta qui s'effondre. Ensuite **malaxer à la main**, juste assez pour répartir les épices — trop malaxée, la viande devient compacte et caoutchouteuse. Enfin **reposer 30 minutes au frais** : le gras se raffermit, la préparation se lie, et le façonnage devient facile. Vous pouvez même préparer la viande la veille, elle n'en sera que meilleure.
+D'abord **essorer l'oignon râpé** dans un linge, en pressant fort : son jus empêche la kefta de tenir et de griller. Ensuite **malaxer à la main**, juste assez pour répartir les épices — trop malaxée, la viande devient compacte et caoutchouteuse. Enfin **reposer 30 minutes au frais** : le gras se raffermit, la préparation se lie, et le façonnage devient facile. Vous pouvez même préparer la viande la veille, elle n'en sera que meilleure.
 
 ## Former les brochettes
 
