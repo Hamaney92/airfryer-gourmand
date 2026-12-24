@@ -1,5 +1,6 @@
 ---
 import '../styles/christmas.css';
+import NewYear from './NewYear.astro';
 interface Props { head?: boolean }
 const { head = false } = Astro.props;
 ---
@@ -7,14 +8,33 @@ const { head = false } = Astro.props;
   <script is:inline>
     // Browser dates also retire the theme on already deployed static pages.
     (() => {
-      const dateParts = new Intl.DateTimeFormat('en', {
-        timeZone: 'Europe/Paris', year: 'numeric', month: '2-digit', day: '2-digit',
-      }).formatToParts(new Date());
-      const part = (name) => dateParts.find(item => item.type === name)?.value;
-      const today = `${part('year')}-${part('month')}-${part('day')}`;
-      if (today >= '2026-10-28' && today < '2027-01-06') {
-        document.documentElement.dataset.season = 'christmas';
+      const root = document.documentElement;
+      // Paris is on CET for all three winter transitions.
+      const transitions = [
+        Date.parse('2026-10-28T00:00:00+01:00'),
+        Date.parse('2026-12-26T00:00:00+01:00'),
+        Date.parse('2027-01-01T00:00:00+01:00'),
+        Date.parse('2027-01-06T00:00:00+01:00'),
+      ];
+      let timer;
+      function updateSeason() {
+        clearTimeout(timer);
+        const now = Date.now();
+        const [start, party, january, end] = transitions;
+        const previous = root.dataset.season;
+        if (now >= start && now < end) {
+          root.dataset.season = now < party ? 'christmas' : 'newyear';
+        } else {
+          delete root.dataset.season;
+        }
+        root.toggleAttribute('data-january', now >= january && now < end);
+        if (previous !== root.dataset.season) document.dispatchEvent(new Event('seasonchange'));
+        const next = transitions.find(time => time > now);
+        if (next) timer = setTimeout(updateSeason, Math.min(next - now, 2147483647));
       }
+      updateSeason();
+      document.addEventListener('visibilitychange', updateSeason);
+      window.addEventListener('pageshow', updateSeason);
     })();
   </script>
 ) : (
@@ -110,6 +130,7 @@ const { head = false } = Astro.props;
         }
       }
       renderSnow();
+      document.addEventListener('seasonchange', renderSnow);
       reducedMotion.addEventListener('change', renderSnow);
       toggle?.addEventListener('click', () => {
         choice = root.dataset.snow === 'on' ? 'off' : 'on';

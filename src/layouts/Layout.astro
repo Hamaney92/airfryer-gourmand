@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import { primaryNavigation } from '../lib/primary-navigation.mjs';
+import NewYear from '../components/NewYear.astro';
 import ChristmasTheme from '../components/ChristmasTheme.astro';
 import Brand from '../components/Brand.astro';
 import AdSenseVerification from '../components/AdSenseVerification.astro';
@@ -94,6 +95,7 @@ const year = new Date().getFullYear();
         </button>
       </div>
     </header>
+    {!noindex && <NewYear />}
 
     {!noindex && pageType !== 'homepage' && <NewsletterBanner pageType={pageType} />}
     {!noindex && pageType !== 'homepage' && <ChristmasTheme />}

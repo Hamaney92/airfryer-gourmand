@@ -1,0 +1,56 @@
+<aside class="reveillon" aria-label="Nouvel an 2027">
+  <div class="wrap soiree">
+    <div class="millesime" aria-hidden="true">
+      {['2','0','2','7'].map((digit,i) => <span style={`--i:${i}`}>{digit}</span>)}
+      {[0,1].map(side => <svg class:list={['spark',{right:side}]} viewBox="-50 -50 100 100">
+        {Array.from({length:16},(_,i) => <g transform={`rotate(${i*22.5})`}>
+          <path d={i%2?'M0 10V25':'M0 15V37'} stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          <circle cy={i%2?32:44} r="1.8" fill="currentColor"/>
+        </g>)}
+      </svg>)}
+    </div>
+    <p><span class="avant">Cap sur 2027 !</span><span class="apres">Bonne année 2027 !</span></p>
+    <nav aria-label="Recettes du Nouvel An">
+      <a href="/categorie/apero/">Apéritif</a>
+      <a href="/categorie/desserts/">Desserts</a>
+    </nav>
+  </div>
+</aside>
+<style>
+  .reveillon,.apres{display:none}
+  @media screen {
+    :global(html[data-season="newyear"]) .reveillon{display:block;color:#fffaed;background:radial-gradient(ellipse at 18% 120%,#246354,transparent 52%),linear-gradient(112deg,#0d3036,#101e34);border-block:1px solid #d5b474;overflow:hidden}
+    :global(html[data-season="newyear"]) body>header{border-bottom:0}
+    :global(html[data-january]) .avant{display:none}
+    :global(html[data-january]) .apres{display:inline}
+  }
+  .soiree,nav,.millesime{display:flex;align-items:center;justify-content:center}
+  .soiree{gap:clamp(24px,5vw,86px);padding-block:15px}
+  .millesime{position:relative;perspective:400px;padding-inline:48px}
+  .millesime span{font:bold 58px/1 Georgia,serif;letter-spacing:-.04em;color:#ffe599;background:linear-gradient(#fffbe1 15%,#f0b44e 48%,#fff5b8 65%,#eab459);background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 1px #b27730) drop-shadow(0 2px #845329) drop-shadow(0 4px 3px #001c23)}
+  .spark{position:absolute;width:52px;color:#ffdb8d;left:-9px;top:-6px}
+  .spark.right{left:auto;right:-3px;top:15px;width:40px;color:#98e6ce}
+  p{margin:0;color:inherit;font:italic 32px/1.1 Georgia,serif}
+  nav{gap:9px}
+  a{font:600 15px/1.2 system-ui;text-decoration:none;padding:12px 19px;border:1px solid #d8bd80;color:#fff4d8;border-radius:32px}
+  a:first-child,a:hover{background:#ffe5a0;color:#122b30}
+  a:focus-visible{outline:3px solid white;outline-offset:3px}
+  @media(prefers-reduced-motion:no-preference){
+    .millesime span{animation:roll .85s cubic-bezier(.2,.8,.25,1.2) calc(var(--i)*.11s) backwards}
+    .spark{animation:burst 1.65s ease-out .4s backwards}
+    .spark.right{animation-delay:.9s}
+  }
+  @keyframes roll{from{transform:translateY(12px) rotateX(-85deg);opacity:0}}
+  @keyframes burst{from{transform:scale(.08) rotate(-25deg);opacity:0}50%{transform:scale(1.13);opacity:1}}
+  @media(max-width:850px){
+    .soiree{flex-wrap:wrap;gap:12px 24px;padding-block:12px}
+    .millesime{padding-inline:29px}
+    .millesime span{font-size:38px}
+    .spark{width:34px}.spark.right{width:28px;right:-4px}
+    p{font-size:22px}
+    nav{flex-basis:100%}
+    a{padding:12px 22px}
+  }
+  @media(max-width:420px){.soiree{column-gap:12px}p{font-size:19px}.millesime span{font-size:32px}}
+  @media(forced-colors:active){.millesime span{-webkit-text-fill-color:currentColor;filter:none}}
+</style>

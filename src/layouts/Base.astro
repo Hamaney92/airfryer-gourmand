@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import { primaryNavigation } from '../lib/primary-navigation.mjs';
+import NewYear from '../components/NewYear.astro';
 import ChristmasTheme from '../components/ChristmasTheme.astro';
 import Brand from '../components/Brand.astro';
 import AdSenseVerification from '../components/AdSenseVerification.astro';
@@ -62,6 +63,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site).href;
       </button>
     </div>
   </header>
+  <NewYear />
   <BooksBanner pageType={pageType} />
   <NewsletterBanner pageType={pageType} />
   <ChristmasTheme />
