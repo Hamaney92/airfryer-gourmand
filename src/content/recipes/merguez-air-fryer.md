@@ -39,7 +39,7 @@ faq:
     a: "Oui, directement : 16 à 18 minutes à 180 °C, retournez à mi-cuisson, jusqu'à 71 °C à cœur."
   - q: "Avec quoi servir les merguez à l'air fryer ?"
     a: "Semoule, frites maison, légumes grillés, ou en sandwich avec oignons confits et sauce harissa."
-pubDate: 2026-06-22
+pubDate: 2026-07-17
 updatedDate: 2026-12-24
 ---
 
