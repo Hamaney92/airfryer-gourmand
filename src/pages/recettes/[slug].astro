@@ -73,7 +73,7 @@ const sameCat = autres.filter((r) => r.data.category === data.category && !dejaV
 const others = autres.filter((r) => r.data.category !== data.category && !dejaVus.has(r.id));
 const related = [...sameCat, ...others].slice(0, 4);
 
-const imageUrl = data.image ? new URL(data.image, SITE.url).href : undefined;
+const imageUrl = data.image ? new URL(data.image, SITE.url).href : new  URL('/img/air-fryer-appareil.jpg',SITE.url).href;
 
 // Versions WebP optimisées (générées dans /img/w/) : <nom>-380.webp et <nom>-760.webp.
 // On garde le JPG original en fallback + pour og:image / JSON-LD.
