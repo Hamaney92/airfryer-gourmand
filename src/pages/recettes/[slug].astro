@@ -72,6 +72,9 @@ const dejaVus = new Set(pairingRecipes.map((r) => r.id));
 const sameCat = autres.filter((r) => r.data.category === data.category && !dejaVus.has(r.id));
 const others = autres.filter((r) => r.data.category !== data.category && !dejaVus.has(r.id));
 const related = [...sameCat, ...others].slice(0, 4);
+//Merguez:suggestionssansporcnialcool.
+if(recipe.id==='merguez-air-fryer')related.splice(0,related.length,...autres.filter((r)=>['kefta-air-fryer','poulet-chermoula-air-fryer','maakouda-air-fryer'].includes(r.id)));
+
 
 const imageUrl = data.image ? new URL(data.image, SITE.url).href : new  URL('/img/air-fryer-appareil.jpg',SITE.url).href;
 
