@@ -7,6 +7,7 @@ keyword: "crepes air fryer"
 prepTime: 5
 cookTime: 5
 servings: 4
+image: "/img/crepes-air-fryer.jpg"
 temp: "160 °C"
 alt: "Crêpes garnies réchauffées au air fryer"
 quickAnswer: "Ne verse pas de pâte à crêpes liquide dans le air fryer : elle ne prendra pas comme en poêle. En revanche, réchauffe des crêpes déjà cuites 3 à 5 min à 160 °C, pliées et garnies, couvertes d'aluminium pour garder le moelleux."

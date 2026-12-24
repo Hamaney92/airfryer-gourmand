@@ -7,6 +7,7 @@ keyword: "riz air fryer"
 prepTime: 5
 cookTime: 8
 servings: 2
+image: "/img/riz-air-fryer.jpg"
 temp: "160 °C"
 alt: "Riz réchauffé au air fryer dans un plat adapté"
 quickAnswer: "Le air fryer réchauffe très bien du riz déjà cuit : 5 à 8 min à 160 °C dans un plat adapté, couvert d'aluminium, avec une cuillère d'eau. Cuire du riz cru de zéro y est en revanche peu pratique : l'eau s'évapore et la cuisson est inégale."

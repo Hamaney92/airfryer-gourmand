@@ -7,6 +7,7 @@ keyword: "pilons de poulet air fryer"
 prepTime: 10
 cookTime: 16
 servings: 2
+image: "/img/pilon-de-poulet-air-fryer.jpg"
 temp: "200 °C"
 quickAnswer: "Pour quatre pilons, Moulinex indique 16 min à 200 °C sur Easy Fry Compact. Retourne à mi-cuisson et prolonge au besoin jusqu’à 74 °C à cœur pour chaque morceau."
 ingredients:

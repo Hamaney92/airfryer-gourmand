@@ -7,6 +7,7 @@ keyword: "cotes d'agneau air fryer"
 prepTime: 10
 cookTime: 10
 servings: 4
+image: "/img/cotes-d-agneau-air-fryer.jpg"
 temp: "200 °C"
 alt: "Côtes d'agneau dorées cuites au air fryer"
 quickAnswer: "Cuis des côtes d'agneau de 2 cm d'épaisseur 8 à 10 min à 200 °C en les retournant à mi-cuisson, puis laisse-les reposer 5 min. Vise environ 55-60 °C à cœur pour une cuisson rosée, 63 °C et plus pour à point."
