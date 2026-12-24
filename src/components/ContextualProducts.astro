@@ -18,7 +18,7 @@ const newVisuals: Partial<Record<string, ProductVisual>> = {
 {offers.length > 0 && <aside id="materiel" class="context-products" aria-labelledby="context-products-title">
   <p class="eyebrow">Sélection de matériel · liens affiliés</p>
   <h2 id="context-products-title">{pageType === 'recipe' ? 'Matériel pour cette recette' : 'Matériel utile pour aller plus loin'}</h2>
-  <p class="intro">Si tu es déjà équipé, utilise ton matériel. Nos liens Amazon peuvent nous rapporter une commission, sans surcoût pour toi.</p>
+  <p class="intro">Si vous êtes déjà équipé, utilisez votre matériel. Nos liens Amazon peuvent nous rapporter une commission, sans surcoût pour vous</<p>
   <div class="products-grid">{offers.map((offer, index) => {
     const visual = newVisuals[offer.id];
     const illustration = offer.product ? undefined : illustrations[offer.id];
