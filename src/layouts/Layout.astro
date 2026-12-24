@@ -93,7 +93,7 @@ const year = new Date().getFullYear();
   <SiteHeader pageType={pageType} />
     {!noindex && <NewYear />}
 
-    {!noindex && pageType !== 'homepage' && <NewsletterBanner pageType={pageType} />}
+    {!noindex && pageType !== 'homepage' && pageType !== 'recipe' && <NewsletterBanner pageType={pageType} />}
     {!noindex && pageType !== 'homepage' && <ChristmasTheme />}
     <main id="main-content" tabindex="-1">
       <slot />

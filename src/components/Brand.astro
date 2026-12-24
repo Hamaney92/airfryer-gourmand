@@ -3,30 +3,11 @@ interface Props { inverse?: boolean }
 const { inverse = false } = Astro.props;
 ---
 <a href="/" class:list={['logo', 'ag-brand', { 'ag-inverse': inverse }]} aria-label="Airfryer Gourmand — accueil">
-  <span class="ag-mascot" aria-hidden="true"><img src="/img/brand/airfryer-gourmand.svg" width="64" height="64" alt="" /></span>
-  <span class="ag-wordmark" aria-hidden="true">Airfryer <span>Gourmand</span></span>
+  <span class="ag-mascot"><img src="/img/brand/signature.svg" width="421" height="81" alt="Airfryer Gourmand" /></span>
 </a>
 <style>
-  .ag-brand { display:inline-flex; align-items:center; gap:.28rem; flex-shrink:0; line-height:1; color:#214739 }
-  .ag-brand.ag-inverse { color:#fffbf2 }
-  .ag-mascot { position:relative; display:block; width:62px }
-  .ag-mascot img { display:block; width:100%; height:auto }
-  .ag-wordmark { font:900 2.1rem/.9 "Arial Black",system-ui,sans-serif; letter-spacing:-.065em }
-  .ag-wordmark span { display:block;color:#a4412d;font:bold italic .78em/.97 Georgia,serif;letter-spacing:-.05em;transform:rotate(-3deg);transform-origin:left center }
-  .ag-inverse .ag-wordmark span { color:#ffc988 }
-  :global(html[data-season="christmas"]) .ag-brand:not(.ag-inverse) .ag-mascot::after {
-    content:"";
-    position:absolute;
-    top:-4px;
-    left:0;
-    width:27px;
-    height:21px;
-    background:url('/img/seasonal/logo-santa-hat.svg') center/contain no-repeat;
-    transform:rotate(-12deg);
-    pointer-events:none;
-  }
-  @media(max-width:640px) {
-    .ag-mascot { width:49px }
-    .ag-wordmark { font-size:1.65rem }
-  }
+  .ag-brand{display:block;flex:none;width:min(322px,calc(100vw - 130px));max-width:100%}
+  .ag-mascot,.ag-mascot img{display:block;width:100%;height:auto}
+  .ag-inverse{background:white;padding:5px 12px;border-radius:4px}
+  @media(min-width:1101px) and (max-width:1240px){.ag-brand{width:242px}}
 </style>

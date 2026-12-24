@@ -247,10 +247,10 @@ const jsonLd = {
   .home-categories .h2,#dernieres-recettes{font:900 clamp(1.52rem,3vw,2.4rem)/1.12 system-ui,sans-serif;letter-spacing:-.045em;color:#142f29}
   .home-categories .seeall{color:#174b38;border-bottom:3px solid #ffcf61}
   .home-categories .cattiles{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
-  .home-categories .tile{position:relative;isolation:isolate;border:0;border-radius:8px;background:#11332b;color:white;text-align:left;overflow:hidden}
+  .home-categories .tile{position:relative;isolation:isolate;border:0;border-radius:2px;background:#242424;color:white;text-align:left;overflow:hidden}
   .home-categories .tile img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
-  .home-categories .tile p{position:absolute;inset:auto 0 0;padding:52px 13px 15px;background:linear-gradient(transparent,rgba(8,27,22,.86) 63%,#081e18);font:850 clamp(1rem,1.67vw,1.28rem)/1.2 system-ui,sans-serif;letter-spacing:-.025em}
-  .home-categories .tile span{display:block;margin-top:4px;font:650 .8rem/1.2 system-ui,sans-serif;color:#ffda80;letter-spacing:0}
+  .home-categories .tile p{position:absolute;inset:auto auto 0 0;padding:6px 10px;background:#242424;font:850 clamp(1rem,1.67vw,1.28rem)/1.2 system-ui,sans-serif;letter-spacing:-.025em}
+  .home-categories .tile span{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;font:650 .8rem/1.2 system-ui,sans-serif;color:#ffda80;letter-spacing:0}
   .home-categories .tile:hover p{text-decoration:underline;text-underline-offset:3px}
   @media(prefers-reduced-motion:no-preference){.tile img{transition:transform .28s ease}.tile:hover img{transform:scale(1.055)}}
   @media(max-width:860px){
@@ -259,12 +259,12 @@ const jsonLd = {
     .home-categories .cattiles{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
     .home-categories .tile img{aspect-ratio:5/4}
   }
-  @media(max-width:540px){
+  @media(max-width:700px){
     .home-categories{padding:20px 0 24px}
     .home-categories .row{margin-bottom:15px}
     .home-categories .cattiles{grid-template-columns:repeat(2,minmax(0,1fr))}
     .home-categories .tile img{aspect-ratio:1.04}
-    .home-categories .tile p{padding:42px 12px 12px;font-size:1.12rem}
+    .home-categories .tile p{padding:6px 10px;font-size:1rem}
     .home-categories .seeall{font-size:.8rem}
   }
   @media(max-width:370px){.home-categories .h2{font-size:1.25rem}}

@@ -1,4 +1,5 @@
 ---
+import NewsletterBanner from '../../components/NewsletterBanner.astro';
 import Layout from '../../layouts/Layout.astro';
 import RecipeCard from '../../components/RecipeCard.astro';
 import SaveRecipe from '../../components/SaveRecipe.astro';
@@ -149,28 +150,41 @@ const jsonLd = [recipeLd, breadcrumbLd, ...(faqLd ? [faqLd] : [])];
   <article class="article wrap">
     <nav class="crumb">
       <a href="/">Accueil</a> › <a href="/recettes/">Recettes</a> ›
-      <a href={`/categorie/${cat.slug}/`}>{cat.label}</a> › {data.title}
+      <a href={`/categorie/${cat.slug}/`}>{cat.label}</a>
     </nav>
 
-    <h1>{data.title}</h1>
-    <a class="recipe-jump" href="#ingredients">Ingrédients et étapes <span aria-hidden="true">↓</span></a>
+    <h1>{data.title.replace(/ +:/g, '\u00a0:')}</h1>
+    <a class="recipe-jump" href="#ingredients">Voir la recette <span aria-hidden="true">↓</span></a>
 
     <div class="byline">
-      <span class="by-av">👩‍🍳</span>
       <span>Par <a href="/a-propos/">{data.author}</a> · Publié le {fmtDate(data.pubDate)}
         {updatedDate && <> · Mis à jour le {fmtDate(updatedDate)}</>}</span>
     </div>
 
+    <div class="share-row">
+      <a target="_blank" rel="noopener noreferrer" href={'https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(SITE.url+path)}><b aria-hidden="true">↗</b> Facebook</a>
+      <a target="_blank" rel="noopener noreferrer" href={'https://www.pinterest.com/pin/create/button/?'+new URLSearchParams({url:SITE.url+path,media:imageUrl,description:data.title})}><b aria-hidden="true">↗</b> Pinterest</a>
+    </div>
     <div class="amETA">
-      <span class="chip">⏱ Prépa {data.prepTime} min</span>
-      <span class="chip">🔥 Cuisson {data.cookTime} min</span>
-      <span class="chip">🌡 {data.temp}</span>
-      <span class="chip">🍽 {data.servings} pers.</span>
+      <span class="chip">Prépa {data.prepTime} min</span>
+      <span class="chip">Cuisson {data.cookTime} min</span>
+      <span class="chip">{data.temp}</span>
+      <span class="chip">{data.servings} pers.</span>
     </div>
 
     <div class="quick" id="recette" tabindex="-1">
-      <b>Réponse rapide —</b> {data.quickAnswer}
+      {data.quickAnswer}
     </div>
+    {data.image ? (
+      <picture class="recipe-photo">
+        <source type="image/webp" srcset={`${webp380} 380w, ${webp760} 760w`} sizes="(max-width: 800px) 100vw, 760px" />
+        <img src={data.image} alt={data.alt ?? data.title} width="760" height="320"  fetchpriority="high" decoding="async" />
+      </picture>
+    ) : (
+      <div class="ph" style="height:320px;border-radius:18px;margin-bottom:22px"><span>Photo à venir</span></div>
+    )}
+
+    <NewsletterBanner pageType="recipe" />
     {eligible({id: recipe.id, ...data}) && <RecipeMenuAction recipeId={recipe.id} />}
     <nav class="recipe-shortcuts" aria-label="Accès rapide à la recette">
       <a href="#ingredients">Ingrédients</a>
@@ -180,15 +194,6 @@ const jsonLd = [recipeLd, breadcrumbLd, ...(faqLd ? [faqLd] : [])];
     </nav>
 <RecipeGuideBridge
 slug={recipe.id}/>
-    {data.image ? (
-      <picture>
-        <source type="image/webp" srcset={`${webp380} 380w, ${webp760} 760w`} sizes="(max-width: 800px) 100vw, 760px" />
-        <img src={data.image} alt={data.alt ?? data.title} width="760" height="320" style="height:320px;object-fit:cover;border-radius:18px;margin-bottom:22px" fetchpriority="high" decoding="async" />
-      </picture>
-    ) : (
-      <div class="ph" style="height:320px;border-radius:18px;margin-bottom:22px"><span>Photo à venir</span></div>
-    )}
-
     <aside class="cooking-table-link" aria-label="Tableau de cuisson Air Fryer">
       <span aria-hidden="true">⏱️</span>
       <p>Vous cherchez le temps ou la température d’un autre aliment ? Consultez notre <a href="/tableau-temps-cuisson-air-fryer/">tableau de cuisson air fryer</a> : les réglages essentiels y sont réunis.</p>
@@ -276,6 +281,33 @@ slug={recipe.id}/>
 </Layout>
 
 <style>
+  @media screen {
+    :global(body:has(.recipe-jump)){background:white}
+    .article :global(.newsletter-banner p){margin:0;line-height:1.45}
+    .article{padding-top:16px;color:#242424}
+    .article h1,.article h2{font:850 clamp(1.7rem,4vw,2.52rem)/1.13 system-ui,sans-serif;letter-spacing:-.04em;text-wrap:pretty;margin-bottom:14px}
+    .article h2{font-size:clamp(1.4rem,3vw,1.9rem)}
+    .article .crumb{margin-bottom:10px;font-size:.81rem}
+    .crumb a,.byline a{text-decoration:underline;text-underline-offset:2px;color:#242424}
+    .article .recipe-jump{background:#ffde20;border:0;border-radius:2px;color:#202020;margin:0;font:800 .85rem system-ui,sans-serif}
+    .byline{font-size:.84rem;margin:10px 0 16px}
+    .share-row{display:flex;gap:10px;margin-bottom:14px}
+    .share-row a{display:flex;align-items:center;justify-content:center;gap:10px;flex:1;background:#242424;color:white;font:700 .93rem system-ui,sans-serif;min-height:46px}
+    .share-row b{color:#ffde20;font-size:1.2rem}
+    .share-row a:hover,.article .recipe-jump:hover{background:#174d3c;color:white}
+    .amETA{gap:4px 14px;margin:0}
+    .amETA .chip{padding:0;background:none;color:#474747;font-size:.87rem}
+    .article .quick{padding:0;background:none;border:0;margin:12px 0 18px;font-size:clamp(1.03rem,2vw,1.16rem);line-height:1.65}
+    .recipe-photo{display:block;overflow:hidden;margin-bottom:20px}
+    .recipe-photo img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+    @media(hover:hover) and (prefers-reduced-motion:no-preference){
+      .recipe-photo img{transition:transform .5s ease}
+      .recipe-photo:hover img{transform:scale(1.035)}
+      .share-row a,.article .recipe-jump{transition:background .2s,color .2s}
+    }
+  }
+  @media print{.share-row{display:none}.recipe-photo img{height:auto}}
+
   .recipe-jump{display:inline-flex;align-items:center;justify-content:center;gap:10px;box-sizing:border-box;max-width:100%;min-height:44px;padding:9px 15px;margin:0 0 12px;border:1px solid var(--brand-d);border-radius:10px;color:var(--brand-d);font-weight:700;line-height:1.35;text-decoration:none}
   .recipe-jump:hover{background:var(--cream)}
   .recipe-jump:focus-visible{outline:3px solid var(--brand-d);outline-offset:4px}
