@@ -8,7 +8,16 @@ import NewsletterBanner from '../components/NewsletterBanner.astro';
 import { SITE, CATEGORIES, catInfo, getPublishedRecipes, totalTime } from '../lib/site';
 
 const recipes = await getPublishedRecipes();
-const feta = recipes.find(recipe => recipe.id === 'feta-rotie-air-fryer');
+const ideas = [
+  ['feta-rotie', 'Feta rôtie'],
+  ['saumon', 'Pavé de saumon'],
+  ['poulet-roti', 'Poulet rôti'],
+  ['courgette', 'Courgettes dorées'],
+  ['cookies', 'Cookies moelleux'],
+].flatMap(([slug, name]) => {
+  const recipe = recipes.find(r => r.id === slug + '-air-fryer');
+  return recipe ? [{ slug: recipe.id, name, minutes: totalTime(recipe) }] : [];
+});
 const latest = recipes.slice(0, 8);
 
 // Compte par catégorie pour les tuiles.
@@ -53,28 +62,53 @@ const jsonLd = {
 };
 ---
 <Layout image="/img/feta-rotie-air-fryer.jpg" title={title} description={description} path="/" jsonLd={jsonLd} pageType="homepage">
+  <ChristmasTheme />
   <div class="wrap">
     <section class="hero">
       <div class="hero-content">
-        <h1>Qu’est-ce qu’on cuisine <span>à l’air fryer ce soir&nbsp;?</span></h1>
-        <p class="hero-intro">Partez de ce que vous avez au frigo. Choisissez une recette, puis ajoutez-la à votre menu.</p>
+        <h1>On cuisine quoi <span>à l’air fryer&nbsp;?</span></h1>
+        <p class="hero-intro">Dites-nous ce qu’il reste au frigo.</p>
         <a class="resume-menu" href="/recherche/#menu-reprise" id="resume-menu" hidden>Reprendre mon menu enregistré →</a>
         <MealSearch home />
       </div>
-      <figure class="hero-dish">
-        <a href="/recettes/feta-rotie-air-fryer/" aria-label="Découvrir la recette de feta rôtie à l’air fryer">
-          <picture>
-            <source type="image/webp" srcset="/img/w/feta-rotie-air-fryer-380.webp 380w, /img/w/feta-rotie-air-fryer-760.webp 760w" sizes="(max-width: 860px) calc(100vw - 40px), 510px" />
-            <img src="/img/feta-rotie-air-fryer.jpg" alt="Feta dorée, tomates rôties et olives dans un plat" width="760" height="760" fetchpriority="high" decoding="async" />
-          </picture>
-        </a>
-        <figcaption><span>À partager{feta && totalTime(feta) > 0 && ` · ${totalTime(feta)} min`}</span><a href="/recettes/feta-rotie-air-fryer/">Feta rôtie à l’air fryer <span aria-hidden="true">↗</span></a></figcaption>
-      </figure>
+      <div class="hero-dish" role="group" aria-label="Idées de recettes">
+        <div aria-live="polite" aria-atomic="true" id="featured-dishes">
+          {ideas.map(({ slug, name, minutes }, i) => (
+            <a class="dish-link" href={`/recettes/${slug}/`} hidden={i !== 0}>
+              <picture>
+                <source type="image/webp" srcset={`/img/w/${slug}-380.webp 380w, /img/w/${slug}-760.webp 760w`} sizes="(max-width: 860px) calc(100vw - 40px), 510px" />
+                <img src={`/img/${slug}.jpg`} alt={i === 0 ? "Tomates cerises et olives autour de la feta dorée" : ""} width="760" height="608" fetchpriority={i ? 'low' : 'high'} loading={i ? 'lazy' : 'eager'} decoding="async" />
+              </picture>
+              <span class="dish-time">{minutes} min</span>
+              <span class="dish-title">{name} <span aria-hidden="true">↗</span></span>
+            </a>
+          ))}
+        </div>
+        <div class="dish-controls" hidden>
+          <button type="button" aria-controls="featured-dishes" aria-label="Idée précédente">←</button>
+          <button type="button" aria-controls="featured-dishes">Autre idée <span aria-hidden="true">→</span></button>
+        </div>
+      </div>
     </section>
 
-  </div>
-  <ChristmasTheme />
-  <div class="wrap">
+    <section class="home-categories" aria-labelledby="home-categories">
+      <div class="row">
+        <h2 class="h2" id="home-categories">Explorer les recettes</h2>
+        <a href="/recettes/" class="seeall">Tout voir →</a>
+      </div>
+      <div class="cattiles">
+        {tiles.map((t) => (
+          <a class="tile" href={`/categorie/${t.slug}/`}>
+            <picture>
+              <source type="image/webp" srcset={t.img} />
+              <img src={t.imgJpg} alt="" width="380" height="380" loading="lazy" decoding="async" />
+            </picture>
+            <p>{t.label}<br /><span style="color:var(--muted);font-weight:600">{t.count} recettes</span></p>
+          </a>
+        ))}
+      </div>
+    </section>
+
     <nav class="kitchen-tools" aria-label="Organiser ses repas et ses cuissons">
       <a href="/batch-cooking/" id="home-menu-link">
         <strong id="home-menu-label">Préparer ma semaine</strong>
@@ -86,30 +120,12 @@ const jsonLd = {
 
     <SeasonalSpotlight />
 
-    <section>
-      <div class="row">
-        <h2 class="h2">Explorer par catégorie<small>Trouvez la cuisson idéale par type d'aliment</small></h2>
-        <a href="/recettes/" class="seeall">Tout voir →</a>
-      </div>
-      <div class="cattiles">
-        {tiles.map((t) => (
-          <a class="tile" href={`/categorie/${t.slug}/`}>
-            <picture>
-              <source type="image/webp" srcset={t.img} />
-              <img src={t.imgJpg} alt={`Recettes ${t.label} air fryer`} width="380" height="380" loading="lazy" decoding="async" style="width:100%;height:110px;object-fit:cover;display:block" />
-            </picture>
-            <p>{t.label}<br /><span style="color:var(--muted);font-weight:600">{t.count} recettes</span></p>
-          </a>
-        ))}
-      </div>
-    </section>
-
   </div>
   <NewsletterBanner pageType="homepage" />
   <div class="wrap">
     <section aria-labelledby="dernieres-recettes">
       <div class="row">
-        <h2 class="h2" id="dernieres-recettes">Dernières recettes<small>Les nouvelles recettes publiées sur le site</small></h2>
+        <h2 class="h2" id="dernieres-recettes">Les dernières recettes</h2>
         <a href="/recettes/" class="seeall">Tout voir →</a>
       </div>
       <div class="cards">
@@ -133,10 +149,10 @@ const jsonLd = {
       <div class="guide-home">
         <div>
           <span class="badge">Guide pratique</span>
-          <h2>Réchauffer les restes à l' air fryer sans les dessécher</h2>
+          <h2>Réchauffer les restes à l’air fryer sans les dessécher</h2>
           <p>Temps indicatifs, méthode et règles de sécurité : gardez le croustillant et évitez le gaspillage alimentaire.</p>
           <a href="/dossiers/rechauffer-restes-air-fryer/" class="cta">Voir le guide anti-gaspi →</a>
-          <p style="margin:18px 0 0">À cuisiner en ce moment : <a href="/dossiers/recettes-air-fryer-automne/" style="font-weight:750;text-decoration:underline;text-underline-offset:3px">nos recettes d’automne à l’air fryer</a>.</p>
+          <p style="margin:18px 0 0">À retrouver aussi dans nos dossiers : <a href="/dossiers/recettes-air-fryer-automne/" style="font-weight:750;text-decoration:underline;text-underline-offset:3px">nos recettes d’automne à l’air fryer</a>.</p>
         </div>
       </div>
     </section>
@@ -155,7 +171,7 @@ const jsonLd = {
 
     <section>
       <div class="author">
-        <div class="avatar">AG</div>
+        <img src="/img/brand/afg-sourire-icon.png" width="56" height="56" alt="" loading="lazy" />
         <p><b>Chaque recette va droit au but.</b> Vous retrouvez le temps, la température, les étapes, les pièges à éviter et les variantes utiles au même endroit.</p>
       </div>
     </section>
@@ -167,12 +183,27 @@ const jsonLd = {
   .hero .hero-intro{font-size:1.03rem;line-height:1.5;margin-bottom:18px}
   #dernieres-recettes{scroll-margin-top:80px}
   .tool-table-link{display:inline-block;margin-top:12px;color:var(--brand-d);font-weight:700;text-decoration:underline;text-underline-offset:4px}
-  .hero-dish{min-width:0;margin:0}
-  .hero-dish>a{display:block;border-radius:18px;overflow:hidden}
-  .hero-dish img{width:100%;height:auto;aspect-ratio:1;object-fit:cover}
-  .hero-dish figcaption{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:15px 0;border-bottom:1px solid var(--line);font-size:.85rem}
-  .hero-dish figcaption>span{color:var(--muted)}
-  .hero-dish figcaption a{color:var(--brand-d);font-weight:700;text-decoration:underline;text-underline-offset:4px}
+  .hero-dish{min-width:0;position:relative;padding-bottom:56px}
+  .dish-link:not([hidden]){display:block}
+  .dish-link picture{display:block;overflow:hidden;border-radius:26px;box-shadow:0 10px 24px #542a151a}
+  .dish-time{position:absolute;top:16px;left:16px;padding:6px 13px;border-radius:2rem;font-weight:700;font-size:.88rem;color:#173d31;background:#fffaf0}
+  .dish-title{position:absolute;left:0;bottom:0;right:170px;min-height:44px;display:flex;align-items:center;gap:6px;font:600 1.15rem/1.12 Georgia,serif}
+  .dish-link:hover .dish-title{text-decoration:underline;text-underline-offset:4px}
+  .dish-controls:not([hidden]){display:flex;gap:6px;position:absolute;right:0;bottom:0}
+  .dish-controls button{font:700 .85rem system-ui;cursor:pointer;border:1px solid #c7cdbc;background:#fffdf6;color:#184839;border-radius:32px;min-width:44px;min-height:44px;padding:0 12px}
+  .dish-controls button:hover{background:#184839;color:white}
+  .dish-controls button:focus-visible,.dish-link:focus-visible,.tile:focus-visible{outline:3px solid #a4412d;outline-offset:3px}
+  @media(max-width:450px){
+    .dish-title{font-size:1rem;right:164px}
+    .dish-controls button{padding:0 9px}
+  }
+  @media(max-width:360px){.hero-dish{padding-bottom:106px}.dish-title{bottom:51px;right:0}.dish-controls:not([hidden]){left:0}}
+  @media(min-width:861px) and (max-width:1070px){.hero-content :global(.meal-search-row){flex-direction:column}}
+  .home-categories .row{gap:12px;align-items:center}
+  .home-categories .seeall{white-space:nowrap}
+  @media(max-width:620px){.home-categories .h2{font-size:1.55rem}.hero-content :global(.meal-examples){margin-bottom:0}}
+
+  .hero-dish img{width:100%;height:auto;aspect-ratio:5/4;object-fit:cover}
   .guide-home{background:#f2f5ee;border-left:4px solid #34523f;border-radius:0 14px 14px 0;padding:28px 32px}
   .guide-home h2{font-family:Georgia,serif;font-weight:500;font-size:1.8rem;line-height:1.2;margin:7px 0 12px;max-width:650px}
   .guide-home p{color:var(--muted);margin-bottom:17px;max-width:660px}
@@ -182,8 +213,7 @@ const jsonLd = {
   .book-home p{color:var(--muted);margin-bottom:17px;max-width:620px}
   @media(max-width:620px){
     .hero{padding-top:24px;gap:20px}
-    .hero-dish figcaption{align-items:flex-start;flex-direction:column;gap:5px}
-    .guide-home{padding:24px 20px}
+      .guide-home{padding:24px 20px}
     .book-home{grid-template-columns:1fr;text-align:center;padding:24px 20px}
     .book-home img{width:145px;margin:0 auto}
   }
@@ -193,10 +223,7 @@ const jsonLd = {
 <style>
   .resume-menu:not([hidden]) {display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:#174b38;text-decoration:underline;text-underline-offset:4px}
   .hero {column-gap:clamp(2rem,5vw,5rem)}
-  .hero h1 {font-size:clamp(2.6rem,5vw,4.2rem);line-height:1.02;letter-spacing:-.045em;color:#173d31}
-  .hero h1 span {display:block;color:#934226;font-style:italic}
-  .hero-dish>a {border-radius:clamp(24px,4vw,58px) 12px 12px 12px}
-  .hero-dish img {aspect-ratio:5/4}
+  .hero h1 span {display:block;font-style:italic}
   .kitchen-tools {display:grid;grid-template-columns:repeat(3,1fr);background:#153f32;color:#fffaf1;border-radius:20px;margin:12px 0 36px;padding:12px}
   .kitchen-tools a {position:relative;padding:16px 36px 16px 18px;border-radius:12px}
   .kitchen-tools a+a {border-left:1px solid #527265}
@@ -210,9 +237,41 @@ const jsonLd = {
     .kitchen-tools {grid-template-columns:1fr;padding:8px}
     .kitchen-tools a+a {border-left:0;border-top:1px solid #527265}
   }
+  .hero {grid-template-columns:minmax(0,1fr) minmax(0,.95fr);align-items:center;padding-block:40px 30px}
+  .hero-content {padding:clamp(20px,4vw,36px);border:1px solid #e8dbc7;border-radius:24px;background:#fff3dd}
+  .hero h1 {font-size:clamp(2.35rem,5vw,4.35rem);line-height:1.02;letter-spacing:-.045em;color:#214739}
+  .hero h1 span {color:#963d27}
+  .home-categories {padding:18px 0 28px}
+  .home-categories .cattiles {grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+  .home-categories .tile {border:1px solid #e8dbc7;border-radius:16px;background:#fffdf7;overflow:hidden}
+  .home-categories .tile:hover {box-shadow:0 6px 18px #543a2322}
+  .home-categories .tile img {display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+  .home-categories .tile p {padding:8px 6px;line-height:1.35}
+  @media(max-width:860px) {
+    .hero {grid-template-columns:1fr;gap:20px;padding-block:18px}
+    .hero-dish img {aspect-ratio:16/10}
+    .home-categories .cattiles {grid-template-columns:repeat(3,minmax(0,1fr))}
+  }
+  @media(max-width:400px) {
+    .home-categories .cattiles {grid-template-columns:repeat(2,minmax(0,1fr))}
+  }
 </style>
 <script>
   import { MENU_STORAGE_KEY, readSavedMenu } from '../lib/meal-menu-storage.mjs';
+
+  const dishes = Array.from(document.querySelectorAll<HTMLAnchorElement>('.dish-link'));
+  const controls = document.querySelector<HTMLElement>('.dish-controls');
+  if (controls && dishes.length > 1) {
+    let currentDish = 0;
+    controls.querySelectorAll('button').forEach((button, index) => {
+      button.addEventListener('click', () => {
+        dishes[currentDish].hidden = true;
+        currentDish = (currentDish + (index ? 1 : -1) + dishes.length) % dishes.length;
+        dishes[currentDish].hidden = false;
+      });
+    });
+    controls.hidden = false;
+  }
 
   const link = document.querySelector<HTMLAnchorElement>('#home-menu-link')!;
   const label = document.querySelector('#home-menu-label')!;

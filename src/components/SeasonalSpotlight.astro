@@ -44,6 +44,7 @@ const season = seasons.find(({ from, until }) => from <= today && today < until)
 )}
 
 <style>
+  :global(html:not([data-season="christmas"])) .seasonal-spotlight {display:none}
   .seasonal-spotlight {
     margin-top: 24px;
     padding: clamp(16px, 3vw, 28px);
