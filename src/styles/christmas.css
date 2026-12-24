@@ -58,3 +58,12 @@ html[data-season="christmas"][data-snow="on"][data-christmas-arrival="flying"] .
 }
 @media(prefers-reduced-motion:reduce){html:not([data-snow-choice="on"]) .christmas-snow{display:none}html:not([data-snow-choice="on"]) .christmas-snow span{animation:none}}
 @media print{html[data-season="christmas"] .christmas-welcome,html[data-season="christmas"] .christmas-snow,html[data-season="christmas"] .christmas-sleigh{display:none!important}}
+/* Le bandeau d’accueil laisse la première place aux recettes. */
+body[data-page-type="homepage"] .christmas-welcome-inner{padding-block:5px}
+body[data-page-type="homepage"] .christmas-copy p{display:none}
+body[data-page-type="homepage"] .christmas-snow-control small:not([hidden]){position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:860px){
+  body[data-page-type="homepage"] .christmas-welcome-inner{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}
+  body[data-page-type="homepage"] .christmas-copy,body[data-page-type="homepage"] .christmas-ornament{display:none}
+  body[data-page-type="homepage"] .christmas-links{flex:1 1 auto}
+}

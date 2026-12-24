@@ -52,6 +52,12 @@ const canonical = new URL(Astro.url.pathname, Astro.site).href;
 </head>
 <body data-page-type={pageType}>
   <a class="skip-link" href="#main-content">Aller au contenu</a>
+  {pageType === 'homepage' && <div class="ag-edition">
+    <div class="wrap">
+      <a href="/newsletter/">Recevoir les recettes de la semaine <span aria-hidden="true">→</span></a>
+      <nav aria-label="Le site"><a href="/a-propos/">À propos</a><a href="#dernieres-recettes">Nouveautés</a></nav>
+    </div>
+  </div>}
   <header>
     <div class="wrap bar">
       <Brand />
@@ -61,6 +67,9 @@ const canonical = new URL(Astro.url.pathname, Astro.site).href;
       <button class="icobtn mobile-menu-trigger" type="button" aria-label="Ouvrir le menu" aria-controls="primary-navigation" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
+      <a class="ag-find" href={pageType === 'homepage' ? '#meal-query' : '/recherche/'} aria-label="Rechercher une recette">
+        <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15.2 15.2 6 6"/></svg>
+      </a>
     </div>
   </header>
   <NewYear />

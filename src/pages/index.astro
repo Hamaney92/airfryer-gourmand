@@ -64,9 +64,27 @@ const jsonLd = {
 <Layout image="/img/feta-rotie-air-fryer.jpg" title={title} description={description} path="/" jsonLd={jsonLd} pageType="homepage">
   <ChristmasTheme />
   <div class="wrap">
+    <section class="home-categories" aria-labelledby="home-categories">
+      <div class="row">
+        <h1 class="h2" id="home-categories">Recettes à l’air fryer</h1>
+        <a href="/recettes/" class="seeall">Tout voir <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="cattiles">
+        {tiles.map((t) => (
+          <a class="tile" href={`/categorie/${t.slug}/`}>
+            <picture>
+              <source type="image/webp" srcset={t.img} />
+              <img src={t.imgJpg} alt="" width="380" height="380" loading="eager" decoding="async" />
+            </picture>
+            <p>{t.label}<span>{t.count} recettes</span></p>
+          </a>
+        ))}
+      </div>
+    </section>
+
     <section class="hero">
       <div class="hero-content">
-        <h1>On cuisine quoi <span>à l’air fryer&nbsp;?</span></h1>
+        <h2>On cuisine quoi <span>ce soir&nbsp;?</span></h2>
         <p class="hero-intro">Dites-nous ce qu’il reste au frigo.</p>
         <a class="resume-menu" href="/recherche/#menu-reprise" id="resume-menu" hidden>Reprendre mon menu enregistré →</a>
         <MealSearch home />
@@ -77,7 +95,7 @@ const jsonLd = {
             <a class="dish-link" href={`/recettes/${slug}/`} hidden={i !== 0}>
               <picture>
                 <source type="image/webp" srcset={`/img/w/${slug}-380.webp 380w, /img/w/${slug}-760.webp 760w`} sizes="(max-width: 860px) calc(100vw - 40px), 510px" />
-                <img src={`/img/${slug}.jpg`} alt={i === 0 ? "Tomates cerises et olives autour de la feta dorée" : ""} width="760" height="608" fetchpriority={i ? 'low' : 'high'} loading={i ? 'lazy' : 'eager'} decoding="async" />
+                <img src={`/img/${slug}.jpg`} alt={i === 0 ? "Tomates cerises et olives autour de la feta dorée" : ""} width="760" height="608" fetchpriority={i ? 'low' : 'auto'} loading={i ? 'lazy' : 'eager'} decoding="async" />
               </picture>
               <span class="dish-time">{minutes} min</span>
               <span class="dish-title">{name} <span aria-hidden="true">↗</span></span>
@@ -88,24 +106,6 @@ const jsonLd = {
           <button type="button" aria-controls="featured-dishes" aria-label="Idée précédente">←</button>
           <button type="button" aria-controls="featured-dishes">Autre idée <span aria-hidden="true">→</span></button>
         </div>
-      </div>
-    </section>
-
-    <section class="home-categories" aria-labelledby="home-categories">
-      <div class="row">
-        <h2 class="h2" id="home-categories">Explorer les recettes</h2>
-        <a href="/recettes/" class="seeall">Tout voir →</a>
-      </div>
-      <div class="cattiles">
-        {tiles.map((t) => (
-          <a class="tile" href={`/categorie/${t.slug}/`}>
-            <picture>
-              <source type="image/webp" srcset={t.img} />
-              <img src={t.imgJpg} alt="" width="380" height="380" loading="lazy" decoding="async" />
-            </picture>
-            <p>{t.label}<br /><span style="color:var(--muted);font-weight:600">{t.count} recettes</span></p>
-          </a>
-        ))}
       </div>
     </section>
 
@@ -185,7 +185,7 @@ const jsonLd = {
   .tool-table-link{display:inline-block;margin-top:12px;color:var(--brand-d);font-weight:700;text-decoration:underline;text-underline-offset:4px}
   .hero-dish{min-width:0;position:relative;padding-bottom:56px}
   .dish-link:not([hidden]){display:block}
-  .dish-link picture{display:block;overflow:hidden;border-radius:26px;box-shadow:0 10px 24px #542a151a}
+  .dish-link picture{display:block;overflow:hidden;border-radius:10px}
   .dish-time{position:absolute;top:16px;left:16px;padding:6px 13px;border-radius:2rem;font-weight:700;font-size:.88rem;color:#173d31;background:#fffaf0}
   .dish-title{position:absolute;left:0;bottom:0;right:170px;min-height:44px;display:flex;align-items:center;gap:6px;font:600 1.15rem/1.12 Georgia,serif}
   .dish-link:hover .dish-title{text-decoration:underline;text-underline-offset:4px}
@@ -223,7 +223,7 @@ const jsonLd = {
 <style>
   .resume-menu:not([hidden]) {display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:#174b38;text-decoration:underline;text-underline-offset:4px}
   .hero {column-gap:clamp(2rem,5vw,5rem)}
-  .hero h1 span {display:block;font-style:italic}
+  .hero h2 span {display:block;font-family:Georgia,serif;font-weight:500;font-style:italic}
   .kitchen-tools {display:grid;grid-template-columns:repeat(3,1fr);background:#153f32;color:#fffaf1;border-radius:20px;margin:12px 0 36px;padding:12px}
   .kitchen-tools a {position:relative;padding:16px 36px 16px 18px;border-radius:12px}
   .kitchen-tools a+a {border-left:1px solid #527265}
@@ -237,24 +237,37 @@ const jsonLd = {
     .kitchen-tools {grid-template-columns:1fr;padding:8px}
     .kitchen-tools a+a {border-left:0;border-top:1px solid #527265}
   }
-  .hero {grid-template-columns:minmax(0,1fr) minmax(0,.95fr);align-items:center;padding-block:40px 30px}
-  .hero-content {padding:clamp(20px,4vw,36px);border:1px solid #e8dbc7;border-radius:24px;background:#fff3dd}
-  .hero h1 {font-size:clamp(2.35rem,5vw,4.35rem);line-height:1.02;letter-spacing:-.045em;color:#214739}
-  .hero h1 span {color:#963d27}
-  .home-categories {padding:18px 0 28px}
-  .home-categories .cattiles {grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
-  .home-categories .tile {border:1px solid #e8dbc7;border-radius:16px;background:#fffdf7;overflow:hidden}
-  .home-categories .tile:hover {box-shadow:0 6px 18px #543a2322}
-  .home-categories .tile img {display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
-  .home-categories .tile p {padding:8px 6px;line-height:1.35}
-  @media(max-width:860px) {
-    .hero {grid-template-columns:1fr;gap:20px;padding-block:18px}
-    .hero-dish img {aspect-ratio:16/10}
-    .home-categories .cattiles {grid-template-columns:repeat(3,minmax(0,1fr))}
+  .hero {grid-template-columns:minmax(0,1fr) minmax(0,.95fr);align-items:center;padding-block:32px;border-top:1px solid #d5dad4}
+  .hero-content {padding:0}
+  .hero h2 {font:900 clamp(2.3rem,4.4vw,3.8rem)/1.02 system-ui,sans-serif;margin-bottom:12px;line-height:1.02;letter-spacing:-.045em;color:#214739}
+  .hero h2 span {color:#963d27}
+
+  :global(body[data-page-type="homepage"]){background:#fff}
+  .home-categories{padding:28px 0 36px}
+  .home-categories .h2,#dernieres-recettes{font:900 clamp(1.52rem,3vw,2.4rem)/1.12 system-ui,sans-serif;letter-spacing:-.045em;color:#142f29}
+  .home-categories .seeall{color:#174b38;border-bottom:3px solid #ffcf61}
+  .home-categories .cattiles{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+  .home-categories .tile{position:relative;isolation:isolate;border:0;border-radius:8px;background:#11332b;color:white;text-align:left;overflow:hidden}
+  .home-categories .tile img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
+  .home-categories .tile p{position:absolute;inset:auto 0 0;padding:52px 13px 15px;background:linear-gradient(transparent,rgba(8,27,22,.86) 63%,#081e18);font:850 clamp(1rem,1.67vw,1.28rem)/1.2 system-ui,sans-serif;letter-spacing:-.025em}
+  .home-categories .tile span{display:block;margin-top:4px;font:650 .8rem/1.2 system-ui,sans-serif;color:#ffda80;letter-spacing:0}
+  .home-categories .tile:hover p{text-decoration:underline;text-underline-offset:3px}
+  @media(prefers-reduced-motion:no-preference){.tile img{transition:transform .28s ease}.tile:hover img{transform:scale(1.055)}}
+  @media(max-width:860px){
+    .hero{grid-template-columns:1fr;gap:20px;padding-block:24px}
+    .hero-dish img{aspect-ratio:16/10}
+    .home-categories .cattiles{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+    .home-categories .tile img{aspect-ratio:5/4}
   }
-  @media(max-width:400px) {
-    .home-categories .cattiles {grid-template-columns:repeat(2,minmax(0,1fr))}
+  @media(max-width:540px){
+    .home-categories{padding:20px 0 24px}
+    .home-categories .row{margin-bottom:15px}
+    .home-categories .cattiles{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .home-categories .tile img{aspect-ratio:1.04}
+    .home-categories .tile p{padding:42px 12px 12px;font-size:1.12rem}
+    .home-categories .seeall{font-size:.8rem}
   }
+  @media(max-width:370px){.home-categories .h2{font-size:1.25rem}}
 </style>
 <script>
   import { MENU_STORAGE_KEY, readSavedMenu } from '../lib/meal-menu-storage.mjs';
