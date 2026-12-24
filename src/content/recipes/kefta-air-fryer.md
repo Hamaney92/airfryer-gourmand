@@ -12,17 +12,13 @@ servings: 4
 temp: "200 °C"
 quickAnswer: "Cuisez des brochettes de kefta d'environ 70 g et 2,5 cm d'épaisseur 10 à 12 min à 200 °C, retournées à mi-cuisson, jusqu'à 71 °C à cœur. Reposez la viande assaisonnée 30 min au frais avant de la façonner : c'est ce qui la fait tenir sur le pic."
 ingredients:
-  - "600 g de bœuf haché (15 % de matière grasse), halal si vous le souhaitez"
-  - "1 oignon jaune râpé puis essoré"
-  - "1/2 bouquet de persil plat haché"
-  - "1/2 bouquet de coriandre hachée"
-  - "2 c. à café de cumin moulu"
-  - "1 c. à café de paprika"
-  - "1/2 c. à café de cannelle (facultatif)"
-  - "1 c. à café de sel, poivre"
-  - "Pics à brochette en métal (ou bambou trempé)"
+  - "600 g de bœuf haché à 15 % de matière grasse"
+  - "1 oignon moyen râpé et essoré"
+  - "1 petit bouquet de persil plat et de coriandre hachés"
+  - "2 c. à café de cumin, 1 de paprika, 1/2 de gingembre moulu"
+  - "1 c. à café de sel, poivre noir"
+  - "Pics à brochette (métal de préférence)"
 steps:
-  - "Râpez l'oignon et pressez-le dans un linge pour retirer un maximum d'eau."
   - "Mélangez la viande, l'oignon essoré, les herbes et les épices. Malaxez 2 min à la main jusqu'à une texture homogène et collante."
   - "Couvrez et laissez reposer 30 min au réfrigérateur. Une viande froide se façonne mieux et tient sur le pic."
   - "Divisez en 8 portions d'environ 75 g. Avec les mains humides, pressez chaque portion autour d'un pic en forme allongée de 2,5 cm d'épaisseur, en serrant bien."
@@ -32,16 +28,16 @@ steps:
 tips:
   - "Essorez l'oignon râpé : son jus est la première cause de kefta qui glisse du pic et cuit à la vapeur au lieu de griller."
   - "Une viande trop maigre donne une kefta sèche. Si votre haché est très maigre, malaxez avec 1 c. à soupe d'huile d'olive."
-  - "L'épaisseur décide du temps : des boudins plats de 2 cm cuisent en 8 à 9 min, des boudins de 3 cm en 12 à 13 min."
+  - "L'épaisseur décide du temps : des boudins plats de 2 cm cuisent en 8 à 9 min, des boudins de 3 cm demandent 12 à 13 min. Le thermomètre tranche : 71 °C à cœur pour du bœuf haché."
 faq:
   - q: "Quel temps de cuisson pour la kefta à l'air fryer ?"
-    a: "10 à 12 min à 200 °C pour des brochettes de 70 g et 2,5 cm d'épaisseur, retournées à mi-cuisson. Plus épaisses, comptez 2 min de plus ; le repère fiable reste 71 °C à cœur."
-  - q: "Peut-on faire la kefta avec de l'agneau ?"
-    a: "Oui, l'agneau haché est même la version traditionnelle dans une partie du Maghreb : même temps, même température. Mélangez bœuf et agneau moitié-moitié pour un goût plus prononcé sans excès de gras."
-  - q: "Faut-il des pics en métal ou en bambou ?"
-    a: "Le métal est idéal : il chauffe et cuit la kefta de l'intérieur. Si vous utilisez du bambou, trempez les pics 20 min dans l'eau pour éviter qu'ils ne brûlent, sans rien changer d'autre."
-  - q: "Comment éviter que la kefta tombe du pic ?"
-    a: "Trois choses : oignon bien essoré, viande reposée 30 min au frais, et serrage ferme autour du pic. Formez la kefta avec les mains légèrement humides, mettez-la au frais 10 min une fois façonnée si elle semble molle, et comptez le même temps de cuisson."
+    a: "10 à 12 minutes à 200 °C pour des brochettes d'environ 70 g et 2,5 cm d'épaisseur, retournées à mi-cuisson, jusqu'à 71 °C à cœur."
+  - q: "Faut-il des pics en métal ?"
+    a: "Trempez les pics en bois 20 minutes dans l'eau avant usage pour éviter qu'ils ne brûlent. Les pics en métal conduisent la chaleur et aident la cuisson à cœur."
+  - q: "Pourquoi ma kefta se désagrège-t-elle ?"
+    a: "Malaxez 2 minutes, reposez 30 minutes au frais et essorez bien l'oignon : la viande doit être collante et froide pour tenir sur le pic."
+  - q: "Peut-on congeler la kefta crue ?"
+    a: "Décongelez-la au réfrigérateur avant cuisson, puis cuisez-la comme une kefta fraîche, jusqu'à 71 °C à cœur."
 author: "L'équipe Airfryer Gourmand"
 pubDate: 2026-12-23
 updatedDate: 2026-12-24
@@ -56,7 +52,7 @@ Ne serrez pas les brochettes : laissez au moins 1 cm entre elles, quitte à cuir
 
 ## Les deux gestes qui changent tout
 
-D'abord essorer l'oignon râpé dans un linge, en pressant fort : c'est ce qui distingue une kefta qui tient d'une kefta qui s'effondre. Ensuite malaxer à la main, juste assez pour répartir les épices — trop malaxée, la viande devient compacte et caoutchouteuse. Enfin reposer **30 minutes au frais** : le gras se raffermit, la préparation se lie, et le façonnage devient facile. Vous pouvez même préparer la viande la veille, elle n'en sera que meilleure.
+D'abord **essorer l'oignon râpé** dans un linge, en pressant fort : c'est ce qui distingue une kefta qui tient d'une kefta qui s'effondre. Ensuite **malaxer à la main**, juste assez pour répartir les épices — trop malaxée, la viande devient compacte et caoutchouteuse. Enfin **reposer 30 minutes au frais** : le gras se raffermit, la préparation se lie, et le façonnage devient facile. Vous pouvez même préparer la viande la veille, elle n'en sera que meilleure.
 
 ## Former les brochettes
 
