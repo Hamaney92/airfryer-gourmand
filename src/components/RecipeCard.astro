@@ -5,8 +5,9 @@ import { catInfo, totalTime } from '../lib/site';
 export interface Props {
   recipe: Recipe;
   eager?: boolean;
+  shortTitle?: string;
 }
-const { recipe, eager = false } = Astro.props;
+const { recipe, shortTitle, eager = false } = Astro.props;
 const { data, id } = recipe;
 const cat = catInfo(data.category);
 // WebP 380px optimisé (généré dans /img/w/), JPG en fallback.
@@ -30,7 +31,7 @@ const webp = data.image ? data.image.replace(/^\/img\//, '/img/w/').replace(/\.j
   )}
   <div class="rbody">
     <span class="rtag">{cat.label}</span>
-    <h3 class="rtitle">{data.title}</h3>
+    <h3 class="rtitle">{shortTitle ?? data.title}</h3>
     <div class="rmeta">
       <span>{data.servings} pers.</span>
       <span class="time"><span class="sr-only">Durée totale </span>{totalTime(recipe)} min</span>

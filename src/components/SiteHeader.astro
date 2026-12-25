@@ -6,10 +6,10 @@ const { pageType = 'page' } = Astro.props;
 const networks = [["Pinterest","https://fr.pinterest.com/johamane01/"],["Threads","https://www.threads.com/@airfryergourmand_fr"],["Facebook","https://www.facebook.com/profile.php?id=61598170553256"]];
 const current = (href: string) => Astro.url.pathname === href ? 'page' : undefined;
 ---
-<div class="promise">Des recettes à l’air fryer, minute par minute.</div>
+<div class="promise">Des recettes simples. Des cuissons précises.</div>
 <div class="utility">
   <div class="wrap">
-    <a class="invite" href="/newsletter/">Recevoir les recettes de la semaine <b aria-hidden="true">→</b></a>
+    <a class="invite" href="/newsletter/"><img class="hey" src="/img/brand/hey.svg" width="48" height="27" alt=""/>Recevoir les recettes de la semaine <b aria-hidden="true">→</b></a>
     <nav aria-label="Le site">
       <a href="/a-propos/">À propos</a><a href="/contact/">Contact</a><a href="/#dernieres-recettes">Nouveautés</a>
       {networks.map(([name,url])=><a href={url} aria-label={name} target="_blank" rel="noopener noreferrer"><img src={'/img/brand/'+name.toLowerCase()+'.svg'} alt="" width="20" height="20"/></a>)}
@@ -39,7 +39,7 @@ const current = (href: string) => Astro.url.pathname === href ? 'page' : undefin
         </details>
       ))}
       {primaryNavigation.map(([label, href]) => (
-        <a href={href} aria-current={current(href)} data-book-entry={href === '/livre/' ? '' : undefined} data-placement={href === '/livre/' ? 'header' : undefined} data-page-type={href === '/livre/' ? pageType : undefined}>{label}</a>
+        <a class:list={{"mobile-tool":href!=="/livre/"}} href={href} aria-current={current(href)} data-book-entry={href === '/livre/' ? '' : undefined} data-placement={href === '/livre/' ? 'header' : undefined} data-page-type={href === '/livre/' ? pageType : undefined}>{label}</a>
       ))}
       <a class="meal-finder" href="/recherche/" aria-current={current('/recherche/')}>Trouver un repas</a>
       <div class="mobile-more">
@@ -56,11 +56,12 @@ const current = (href: string) => Astro.url.pathname === href ? 'page' : undefin
     </a>
   </div>
 </header>
-<a class="mobile-invite" href="/newsletter/">Recevoir les recettes de la semaine <b aria-hidden="true">→</b></a>
+<a class="mobile-invite" href="/newsletter/"><img class="hey" src="/img/brand/hey.svg" width="48" height="27" alt=""/>Recevoir les recettes de la semaine <b aria-hidden="true">→</b></a>
 <nav class="courses" aria-label="Accès par repas">
   <div class="wrap">
     {recipeGroups[0].items.map(([label,href])=><a href={href} aria-current={current(href)}>{label}</a>)}
-    <a class="sheet" href="/tableau-temps-cuisson-air-fryer/">PDF gratuit ↗</a>
+    {primaryNavigation.filter(([,href])=>href!=='/livre/').map(([label,href])=><a href={href} aria-current={current(href)}>{label}</a>)}
+    <a class="sheet" href="/tableau-temps-cuisson-air-fryer/"><span aria-hidden="true">✱</span><img src="/img/brand/pdf.svg" width="103" height="29" alt="PDF gratuit"/></a>
   </div>
 </nav>
 <script>
@@ -90,7 +91,7 @@ const current = (href: string) => Astro.url.pathname === href ? 'page' : undefin
   header .cats .group-links .all-recipes{grid-column:1/-1;justify-content:center;min-height:44px;margin-top:6px;background:#ffedc3}
   .group-links a:hover,.group-links a:focus-visible{background:#fff5e0}
   @media(min-width:1101px){
-    .cats .meal-finder{display:none}
+    .cats .meal-finder,header .cats .mobile-tool{display:none}
     .group-links{position:absolute;top:calc(100% - 5px);left:50%;transform:translateX(-50%);width:510px;box-shadow:0 14px 36px #132f2933;border:1px solid #e8dece;border-top:4px solid #ffcf61}
   }
   @media(max-width:1100px){
@@ -121,19 +122,42 @@ const current = (href: string) => Astro.url.pathname === href ? 'page' : undefin
   .sheet{font:bold italic 1.15rem Georgia;text-transform:none;letter-spacing:0}
   .mobile-more,.mobile-invite,.catalog-search{display:none}
   @media(min-width:1101px){
-    header .cats{gap:clamp(10px,1vw,17px)}
-    header .cats>a,header summary{color:#242424;font-size:clamp(.83rem,1.1vw,.96rem)}
-    .catalog-search:not([hidden]){display:flex;align-items:center;border:2px solid #222;border-radius:40px;padding-left:13px;width:clamp(148px,14vw,234px);flex-shrink:0}
+    header .cats{gap:clamp(17px,2.1vw,34px)}
+    header .cats>a,header summary{color:#242424;font-size:clamp(1rem,1.27vw,1.125rem)}
+    .catalog-search:not([hidden]){display:flex;align-items:center;border:2px solid #222;border-radius:40px;padding-left:13px;width:clamp(184px,17.5vw,258px);flex-shrink:0}
     .catalog-search input{width:100%;min-width:0;border:none;font:italic 1rem Georgia;background:white;color:#222}
     .catalog-search button{display:grid;place-items:center;flex:none;width:44px;height:44px;border-radius:50%;border:0;background:#ffdf20;color:#222;cursor:pointer}
     .catalog-search:not([hidden])+.ag-find{display:none}
     .catalog-search button:hover{background:#ffc629}
   }
   @media(max-width:1100px){
-    .utility,.courses,.promise{display:none}
+    .utility,.courses{display:none}
     .mobile-invite{display:flex;justify-content:center;font-size:.84rem}
     .mobile-more{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #ddd}
     .mobile-more a{font-size:.875rem!important}
   }
   @media print{.utility,.courses,.promise,.mobile-invite,.catalog-search:not([hidden]){display:none}}
+
+  .hey{margin-right:9px;transform:rotate(-6deg)}
+  .sheet{display:flex;gap:4px;position:relative;padding-left:12px}
+  .sheet::before{content:'';position:absolute;left:0;height:28px;border-left:1px solid}
+  .sheet img{transform:rotate(-5deg)}
+  .courses .wrap{font-size:clamp(.72rem,.93vw,.86rem);letter-spacing:.025em}
+  @media screen and (min-width:1101px){
+    header .bar{height:100px;gap:clamp(15px,1.9vw,30px)}
+    header .bar :global(.ag-brand){width:clamp(285px,25.5vw,375px)}
+    .utility .wrap{padding-inline:42px}
+    .utility .wrap,.mobile-invite{min-height:49px}
+    .utility nav{font-size:.94rem}
+    .catalog-search input::placeholder{color:#333;opacity:1}
+  }
+  @media screen and (max-width:1100px){
+    .promise{font-size:clamp(.72rem,3.3vw,.91rem);padding:8px 3px}
+    .mobile-invite{min-height:49px;font-size:clamp(.76rem,3.4vw,.92rem)}
+    header .bar{height:72px;padding-inline:6px;gap:5px}
+    header .bar :global(.ag-brand){width:min(300px,calc(100vw - 120px))}
+    header .ag-find{width:48px;height:48px}
+    header .cats.is-open{max-height:calc(100dvh - 118px)}
+    .hey{width:40px}
+  }
 </style>

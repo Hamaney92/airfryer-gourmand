@@ -1,4 +1,5 @@
 ---
+import { recipeGroups } from '../lib/primary-navigation.mjs';
 import Layout from '../layouts/Layout.astro';
 import RecipeCard from '../components/RecipeCard.astro';
 import MealSearch from '../components/MealSearch.astro';
@@ -19,6 +20,10 @@ const ideas = [
   return recipe ? [{ slug: recipe.id, name, minutes: totalTime(recipe) }] : [];
 });
 const latest = recipes.slice(0, 8);
+const compactTitle = (title: string) => title.split(':')[0].trim().replace(/ (?:à l['’]|au )air ?fryer$/i, '');
+const picks = ['tacos','carotte','pilon-de-poulet','crevettes','chou-fleur','brownie']
+  .map(slug => recipes.find(r => r.id === slug + '-air-fryer'))
+  .filter((r): r is typeof recipes[number] => !!r && !latest.includes(r));
 
 // Compte par catégorie pour les tuiles.
 const counts = new Map<string, number>();
@@ -131,30 +136,45 @@ const jsonLd = {
       </div>
     </section>
 
+    <div class="tools-title"><span>En cuisine</span><h2>Trois outils pour le quotidien</h2></div>
     <nav class="kitchen-tools" aria-label="Organiser ses repas et ses cuissons">
-      <a href="/batch-cooking/" id="home-menu-link">
+      <a href="/batch-cooking/" id="home-menu-link"><img width="112" height="112" loading="lazy" alt="" src="/img/w/lasagnes-air-fryer-380.webp"/>
         <strong id="home-menu-label">Préparer ma semaine</strong>
         <span id="home-menu-detail">Composer un menu et sa liste de courses</span>
       </a>
-      <a href="/tableau-temps-cuisson-air-fryer/"><strong>Vérifier une cuisson</strong><span>Temps et température par aliment</span></a>
-      <a href="/temps-de-cuisson/"><strong>Adapter une recette au four</strong><span>Convertir les degrés et les minutes pour l’air fryer</span></a>
+      <a href="/tableau-temps-cuisson-air-fryer/"><img width="112" height="112" loading="lazy" alt="" src="/img/w/frites-maison-air-fryer-380.webp"/><strong>Vérifier une cuisson</strong><span>Temps et température par aliment</span></a>
+      <a href="/temps-de-cuisson/"><img width="112" height="112" loading="lazy" alt="" src="/img/w/pomme-au-four-air-fryer-380.webp"/><strong>Adapter une recette au four</strong><span>Convertir les degrés et les minutes pour l’air fryer</span></a>
     </nav>
 
     <SeasonalSpotlight />
 
   </div>
 
+  <div class="yellow-feature"><strong>✱ Une idée avec ce qu’il reste au frigo ?</strong><a href="/recherche/">Trouver un repas →</a></div>
   <div class="wrap">
-    <section aria-labelledby="dernieres-recettes">
+    <section class="fresh" aria-labelledby="dernieres-recettes">
       <div class="row">
         <h2 class="h2" id="dernieres-recettes">Les dernières recettes</h2>
-        <a href="/recettes/" class="seeall">Tout voir →</a>
+        <a href="/recettes/" class="all-arrow" aria-label="Voir toutes les recettes">→</a>
       </div>
       <div class="cards">
-        {latest.map((r, i) => <RecipeCard recipe={r} eager={i < 4} />)}
+        {latest.map(r => <RecipeCard recipe={r} shortTitle={compactTitle(r.data.title)} />)}
       </div>
+      <nav class="ingredient-links" aria-label="Recettes par ingrédient">
+        {recipeGroups[1].items.map(([name,href])=><a href={href}>{name} <span aria-hidden="true">→</span></a>)}
+      </nav>
     </section>
 
+  </div>
+  {picks.length > 0 && <section class="selection" aria-labelledby="selection-title">
+    <div class="wrap">
+      <h2 id="selection-title"><span aria-hidden="true">♥</span> Nos coups de cœur</h2>
+      <div class="cards">
+        {picks.map(r => <RecipeCard recipe={r} shortTitle={r.id === "pilon-de-poulet-air-fryer" ? "Pilons citron et paprika" : compactTitle(r.data.title)} />)}
+      </div>
+    </div>
+  </section>}
+  <div class="wrap">
     <section>
       <div class="tool">
         <div class="txt">
@@ -267,19 +287,56 @@ const jsonLd = {
   .resume-menu:not([hidden]) {display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:#174b38;text-decoration:underline;text-underline-offset:4px}
   .hero {column-gap:clamp(2rem,5vw,5rem)}
   .hero h2 span {display:block;font-family:Georgia,serif;font-weight:500;font-style:italic}
-  .kitchen-tools {display:grid;grid-template-columns:repeat(3,1fr);background:#153f32;color:#fffaf1;border-radius:20px;margin:12px 0 36px;padding:12px}
-  .kitchen-tools a {position:relative;padding:16px 36px 16px 18px;border-radius:12px}
-  .kitchen-tools a+a {border-left:1px solid #527265}
-  .kitchen-tools strong,.kitchen-tools span {display:block}
-  .kitchen-tools strong {font:500 1.38rem/1.22 Georgia,serif}
-  .kitchen-tools span {margin-top:6px;color:#e2eadf;font-size:.9rem;line-height:1.45}
-  .kitchen-tools a::after {content:'→';position:absolute;right:12px;top:16px;color:#e4ecad}
-  .kitchen-tools a:hover {background:#245441}
-  .kitchen-tools a:focus-visible {outline:3px solid #e4ecad;outline-offset:0}
-  @media(max-width:740px){
-    .kitchen-tools {grid-template-columns:1fr;padding:8px}
-    .kitchen-tools a+a {border-left:0;border-top:1px solid #527265}
+
+  .selection{background:#f7f7f7;color:#242424;padding:42px 0}
+  .selection h2{font:900 clamp(1.45rem,2.25vw,1.9rem)/1.2 system-ui;letter-spacing:-.03em;text-align:center;margin-bottom:22px}
+  .selection .cards{position:relative;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px}
+  .selection .cards::before{content:'';position:absolute;bottom:-19px;left:-14px;width:144px;height:58px;background:radial-gradient(#242424 1.6px,transparent 2px) 0 0/14px 14px}
+  .selection :global(.rcard){border-radius:0;border:0;box-shadow:0 3px 8px #0002}
+  .selection :global(.rcard picture img){aspect-ratio:8/11}
+  .selection :global(.rbody){padding:12px 8px;justify-content:center;text-align:center}
+  .selection :global(.rtitle){font:750 1rem/1.26 system-ui;letter-spacing:-.02em;color:#242424;margin:0;text-wrap:balance}
+  .selection :global(.rtag),.selection :global(.rmeta){display:none}
+  .fresh :global(.rmeta .time){padding:0;background:transparent;color:#242424}
+  @media(max-width:980px){.selection .cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
+  @media(max-width:600px){.selection .cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}
+  @media(prefers-reduced-motion:reduce){.selection :global(.rcard:hover){transform:none}}
+  .tools-title{border-top:4px double #242424;text-align:center;padding:30px 0 0;color:#242424}
+  .tools-title span,.yellow-feature a{display:inline-block;font:800 .8rem system-ui;letter-spacing:.1em;text-transform:uppercase;padding:8px 16px;background:#ffdf20}
+  .tools-title h2{font:900 clamp(1.45rem,3vw,1.9rem)/1.2 system-ui;letter-spacing:-.03em;margin-top:8px}
+  .kitchen-tools{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.4vw,36px);padding:78px 0 44px}
+  .kitchen-tools a{border:1.5px solid #222;background:white;color:#222;text-align:center;display:flex;flex-direction:column;align-items:center;padding:0 20px 24px;gap:12px}
+  .kitchen-tools img{margin-top:-55px;object-fit:cover;border-radius:50%;border:5px solid white;box-shadow:0 2px 6px #0002}
+  .kitchen-tools strong{font:850 1.24rem/1.2 system-ui;letter-spacing:-.025em}
+  .kitchen-tools span{margin-bottom:10px}
+  .kitchen-tools a::after{content:'Ouvrir →';margin-top:auto;letter-spacing:.1em;text-transform:uppercase;font:800 .85rem system-ui}
+  .kitchen-tools a:hover{border-color:#222;box-shadow:inset 0 -5px #ffdf20}
+  .yellow-feature{background:#ffdf20;color:#242424;padding:24px 18px;display:flex;justify-content:center;align-items:center;gap:20px;flex-wrap:wrap;text-align:center}
+  .yellow-feature strong{font:900 clamp(1.24rem,2.2vw,1.75rem)/1.2 system-ui;letter-spacing:-.035em}
+  .yellow-feature a{padding:15px 20px;border:2px solid currentColor}
+  .yellow-feature a:hover{background:#242424;color:white;border-color:#242424}
+  .fresh .row{align-items:center;gap:14px}
+  .fresh .row::after{content:'';flex:1;height:1px;background:#777}
+  .fresh .all-arrow{order:1;display:grid;place-items:center;flex:none;width:48px;height:48px;border-radius:50%;background:#242424;color:#ffdf20;font-size:1.5rem}
+  .fresh .all-arrow:hover,.ingredient-links a:hover{background:#ffdf20;color:#222}
+  .fresh #dernieres-recettes{color:#242424;scroll-margin-top:114px;font-size:clamp(1.35rem,2.4vw,1.95rem)}
+  .fresh .cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+  .fresh :global(.rcard){border:none;border-radius:0;box-shadow:0 3px 9px #0002}
+  .fresh :global(.rcard picture img){aspect-ratio:1/1}
+  .fresh :global(.rbody){padding:12px;text-align:center}
+  .fresh :global(.rtag){display:none}
+  .fresh :global(.rcard .rtitle){font:750 clamp(.95rem,1.25vw,1.14rem)/1.3 system-ui;letter-spacing:-.015em;margin:0 0 12px;color:#242424;text-wrap:pretty}
+  .ingredient-links{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:24px}
+  .ingredient-links a{display:flex;gap:8px;align-items:center;justify-content:center;min-height:52px;background:#242424;color:white;font:800 .95rem system-ui}
+  .ingredient-links span{border-radius:50%;background:black;color:white;width:24px;text-align:center;line-height:24px}
+  @media(max-width:800px){
+    .fresh .cards,.ingredient-links{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+    .ingredient-links a:last-child{grid-column:1/-1}
+    .fresh :global(.rbody){padding:9px}
+    .fresh :global(.rmeta){flex-wrap:wrap;gap:4px;font-size:.73rem}
+    .kitchen-tools{grid-template-columns:1fr;gap:68px}
   }
+  @media(prefers-reduced-motion:reduce){.fresh :global(.rcard:hover){transform:none}}
   .hero {grid-template-columns:minmax(0,1fr) minmax(0,.95fr);align-items:center;padding-block:32px;border-top:1px solid #d5dad4}
   .hero-content {padding:0}
   .hero h2 {font:900 clamp(2.3rem,4.4vw,3.8rem)/1.02 system-ui,sans-serif;margin-bottom:12px;line-height:1.02;letter-spacing:-.045em;color:#214739}
@@ -309,6 +366,12 @@ const jsonLd = {
     .home-categories .tile img{aspect-ratio:1.04}
     .home-categories .tile p{padding:6px 10px;font-size:1rem}
     .home-categories .seeall{font-size:.8rem}
+  }
+  @media(min-width:541px) and (max-width:700px){
+    .home-categories{padding:25px 20px}
+    .home-categories .cattiles{gap:24px 20px}
+    .home-categories .tile img{aspect-ratio:1.19}
+    .home-categories .tile p{font-size:1.22rem;padding:5px 15px}
   }
   @media(max-width:370px){.home-categories .h2{font-size:1.25rem}}
 </style>

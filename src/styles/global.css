@@ -193,3 +193,13 @@ body>header{background:#fff;box-shadow:0 2px 6px #0001}
 .ag-edition,.ag-find{background:#ffde20;color:#232323}
 @media(min-width:1101px){body>header .bar{max-width:1280px;gap:12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+@media screen{
+  html[data-season] body>header,body>header{background:white;border-bottom:0;box-shadow:none}
+  body[data-page-type="homepage"]{background:#fff}
+  body>header .bar{height:72px;padding-inline:6px;gap:5px}
+  body>header .ag-find{background:#ffdf20;color:#222}
+  @media(min-width:1101px){body>header .bar{height:100px;padding-inline:20px;gap:clamp(15px,1.9vw,30px)}}
+}
+
+@media screen and (min-width:1101px){html{scroll-padding-top:20px}}

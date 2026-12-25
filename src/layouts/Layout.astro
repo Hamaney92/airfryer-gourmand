@@ -80,7 +80,7 @@ const year = new Date().getFullYear();
     {jsonLd && (
       <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} is:inline />
     )}
-  <noscript><style is:inline>@media(max-width:1100px){header .bar{height:auto;min-height:64px;flex-wrap:wrap;padding-bottom:12px}header .mobile-menu-trigger{display:none}header .cats{display:flex;width:100%;flex-wrap:wrap;gap:4px 16px}header .cats a{display:flex;align-items:center;min-height:44px}}</style></noscript>
+  <noscript><style is:inline>@media(max-width:1100px){body>header{position:static}body>header .bar{height:auto!important;min-height:64px;flex-wrap:wrap;padding-bottom:12px}header .mobile-menu-trigger{display:none}header .cats{display:flex;width:100%;flex-wrap:wrap;gap:4px 16px}header .cats a{display:flex;align-items:center;min-height:44px}}</style></noscript>
 </head>
   <body data-page-type={pageType}>
     <a class="skip-link" href="#main-content">Aller au contenu</a>
