@@ -1,3 +1,4 @@
+import {initExpress} from './meal-express-client.mjs';
 import {searchRecipes,pantryCheck} from '../lib/meal-search.mjs';
 import {conversationSteps,questions,emptyConversation,nextStep,answer,complete,fromURL,toSearchParams,displayAnswer,searchOptions,aiQuery} from '../lib/meal-conversation.mjs';
 import {trackMealEvent} from '../lib/meal-analytics.mjs';
@@ -9,8 +10,17 @@ const loader=document.querySelector('[data-meal-loader]'),grid=el('meal-results-
 const summary=el('results-summary'),title=el('results-title'),note=el('search-note'),retry=el('meal-retry'),update=el('conversation-update');
 const readState = () => fromURL(history.state?.afgMeal ?? location.search);
 let state=readState(),editKey=null,wasEditing=false,catalogPromise,controller,menu,run=0,busy=false;
+let localOnly=history.state?.afgExpress===true;
+const more=el('meal-more');
+const showExpress=initExpress(next=>{
+  const started=!state.q;
+  state=next;localOnly=true;editKey=null;wasEditing=false;
+  writeState('pushState');render();
+  if(started)trackMealEvent('meal_search_started');
+  search(true);
+});
 function writeState(method) {
-  history[method]({ ...history.state, afgMeal: toSearchParams(state).toString() }, '', location.pathname + location.search);
+  history[method]({ ...history.state, afgExpress:localOnly, afgMeal: toSearchParams(state).toString() }, '', location.pathname + location.search);
 }
 const node=(tag,text,className)=>{const e=document.createElement(tag);if(text)e.textContent=text;if(className)e.className=className;return e;};
 const quick={q:['Repas du soir','Poulet rapide','Végétarien'],type:['Un plat principal','Un encas','Peu importe'],pantry:[],people:['1','2','4','6'],time:['20 min','30 min','45 min','Peu importe']};
@@ -26,7 +36,7 @@ function render(focus=false){
     const exchange=node('div',null,'conversation-exchange'),prompt=node('p',questions[key],'conversation-prompt'),response=node('div',null,'conversation-answer');
     response.append(node('p',displayAnswer(state,key)));const change=node('button','Modifier','conversation-secondary');change.type='button';change.setAttribute('aria-label',`Modifier : ${questions[key]}`);change.addEventListener('click',()=>edit(key));response.append(change);exchange.append(prompt,response);historyBox.append(exchange);
   }
-  const key=editKey||nextStep(state);form.hidden=!key;review.hidden=!!key;error.hidden=true;input.removeAttribute('aria-invalid');
+  const key=editKey||nextStep(state);showExpress(state,key,!!editKey);form.hidden=!key;review.hidden=!!key;error.hidden=true;input.removeAttribute('aria-invalid');
   if(key){
     el('conversation-step').textContent=wasEditing?'Modifier votre réponse':`Étape ${steps.indexOf(key)+1} sur ${steps.length}`;
     el('conversation-question').textContent=questions[key];el('conversation-help').textContent=hints[key]||'';
@@ -76,14 +86,14 @@ async function catalog(){if(!catalogPromise)catalogPromise=fetch('/recherche/cat
 async function search(focus=false, measure=focus){
   if(busy||nextStep(state))return;
   const snapshot={...state},id=++run;controller?.abort();controller=new AbortController();const current=controller;
-  grid.replaceChildren();note.textContent='';retry.hidden=true;region.hidden=false;setBusy(true);title.textContent='Je cherche dans nos recettes…';summary.textContent='';
+  more.hidden=true;more.onclick=null;grid.replaceChildren();note.textContent='';retry.hidden=true;region.hidden=false;setBusy(true);title.textContent='Je cherche dans nos recettes…';summary.textContent='';
   const timeout=setTimeout(()=>current.abort(),12000);
   try{
     const data=await catalog();if(id!==run)return;menu.setPeople(snapshot.people);
     const options=searchOptions(snapshot);let result=searchRecipes(data,snapshot.q,null,options),usedAI=false,aiUnavailable=false;
     const text=aiQuery(snapshot);
     // One final interpretation at most. Explicit local constraints are reapplied after AI.
-    if(!['exact','ideas','sides','unsupported'].includes(result.kind)&&text.length<=300){
+    if(!localOnly&&!['exact','ideas','sides','unsupported'].includes(result.kind)&&text.length<=300){
       try{
         const response=await fetch('https://airfryer-assistant-pilote.youssef-hamane-00.workers.dev/api/recherche',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({query:text}),signal:current.signal});
         if(!response.ok)throw Error();const body=await response.json();
@@ -95,10 +105,21 @@ async function search(focus=false, measure=focus){
     labels.sides=['Des accompagnements pour composer votre assiette','Aucun plat principal du catalogue ne correspond à ces réponses. Ces accompagnements respectent les filtres appliqués. Vous pouvez aussi modifier le temps disponible.'];
     [title.textContent,summary.textContent]=labels[result.kind];
     if(result.reason==='horse-chestnut')summary.textContent='Les marrons d’Inde ne sont pas comestibles. Utilisez uniquement des châtaignes comestibles.';
-    result.items.forEach(item=>grid.append(card(item,result.kind,snapshot)));
+    let shown=0;
+    function appendIdeas(){
+      const start=shown;
+      for(const item of result.items.slice(start,start+3)){
+        grid.append(card(item,result.kind,snapshot));
+        shown++;
+      }
+      more.hidden=shown>=result.items.length;
+      if(start) grid.children[start]?.querySelector('h3 a')?.focus();
+    }
+    appendIdeas();
+    more.onclick=appendIdeas;
     if(measure) trackMealEvent('meal_search_completed', {outcome: result.kind, result_count: result.items.length});
     retry.hidden=result.items.length>0;el('meal-retry-button').hidden=false;
-    note.textContent=aiUnavailable?'L’aide IA est indisponible pour le moment. Voici les correspondances locales du catalogue.':usedAI?'Recherche aidée par l’IA, résultats issus de notre catalogue.':'';
+    note.textContent=localOnly?'Mode express · Recherche locale sans appel à l’IA.':aiUnavailable?'L’aide IA est indisponible pour le moment. Voici les correspondances locales du catalogue.':usedAI?'Recherche aidée par l’IA, résultats issus de notre catalogue.':'';
     if(focus)title.focus();
   }catch{if(id===run){title.textContent='La recherche n’a pas pu se charger';summary.textContent='Vos réponses sont conservées. Réessayez ou ouvrez le catalogue des recettes.';retry.hidden=false;if(focus)title.focus();}}
   finally{clearTimeout(timeout);if(id===run)setBusy(false);}
@@ -106,9 +127,9 @@ async function search(focus=false, measure=focus){
 form.addEventListener('submit',e=>{e.preventDefault();submit(input.value);});
 skip.addEventListener('click',()=>submit(''));early.addEventListener('click',finish);
 update.addEventListener('click',finish);el('conversation-edit').addEventListener('click',()=>edit('q'));
-el('conversation-restart').addEventListener('click',()=>{cancelResults();state=emptyConversation();editKey=null;wasEditing=false;writeState('pushState');render(true);});
+el('conversation-restart').addEventListener('click',()=>{cancelResults();state=emptyConversation();localOnly=false;editKey=null;wasEditing=false;writeState('pushState');render(true);});
 el('meal-change-pantry').addEventListener('click',()=>edit('pantry'));el('meal-change-time').addEventListener('click',()=>edit('time'));el('meal-retry-button').addEventListener('click',()=>search(true));
-window.addEventListener('popstate',()=>{cancelResults();state=readState();editKey=null;wasEditing=false;render();if(!nextStep(state))search();});
+window.addEventListener('popstate',()=>{cancelResults();state=readState();localOnly=history.state?.afgExpress===true;editKey=null;wasEditing=false;render();if(!nextStep(state))search();});
 const entered = window.__afgMealEntry && Boolean(state.q);
 if (entered) trackMealEvent('meal_search_started');
 render();if(!nextStep(state))search(false, entered);

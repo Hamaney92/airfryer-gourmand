@@ -1,0 +1,34 @@
+<div id="express-entry" hidden>
+  <button type="button" id="express-toggle" aria-controls="express-form" aria-expanded="false">Recherche express <span>Tout en une étape →</span></button>
+  <form id="express-form" hidden>
+    <label for="express-query">Une envie ou des ingrédients</label>
+    <input id="express-query" required minlength="2" maxlength="300" autocomplete="off" placeholder="Poulet pour 4 personnes en 20 min" />
+    <div class="express-fields">
+      <label>Personnes<select id="express-people">{Array.from({length:12},(_,i)=><option value={i+1} selected={i===1}>{i+1}</option>)}</select></label>
+      <label>Temps total<select id="express-time"><option value="">Sans limite</option>{[15,20,30,45,60].map(t=><option value={t}>{t} min</option>)}</select></label>
+    </div>
+    <label for="express-style">Cuisine</label>
+    <select id="express-style"><option value="">Toutes les idées</option><option value="végétarien">Végétarienne</option><option value="vegan">Végétalienne</option></select>
+    <p>Durée et personnes indiquées dans la phrase prioritaires. Vérifiez les ingrédients. Allergies non prises en charge.</p>
+    <div class="express-save">
+      <button type="button" id="express-save">Mémoriser les portions et la durée ici</button>
+      <button type="button" id="express-forget" hidden>Effacer mes réglages</button>
+    </div>
+    <p role="status" id="express-status"></p>
+    <button class="express-go" type="submit">Trouver mes recettes →</button>
+    <p>Recherche dans le catalogue, sans appel à l’IA.</p>
+  </form>
+</div>
+<style>
+  #express-entry{margin-bottom:20px;color:#242424}
+  #express-entry button,#express-entry select,#express-entry input{min-height:44px;font:inherit;color:inherit}
+  #express-entry button{cursor:pointer}
+  #express-toggle,.express-go{display:flex;width:100%;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:4px;padding:12px 14px;border:0;background:#ffde28;font-weight:800!important}
+  #express-toggle span{font-size:.87rem;font-weight:500}
+  #express-form label{display:block;margin-top:12px;font-weight:700}
+  #express-form input,#express-form select{display:block;width:100%;min-width:0;padding:9px;border:1px solid #999;background:white;margin-top:5px;border-radius:4px;font-weight:400}
+  .express-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  #express-form p{font-size:.9rem;line-height:1.45;margin:10px 0}
+  .express-save button{background:none;border:none;text-decoration:underline;padding:0 6px 0 0;text-align:left;font-size:.92rem!important}
+  #express-form .express-go{background:#242424;color:white;justify-content:center}
+</style>

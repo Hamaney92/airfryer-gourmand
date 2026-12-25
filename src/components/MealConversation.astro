@@ -1,7 +1,9 @@
 ---
+import MealExpress from './MealExpress.astro';
 import CompanionLoader from './CompanionLoader.astro';
 ---
 <section class="meal-conversation" aria-label="Composer votre recherche" data-conversation>
+  <MealExpress />
   <div id="conversation-history" class="conversation-history"></div>
   <p id="conversation-announcement" class="conversation-sr" aria-live="polite"></p>
   <form id="conversation-form" novalidate>
