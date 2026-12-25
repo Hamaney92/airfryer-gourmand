@@ -1,0 +1,102 @@
+---
+import ProductIllustration from './ProductIllustration.astro';
+import { amazonSearch } from '../lib/site';
+
+const meals: Record<string, string> = {
+  'saumon-air-fryer': 'Saumon et frites',
+  'frites-maison-air-fryer': 'Frites et poulet',
+  'carotte-air-fryer': 'Carottes et saumon',
+};
+const meal = meals[Astro.props.slug];
+const models = [
+  { visual: 'af400', id: 'ninja-af400eu', name: 'Ninja Foodi MAX AF400EU', label: 'Côte à côte',
+    tip: 'Les deux poignées sont à la même hauteur. Prévoyez de la largeur sur le plan de travail.' },
+  { visual: 'stack', id: 'ninja-sl400eu', name: 'Ninja Double Stack XL SL400EU', label: 'Superposés',
+    tip: 'Vous gagnez en largeur. Vérifiez la profondeur disponible et la hauteur sous les placards.' },
+] as const;
+---
+{meal && (
+  <details class="duo" data-duo>
+    <summary>
+      <span>{meal} en même temps ?<small>Comparer deux air fryers à double panier</small></span>
+    </summary>
+    <p>Pour un repas occasionnel, un seul panier suffit si vous cuisez en deux fois. Pour servir les deux plats ensemble, la fonction SYNC décale le départ de la cuisson la plus courte.</p>
+    <p>Ces deux modèles de 9,5 L se distinguent surtout par la disposition des tiroirs. Mesurez aussi la place pour les ouvrir.</p>
+    <div class="disclosure">Liens affiliés Amazon · Nous pouvons toucher une commission sur vos achats.</div>
+    <div class="choices">
+      {models.map(m => (
+        <div class="choice">
+          <strong>{m.label}</strong>
+          <ProductIllustration id={m.visual} />
+          <b>{m.name}</b>
+          <p>{m.tip}</p>
+          <a href={amazonSearch(m.name)} data-affiliate-network="amazon" data-product-id={m.id}
+             data-product-name={m.name} data-placement="recipe_dual_basket" data-page-type="recipe"
+             target="_blank" rel="sponsored nofollow noopener"
+             aria-label={'Chercher ' + m.name + ' sur Amazon (nouvel onglet)'}>Chercher sur Amazon ↗</a>
+        </div>
+      ))}
+    </div>
+    <a class="guide" href="/guides/meilleur-air-fryer-double-panier/">Voir aussi le modèle Moulinex et le guide complet →</a>
+  </details>
+)}
+<style>
+  .duo{border-block:1px solid #252525;margin:20px 0;color:#242424;font:16px/1.5 Arial,sans-serif}
+  .duo summary{cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0;font-size:1.13rem;font-weight:800;line-height:1.3}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:'+';background:#ffde28;border-radius:50%;width:36px;flex:none;text-align:center;font:700 25px/36px Arial}
+  details[open] summary::after{content:'−'}
+  summary small{display:block;font:normal 15px/1.4 Arial;margin-top:3px}
+  .duo p{margin:0 0 14px;font:inherit}
+  .disclosure{font-size:14px;margin-bottom:16px}
+  .choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr));gap:22px}
+  .choice{display:flex;flex-direction:column}
+  .choice strong{align-self:start;background:#ffde28;padding:3px 10px}
+  .choice b{margin-bottom:5px;font-size:17px}
+  .choice a{margin-top:auto;background:#242424;color:white;padding:13px 6px;font-weight:bold;text-align:center;text-decoration:none}
+  .choice a:hover,.choice a:focus-visible{background:#ffde28;color:#222}
+  .duo .guide{display:inline-block;color:inherit;margin:18px 0;text-decoration:underline}
+  @media print{.duo{display:none}}
+</style>
+{meal && <script is:inline>
+  (() => {
+    const box = document.querySelector('[data-duo]');
+    if (!box || location.hostname !== 'airfryergourmand.fr' || window.__afgMealLocationBlocked ||
+        !window.IntersectionObserver) return;
+    const pending = new Map();
+    const seen = new Set();
+    function cancel(el) {
+      clearTimeout(pending.get(el));
+      pending.delete(el);
+    }
+    const observer = new IntersectionObserver(entries => {
+      for (const {target, intersectionRatio} of entries) {
+        cancel(target);
+        if (!box.open || document.hidden || seen.has(target) || intersectionRatio < 0.5) continue;
+        pending.set(target, setTimeout(() => {
+          pending.delete(target);
+          if (!box.open || document.hidden || typeof window.gtag !== 'function') return;
+          const { productId, productName, placement } = target.dataset;
+          window.gtag('event', 'affiliate_offer_view', {
+            product_id: productId, product_name: productName, placement,
+            page_id: location.pathname, page_type: 'recipe', affiliate_network: 'amazon'
+          });
+          seen.add(target);
+          observer.unobserve(target);
+        }, 1000));
+      }
+    }, { threshold: 0.5 });
+    function update() {
+      observer.disconnect();
+      pending.forEach((_, el) => cancel(el));
+      if (box.open && !document.hidden) {
+        box.querySelectorAll('a[data-product-id]').forEach(el => {
+          if (!seen.has(el)) observer.observe(el);
+        });
+      }
+    }
+    box.addEventListener('toggle', update);
+    document.addEventListener('visibilitychange', update);
+    update();
+  })();
+</script>}
