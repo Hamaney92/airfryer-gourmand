@@ -1,5 +1,4 @@
 ---
-import ProductIllustration from './ProductIllustration.astro';
 import { amazonSearch } from '../lib/site';
 
 const meals: Record<string, string> = {
@@ -9,9 +8,9 @@ const meals: Record<string, string> = {
 };
 const meal = meals[Astro.props.slug];
 const models = [
-  { visual: 'af400', id: 'ninja-af400eu', name: 'Ninja Foodi MAX AF400EU', label: 'Côte à côte',
+  { width: '41,5', depth: '27', height: '32,5', source: 'https://www.sharkninja.es/freidora-de-aire-doble-ninja-95-l-6-funciones-negro/AF400EU.html', id: 'ninja-af400eu', name: 'Ninja Foodi MAX AF400EU', label: 'Côte à côte',
     tip: 'Les deux poignées sont à la même hauteur. Prévoyez de la largeur sur le plan de travail.' },
-  { visual: 'stack', id: 'ninja-sl400eu', name: 'Ninja Double Stack XL SL400EU', label: 'Superposés',
+  { width: '28', depth: '47', height: '38,5', source: 'https://www.sharkninja.fr/air-fryer-ninja-doublestack-xl-verticale--9.5l-6-en-1-gris/SL400EU.html', id: 'ninja-sl400eu', name: 'Ninja Double Stack XL SL400EU', label: 'Superposés',
     tip: 'Vous gagnez en largeur. Vérifiez la profondeur disponible et la hauteur sous les placards.' },
 ] as const;
 ---
@@ -21,14 +20,22 @@ const models = [
       <span>{meal} en même temps ?<small>Comparer deux air fryers à double panier</small></span>
     </summary>
     <p>Pour un repas occasionnel, un seul panier suffit si vous cuisez en deux fois. Pour servir les deux plats ensemble, la fonction SYNC décale le départ de la cuisson la plus courte.</p>
-    <p>Ces deux modèles de 9,5 L se distinguent surtout par la disposition des tiroirs. Mesurez aussi la place pour les ouvrir.</p>
+    <figure class="formats">
+      <img src="/img/product-visuals/ninja-formats-95.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="Deux formats Ninja illustrés sur le même plan de travail, tiroirs côte à côte à gauche et superposés à droite." />
+      <figcaption>Illustration des formats · Les poignées et commandes diffèrent des modèles réels.</figcaption>
+    </figure>
+    <p><b>9,5 L chacun, mais quelle place sur le plan de travail ?</b> Le modèle vertical prend 13,5 cm de moins en largeur et 20 cm de plus en profondeur. Prévoyez aussi de la place pour ouvrir les tiroirs.</p>
     <div class="disclosure">Liens affiliés Amazon · Nous pouvons toucher une commission sur vos achats.</div>
     <div class="choices">
       {models.map(m => (
         <div class="choice">
           <strong>{m.label}</strong>
-          <ProductIllustration id={m.visual} />
           <b>{m.name}</b>
+          <dl>
+            <div><dt>Largeur</dt><dd>{m.width} cm</dd></div>
+            <div><dt>Profondeur</dt><dd>{m.depth} cm</dd></div>
+            <div><dt>Hauteur</dt><dd>{m.height} cm</dd></div>
+          </dl>
           <p>{m.tip}</p>
           <a href={amazonSearch(m.name)} data-affiliate-network="amazon" data-product-id={m.id}
              data-product-name={m.name} data-placement="recipe_dual_basket" data-page-type="recipe"
@@ -37,6 +44,7 @@ const models = [
         </div>
       ))}
     </div>
+    <div class="sources">Photos du fabricant · <a href={models[0].source} hreflang="es">AF400EU (ES)</a> · <a href={models[1].source}>SL400EU (FR)</a></div>
     <a class="guide" href="/guides/meilleur-air-fryer-double-panier/">Voir aussi le modèle Moulinex et le guide complet →</a>
   </details>
 )}
@@ -49,6 +57,14 @@ const models = [
   summary small{display:block;font:normal 15px/1.4 Arial;margin-top:3px}
   .duo p{margin:0 0 14px;font:inherit}
   .disclosure{font-size:14px;margin-bottom:16px}
+  .duo .formats{margin:0 0 16px}
+  .formats img{display:block;width:100%;height:auto}
+  .formats figcaption,.duo .sources{font:14px/1.45 Arial;color:#555;margin-top:8px}
+  .duo .sources a{color:inherit;text-decoration:underline}
+  .choice dl{margin:6px 0 12px}
+  .choice dl div{display:flex;justify-content:space-between;border-bottom:1px solid #ccc;padding:5px 0}
+  .choice dd{margin:0;font-weight:bold}
+  .choice strong{margin-bottom:8px}
   .choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr));gap:22px}
   .choice{display:flex;flex-direction:column}
   .choice strong{align-self:start;background:#ffde28;padding:3px 10px}
