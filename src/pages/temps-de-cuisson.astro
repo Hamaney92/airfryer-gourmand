@@ -1,19 +1,11 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { SITE, getPublishedRecipes, catInfo } from '../lib/site';
+import { SITE } from '../lib/site';
+import { cookingGroups } from '../lib/cooking-table';
 
-// Tableau des temps construit à partir des recettes publiées (source unique de vérité).
-const recipes = await getPublishedRecipes();
-const rows = recipes
-  .map((r) => ({
-    title: r.data.title.split(' au air fryer')[0].split(' :')[0],
-    slug: r.id,
-    cat: catInfo(r.data.category).label,
-    temp: r.data.temp,
-    time: (r.data.prepTime ?? 0) + (r.data.cookTime ?? 0) - (r.data.prepTime ?? 0),
-    cook: r.data.cookTime,
-  }))
-  .sort((a, b) => a.title.localeCompare(b.title, 'fr'));
+const rows = Object.entries(await cookingGroups())
+  .flatMap(([cat, items]) => items.map(item => ({ ...item, cat })))
+  .sort((a, b) => a.nom.localeCompare(b.nom, 'fr'));
 
 const title = 'Temps de cuisson air fryer : tableau + convertisseur four → air fryer';
 const description =
@@ -73,7 +65,7 @@ const jsonLd = {
       <tbody>
         {rows.map((r) => (
           <tr>
-            <td class="t"><a href={`/recettes/${r.slug}/`} style="color:var(--brand-d)">{r.title}</a></td>
+            <td class="t"><a href={`/recettes/${r.slug}/`} style="color:var(--brand-d)">{r.nom}</a></td>
             <td>{r.cat}</td>
             <td>{r.temp}</td>
             <td>{r.cook} min</td>

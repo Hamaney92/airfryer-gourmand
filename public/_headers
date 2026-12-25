@@ -11,3 +11,6 @@
 /recherche/catalogue.json
   Cache-Control: public, max-age=300
   X-Robots-Tag: noindex
+
+/tableau-temps-cuisson-air-fryer.pdf
+  Cache-Control: public, max-age=0, must-revalidate
