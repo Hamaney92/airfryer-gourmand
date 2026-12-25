@@ -4,26 +4,11 @@
 // et le premier capteur d'emails. On lui donne sa propre page (au lieu d'un bloc perdu sur
 // /temps-de-cuisson/) pour qu'elle puisse ranker seule et servir d'aimant.
 import Layout from '../layouts/Layout.astro';
-import { SITE, getPublishedRecipes, catInfo } from '../lib/site';
+import { SITE } from '../lib/site';
+import { cookingGroups } from '../lib/cooking-table';
 
-const recipes = await getPublishedRecipes();
-const rows = recipes
-  .map((r) => ({
-    nom: r.data.title.split(' au air fryer')[0].split(' à l')[0].split(' :')[0],
-    slug: r.id,
-    cat: catInfo(r.data.category).label,
-    temp: r.data.temp,
-    cook: r.data.cookTime,
-    servings: r.data.servings,
-  }))
-  .filter((r) => r.temp && r.cook)
-  .sort((a, b) => a.nom.localeCompare(b.nom, 'fr'));
-
-const parCat = rows.reduce((acc: Record<string, typeof rows>, r) => {
-  (acc[r.cat] ||= []).push(r);
-  return acc;
-}, {});
-
+const parCat = await cookingGroups();
+const rows = Object.values(parCat).flat();
 const categoryId = (label: string) => 'cuisson-' + label.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-');
 
 const title = 'Tableau des temps de cuisson air fryer à imprimer (PDF gratuit)';
@@ -83,7 +68,7 @@ const jsonLd = [
     <aside class="magnet">
       <div class="magnet-txt">
         <strong>📄 La version à imprimer, gratuite</strong>
-        <p>Deux pages à imprimer et à garder près de ton air fryer pour retrouver les temps et les températures pendant que tu cuisines.</p>
+        <p>{rows.length} préparations classées par catégorie, avec portions, températures et durées. Clique sur un aliment pour ouvrir sa recette ou scanne le QR code après impression.</p>
         <a href="/tableau-temps-cuisson-air-fryer.pdf" download class="magnet-cta" data-placement="cooking_times_page">Télécharger le PDF gratuit →</a>
         <p style="margin:10px 0;color:var(--muted);font-size:.85rem">Sans inscription ni email obligatoire.</p>
       </div>
@@ -177,7 +162,7 @@ const jsonLd = [
   const clearButton = document.querySelector<HTMLButtonElement>('#memo-clear');
   const printRows = document.querySelector<HTMLTableSectionElement>('#memo-print-rows');
   const choices = Array.from(document.querySelectorAll<HTMLInputElement>('[data-memo-choice]'));
-  const normalize = (value: string) => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+  const normalize = (value: string) => value.replace(/œ/gi, 'oe').replace(/[-’']/g, ' ').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
   if (search && searchBox && status) {
     searchBox.hidden = false;
     search.addEventListener('input', () => {
@@ -186,7 +171,8 @@ const jsonLd = [
       for (const section of sections) {
         let matches = 0;
         for (const row of section.querySelectorAll<HTMLTableRowElement>('tr[data-food]')) {
-          const found = normalize(row.dataset.food || '').includes(query);
+          const food = normalize(row.dataset.food || '');
+          const found = query.split(/\s+/).every(word => food.includes(word));
           row.hidden = !found;
           if (found) matches += 1;
         }
@@ -259,6 +245,17 @@ const jsonLd = [
   .memo-select input{width:20px;height:20px;accent-color:var(--brand)}
   .memo-select:focus-within{outline:3px solid var(--brand-d);outline-offset:2px;border-radius:6px}
   .memo-sr-only{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+  @media screen and (max-width:620px){
+    [data-cooking-category] .rectable tr{display:grid;grid-template-columns:1fr 1fr 1fr;align-items:center;border-bottom:1px solid var(--line);padding:6px 0}
+    [data-cooking-category] .rectable tr[hidden]{display:none}
+    [data-cooking-category] .rectable td{padding:3px 4px;border:none;font-size:.94rem}
+    [data-cooking-category] .rectable td:first-child{grid-column:1/3;display:flex;align-items:center;font-weight:700}
+    [data-cooking-category] .rectable td:last-child{grid-column:3;grid-row:1;text-align:right;font-size:.83rem}
+    [data-cooking-category] .rectable td:last-child a{display:inline-block;padding:12px 0}
+    [data-cooking-category] .rectable td:nth-child(3){text-align:center}
+    [data-cooking-category] .rectable td:nth-child(4){text-align:right}
+    [data-cooking-category] .rectable thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  }
   .memo-print{display:none}
   @media print{
     .memo-controls,.memo-select{display:none!important}

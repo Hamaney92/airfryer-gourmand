@@ -8,7 +8,7 @@ import { resolve, join, sep, extname } from 'node:path';
 const require = createRequire(import.meta.url);
 const { chromium } = require(process.argv[2] || 'playwright');
 const dist = resolve('dist');
-const output = resolve('../../outputs/cooking-memo-2026-10-30/worker');
+const output = resolve(process.argv[4] || '../../outputs/cooking-memo-2026-10-30/worker');
 await mkdir(output, { recursive: true });
 const server = createServer((req, res) => {
   let file = resolve(dist, '.' + decodeURIComponent(new URL(req.url, 'http://localhost').pathname));
@@ -24,7 +24,7 @@ const browser = await chromium.launch({ headless: true, ...(process.argv[3] ? { 
 const observations = [];
 const pagePath = '/tableau-temps-cuisson-air-fryer/';
 try {
-  for (const width of [390, 768, 1440]) {
+  for (const width of [320, 390, 768, 1440]) {
     const context = await browser.newContext({ viewport: { width, height: 844 }, reducedMotion: 'reduce' });
     await context.route('**/*', route => new URL(route.request().url()).origin === origin ? route.continue() : route.abort());
     const page = await context.newPage();
@@ -47,6 +47,15 @@ try {
     assert.ok(await choices.first().evaluate(el => parseFloat(getComputedStyle(el.closest('label')).outlineWidth) >= 2));
     await page.keyboard.press('Space');
     assert.equal(await choices.first().isChecked(), true);
+    for (const query of ['oeuf dur', 'chou fleur', 'douce patate']) {
+      await page.locator('#food-search').fill(query);
+      assert.ok(await page.locator('tr[data-food]:visible').count() > 0, query);
+    }
+    await page.locator('#food-search').fill('');
+    assert.ok(await page.locator('[data-cooking-category] table').evaluateAll(tables =>
+      tables.every(t => t.parentElement.scrollWidth <= t.parentElement.clientWidth + 1)));
+    await page.locator('tr[data-food]').first().evaluate(row=>row.scrollIntoView({block:'center'}));
+    await page.screenshot({path:join(output,'table-'+width+'.png')});
     const firstName = await choices.first().evaluate(el => el.closest('tr').dataset.food);
     await choices.last().check();
     assert.match(await page.locator('#memo-status').innerText(), /^2 préparations sélectionnées/);
