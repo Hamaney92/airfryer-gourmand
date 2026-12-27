@@ -56,7 +56,7 @@ Saisie 5 min à 200 °C, puis 180 °C. Vise la température à cœur voulue.
 
 **Température à cœur :** 52-55 °C saignant · 58-60 °C à point · 65 °C+ bien cuit.
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : se fier au temps, pas à la température
 
@@ -70,4 +70,4 @@ Chaud, tranché fin avec des pommes de terre ; froid, en salade ou en sandwich �
 
 - avec un [gratin dauphinois](/recettes/gratin-dauphinois-air-fryer/) ou des [pommes de terre sautées au air fryer](/recettes/pommes-de-terre-sautees-air-fryer/) ;
 - une sauce au poivre ou une béarnaise ;
-- pour d'autres viandes, vois le [rôti de porc](/recettes/roti-de-porc-air-fryer/) et le [magret de canard au air fryer](/recettes/magret-de-canard-air-fryer/).
+- pour d'autres viandes, vois le [rôti de veau](/recettes/roti-de-veau-air-fryer/) et le [magret de canard au air fryer](/recettes/magret-de-canard-air-fryer/).

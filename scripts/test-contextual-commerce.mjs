@@ -138,7 +138,7 @@ test('Book offers preserve contextual anti-waste and small portions without forc
     'chataigne-air-fryer': 'anti-gaspi',
     'wrap-air-fryer': 'anti-gaspi',
     'blanc-de-poulet-air-fryer': 'petites-portions',
-    'chipolata-air-fryer': 'collection',
+    'chipolata-de-volaille-air-fryer': 'collection',
     'nems-surgeles-air-fryer': 'collection',
     'samoussa-air-fryer': 'collection',
     'samoussas-surgeles-air-fryer': 'collection',

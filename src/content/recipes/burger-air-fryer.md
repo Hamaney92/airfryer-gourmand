@@ -57,15 +57,15 @@ Le secret d'un bon burger : le **fromage** ajouté en fin de cuisson et le **pai
 | Fromage (à ajouter) | 200 °C | dernière min |
 | Pains à toaster | 200 °C | 2 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : le pain détrempé
 
 Un burger réussi, c'est aussi une question de **montage**. Toaste les pains **après** le steak (2 minutes à 200 °C, face intérieure vers le haut) : légèrement dorés, ils restent croustillants et ne se détrempent pas avec la sauce et la tomate. Et ajoute le **fromage la dernière minute** de cuisson du steak — il fond juste ce qu'il faut.
 
-## Cheeseburger, bacon ou double
+## Cheeseburger, bacon de bœuf ou double
 
-À partir de cette base, tout est permis : **cheeseburger** (cheddar), **bacon burger** (avec du [bacon au air fryer](/recettes/bacon-air-fryer/)), **double steak**, ou version veggie. La sauce (burger, barbecue, moutarde) et les crudités (salade, tomate, oignon, cornichons) font le reste.
+À partir de cette base, tout est permis : **cheeseburger** (cheddar), **bacon burger** (avec du [bacon de bœuf au air fryer](/recettes/bacon-de-boeuf-air-fryer/)), **double steak**, ou version veggie. La sauce (burger, barbecue, moutarde) et les crudités (salade, tomate, oignon, cornichons) font le reste.
 
 ## Pour aller plus loin
 

@@ -37,7 +37,7 @@ faq:
   - q: "Comment avoir des gaufres croustillantes au air fryer ?"
     a: "Pour la version maison, prolongez un peu la cuisson (jusqu'à 10-11 minutes) et une légère pulvérisation d'huile aide. Pour les surgelées, l'air fryer les rend naturellement plus croustillantes que le grille-pain."
   - q: "Comment servir les gaufres au air fryer ?"
-    a: "Tièdes, saupoudrées de sucre glace, nappées de chocolat fondu, de sirop d'érable, de chantilly ou garnies de fruits. Sucrées ou même salées (fromage, jambon) pour une version brunch."
+    a: "Tièdes, saupoudrées de sucre glace, nappées de chocolat fondu, de sirop d'érable, de chantilly ou garnies de fruits. Sucrées ou même salées (fromage, jambon de dinde) pour une version brunch."
 pubDate: 2026-09-16
 ---
 
@@ -54,7 +54,7 @@ Le secret : des **moules en silicone** pour le maison, et l'air fryer pour un r�
 | Maison (moules silicone) | 180 °C | 8–10 min |
 | Surgelées (réchauffage) | 180 °C | 3–4 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Sans gaufrier, avec des moules en silicone
 

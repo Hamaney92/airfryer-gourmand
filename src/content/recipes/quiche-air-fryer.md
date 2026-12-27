@@ -15,13 +15,13 @@ quickAnswer: "Cuis la quiche au air fryer 20 à 30 min à 160-170 °C, dans un m
 ingredients:
   - "1 pâte brisée"
   - "3 œufs, 20 cl de crème, 10 cl de lait"
-  - "150 g de lardons (quiche lorraine)"
+  - "150 g de lardons de dinde (quiche lorraine)"
   - "100 g de fromage râpé"
   - "Sel, poivre, muscade"
 steps:
   - "Étale la pâte dans un moule qui rentre dans le panier, pique le fond."
   - "Bats les œufs avec la crème, le lait, le sel, le poivre et la muscade."
-  - "Répartis les lardons (et le fromage) sur la pâte, verse l'appareil."
+  - "Répartis les lardons de dinde (et le fromage) sur la pâte, verse l'appareil."
   - "Cuis 20 à 30 min à 160-170 °C, jusqu'à ce que le centre soit pris et le dessus doré."
   - "Laisse tiédir quelques minutes avant de démouler et de couper."
 tips:
@@ -57,7 +57,7 @@ Le secret d'une quiche réussie : une **cuisson douce** et le bon **moule**.
 | Sans pâte (flan salé) | 170 °C | 18–25 min |
 | Surgelée | 170 °C | 15–20 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : la température trop haute
 
@@ -65,7 +65,7 @@ L'appareil aux œufs prend lentement et en douceur. À trop forte chaleur, le **
 
 ## Lorraine, sans pâte ou surgelée
 
-La quiche se décline à l'infini : **lorraine** (lardons), aux **légumes**, au **saumon**, en version **sans pâte** (plus légère, façon flan salé), ou tout simplement **surgelée** du commerce. Pique le fond de pâte pour qu'il ne gonfle pas, et surveille la couleur du dessus.
+La quiche se décline à l'infini : **lorraine** (lardons de dinde), aux **légumes**, au **saumon**, en version **sans pâte** (plus légère, façon flan salé), ou tout simplement **surgelée** du commerce. Pique le fond de pâte pour qu'il ne gonfle pas, et surveille la couleur du dessus.
 
 ## Pour aller plus loin
 

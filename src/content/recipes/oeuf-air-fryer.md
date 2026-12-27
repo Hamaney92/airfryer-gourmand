@@ -53,7 +53,7 @@ Les œufs en coquille cuisent **à sec**, posés directement dans le panier. Aju
 | Œuf à la coque | 150 °C | 8 min | Jaune liquide |
 | Œuf au plat | 190 °C | 6 min | Au moule/ramequin huilé |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## L'étape à ne pas sauter : l'eau glacée
 
@@ -61,7 +61,7 @@ Dès la sortie du air fryer, **plonge les œufs en coquille dans un bol d'eau tr
 
 ## Œuf au plat et œuf cocotte
 
-Pour un **œuf au plat**, casse l'œuf dans un petit moule ou ramequin légèrement huilé et cuis 6 minutes à 190 °C. Pour un **œuf cocotte**, ajoute une cuillère de crème et quelques dés de jambon dans le ramequin, et compte 8 à 10 minutes à 160 °C. Simple, sans vaisselle qui déborde.
+Pour un **œuf au plat**, casse l'œuf dans un petit moule ou ramequin légèrement huilé et cuis 6 minutes à 190 °C. Pour un **œuf cocotte**, ajoute une cuillère de crème et quelques dés de jambon de dinde dans le ramequin, et compte 8 à 10 minutes à 160 °C. Simple, sans vaisselle qui déborde.
 
 ## Idées pour les utiliser
 
