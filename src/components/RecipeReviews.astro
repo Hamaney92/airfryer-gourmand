@@ -1,0 +1,256 @@
+---
+interface Props { slug: string; }
+const { slug } = Astro.props;
+const AVATAR_IDS = Array.from({ length: 10 }, (_, i) => `avatar-${String(i + 1).padStart(2, '0')}`);
+---
+<section class="reviews" id="avis" data-reviews data-recette={slug} aria-label="Avis des lecteurs">
+  <h2>Votre avis sur cette recette</h2>
+
+  <div class="reviews-summary" data-reviews-summary aria-live="polite">
+    <span class="reviews-stars" data-reviews-stars aria-hidden="true">☆☆☆☆☆</span>
+    <span data-reviews-summary-text>Chargement des avis…</span>
+  </div>
+
+  <ul class="reviews-list" data-reviews-list></ul>
+  <p class="reviews-empty" data-reviews-empty hidden>Soyez la première personne à donner votre avis sur cette recette.</p>
+  <p class="reviews-offline" data-reviews-offline hidden>Les avis arrivent très bientôt sur cette page.</p>
+
+  <form class="reviews-form" data-reviews-form novalidate>
+    <div class="reviews-grid">
+      <div>
+        <label for="avis-nom">Votre nom *</label>
+        <input id="avis-nom" name="nom" type="text" autocomplete="name" required minlength="2" maxlength="60" />
+      </div>
+      <div>
+        <label for="avis-email">Votre adresse e-mail *</label>
+        <input id="avis-email" name="email" type="email" autocomplete="email" required maxlength="254" />
+      </div>
+    </div>
+
+    <fieldset class="reviews-rate">
+      <legend>Votre note *</legend>
+      <div class="reviews-rate-row">
+        {[5, 4, 3, 2, 1].map((n) => (
+          <label class="rate-star">
+            <input type="radio" name="note" value={n} required />
+            <span aria-hidden="true">★</span>
+            <span class="sr-only">{n} étoile{n > 1 ? 's' : ''} sur 5</span>
+          </label>
+        ))}
+      </div>
+    </fieldset>
+
+    <fieldset class="reviews-avatars">
+      <legend>Votre photo de profil</legend>
+      <p class="reviews-hint">Une photo vous est attribuée au hasard — vous pouvez en choisir une autre.</p>
+      <div class="reviews-avatar-row">
+        {AVATAR_IDS.map((id) => (
+          <label class="avatar-choice">
+            <input type="radio" name="avatar" value={id} />
+            <img src={`/avatars/${id}.svg`} alt="" width="48" height="48" loading="lazy" />
+            <span class="sr-only">Choisir la photo {id}</span>
+          </label>
+        ))}
+      </div>
+    </fieldset>
+
+    <div>
+      <label for="avis-texte">Votre commentaire *</label>
+      <textarea id="avis-texte" name="texte" required minlength="3" maxlength="1000" rows="4"
+        placeholder="Vous avez testé la recette ? Dites-nous ce que vous en avez pensé…"></textarea>
+    </div>
+
+    {/* Honeypot anti-spam : invisible pour les humains, ne pas remplir. */}
+    <div class="reviews-hp" aria-hidden="true">
+      <label>Ne pas remplir<input type="text" name="site_web" tabindex="-1" autocomplete="off" /></label>
+    </div>
+
+    <p class="reviews-privacy">Votre adresse e-mail ne sera jamais publiée ni affichée. Votre commentaire apparaîtra sur la page après validation. <a href="/confidentialite/">Confidentialité</a>.</p>
+
+    <button class="reviews-send" type="submit">Envoyer mon avis</button>
+    <p class="reviews-status" role="status" aria-live="polite" data-reviews-status></p>
+  </form>
+  <noscript><p>Activez JavaScript pour lire et laisser un avis.</p></noscript>
+</section>
+
+<script>
+  const root = document.querySelector('[data-reviews]');
+  if (root) {
+    const slug = root.dataset.recette;
+    const api = `/api/avis?recette=${encodeURIComponent(slug)}`;
+    const starsEl = root.querySelector('[data-reviews-stars]');
+    const summaryText = root.querySelector('[data-reviews-summary-text]');
+    const listEl = root.querySelector('[data-reviews-list]');
+    const emptyEl = root.querySelector('[data-reviews-empty]');
+    const offlineEl = root.querySelector('[data-reviews-offline]');
+    const form = root.querySelector('[data-reviews-form]');
+    const statusEl = root.querySelector('[data-reviews-status]');
+
+    const starLine = (note) => '★★★★★'.slice(0, note) + '☆☆☆☆☆'.slice(0, 5 - note);
+    const fmtDate = (iso) => {
+      try {
+        return new Intl.DateTimeFormat('fr-FR', { dateStyle: 'medium' }).format(new Date(iso));
+      } catch { return ''; }
+    };
+
+    // Photo attribuée au hasard par défaut (le visiteur peut en choisir une autre).
+    const avatarInputs = [...root.querySelectorAll('input[name="avatar"]')];
+    if (avatarInputs.length) {
+      avatarInputs[Math.floor(Math.random() * avatarInputs.length)].checked = true;
+    }
+
+    // N'ajoute aggregateRating au JSON-LD Recipe QUE si des avis approuvés
+    // réels existent pour cette recette (données de l'API, jamais inventées).
+    const injectRating = (summary) => {
+      if (!summary || !summary.count || summary.average == null) return;
+      for (const script of document.querySelectorAll('script[type="application/ld+json"]')) {
+        try {
+          const data = JSON.parse(script.textContent);
+          const items = Array.isArray(data) ? data : [data];
+          const recipe = items.find((x) => x && x['@type'] === 'Recipe');
+          if (recipe) {
+            recipe.aggregateRating = {
+              '@type': 'AggregateRating',
+              ratingValue: summary.average,
+              reviewCount: summary.count,
+            };
+            script.textContent = JSON.stringify(data);
+            return;
+          }
+        } catch { /* JSON-LD illisible : on ne touche à rien. */ }
+      }
+    };
+
+    const render = (data) => {
+      const { summary, comments } = data;
+      if (summary.count > 0) {
+        starsEl.textContent = starLine(Math.round(summary.average));
+        summaryText.textContent = `${String(summary.average).replace('.', ',')} sur 5 — ${summary.count} avis`;
+        emptyEl.hidden = true;
+      } else {
+        starsEl.textContent = '☆☆☆☆☆';
+        summaryText.textContent = 'Pas encore d\u2019avis pour cette recette.';
+        emptyEl.hidden = false;
+      }
+      listEl.replaceChildren(...comments.map((c) => {
+        const li = document.createElement('li');
+        li.className = 'review-card';
+        const img = document.createElement('img');
+        img.src = `/avatars/${c.avatar}.svg`;
+        img.alt = '';
+        img.width = 48; img.height = 48; img.loading = 'lazy';
+        const body = document.createElement('div');
+        const head = document.createElement('div');
+        head.className = 'review-head';
+        const name = document.createElement('strong');
+        name.textContent = c.nom;
+        const stars = document.createElement('span');
+        stars.className = 'review-stars';
+        stars.textContent = starLine(c.note);
+        stars.setAttribute('aria-label', `Note : ${c.note} sur 5`);
+        const date = document.createElement('span');
+        date.className = 'review-date';
+        date.textContent = fmtDate(c.date);
+        head.append(name, stars, date);
+        const text = document.createElement('p');
+        text.textContent = c.texte;
+        body.append(head, text);
+        li.append(img, body);
+        return li;
+      }));
+      injectRating(summary);
+    };
+
+    fetch(api, { headers: { Accept: 'application/json' } })
+      .then((r) => { if (!r.ok) throw new Error('api'); return r.json(); })
+      .then(render)
+      .catch(() => {
+        summaryText.textContent = '';
+        starsEl.textContent = '';
+        offlineEl.hidden = false;
+      });
+
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      statusEl.textContent = '';
+      const fd = new FormData(form);
+      const payload = {
+        recette: slug,
+        nom: fd.get('nom'),
+        email: fd.get('email'),
+        note: Number(fd.get('note')),
+        texte: fd.get('texte'),
+        avatar: fd.get('avatar'),
+        site_web: fd.get('site_web') ?? '',
+      };
+      if (!payload.nom || String(payload.nom).trim().length < 2) { statusEl.textContent = 'Indiquez votre nom (2 caractères minimum).'; return; }
+      if (!payload.email || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(String(payload.email))) { statusEl.textContent = 'Indiquez une adresse e-mail valide.'; return; }
+      if (!Number.isInteger(payload.note) || payload.note < 1 || payload.note > 5) { statusEl.textContent = 'Choisissez une note en cliquant sur les étoiles.'; return; }
+      if (!payload.texte || String(payload.texte).trim().length < 3) { statusEl.textContent = 'Écrivez un petit commentaire (3 caractères minimum).'; return; }
+      const button = form.querySelector('.reviews-send');
+      button.disabled = true;
+      try {
+        const res = await fetch('/api/avis', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify(payload),
+        });
+        const data = await res.json().catch(() => ({}));
+        if (res.ok) {
+          statusEl.textContent = data.message ?? 'Merci ! Votre avis apparaîtra après validation.';
+          form.reset();
+          if (avatarInputs.length) avatarInputs[Math.floor(Math.random() * avatarInputs.length)].checked = true;
+        } else {
+          statusEl.textContent = data.error ?? 'Envoi impossible pour le moment, réessayez plus tard.';
+        }
+      } catch {
+        statusEl.textContent = 'Envoi impossible pour le moment, réessayez plus tard.';
+      } finally {
+        button.disabled = false;
+      }
+    });
+  }
+</script>
+
+<style>
+  .reviews{background:var(--cream);border:1px solid #e8c7a9;border-radius:16px;padding:22px;margin:26px 0}
+  .reviews h2{margin:0 0 10px}
+  .reviews-summary{display:flex;gap:10px;align-items:center;font-weight:700;margin-bottom:14px}
+  .reviews-stars{color:#e8a100;font-size:1.25rem;letter-spacing:2px}
+  .reviews-list{list-style:none;margin:0 0 6px;padding:0;display:grid;gap:12px}
+  .review-card{display:flex;gap:12px;background:#fff;border:1px solid #eee0cf;border-radius:12px;padding:14px}
+  .review-card img{border-radius:50%;flex:none}
+  .review-head{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+  .review-stars{color:#e8a100;letter-spacing:1px}
+  .review-date{color:#7d7065;font-size:.82rem}
+  .review-card p{margin:6px 0 0;line-height:1.5}
+  .reviews-empty,.reviews-offline{color:#5f5147;font-size:.92rem}
+  .reviews-form{margin-top:16px;border-top:1px solid #e8c7a9;padding-top:16px;display:grid;gap:14px}
+  .reviews-grid{display:grid;gap:14px}
+  @media(min-width:640px){.reviews-grid{grid-template-columns:1fr 1fr}}
+  .reviews-form label{display:block;font-weight:700;margin-bottom:6px}
+  .reviews-form input[type=text],.reviews-form input[type=email],.reviews-form textarea{width:100%;padding:12px;border:1px solid #8c8278;border-radius:8px;font:inherit;background:#fff;box-sizing:border-box}
+  .reviews-form fieldset{border:0;margin:0;padding:0}
+  .reviews-form legend{font-weight:700;margin-bottom:6px;padding:0}
+  .reviews-hint{font-size:.86rem;color:#5f5147;margin:0 0 8px}
+  .reviews-rate-row{display:flex;flex-direction:row-reverse;justify-content:flex-end;gap:2px}
+  .rate-star{cursor:pointer;margin:0!important}
+  .rate-star input{position:absolute;opacity:0;width:1px;height:1px}
+  .rate-star span[aria-hidden]{font-size:1.9rem;line-height:1;color:#cbb9a4}
+  .rate-star input:checked ~ span[aria-hidden],
+  .rate-star:has(input:checked) ~ .rate-star span[aria-hidden]{color:#e8a100}
+  .rate-star input:focus-visible ~ span[aria-hidden]{outline:3px solid var(--brand);outline-offset:2px}
+  .reviews-avatar-row{display:flex;flex-wrap:wrap;gap:8px}
+  .avatar-choice{cursor:pointer;margin:0!important}
+  .avatar-choice input{position:absolute;opacity:0;width:1px;height:1px}
+  .avatar-choice img{border-radius:50%;border:3px solid transparent;display:block}
+  .avatar-choice input:checked + img{border-color:var(--brand-d)}
+  .avatar-choice input:focus-visible + img{outline:3px solid var(--brand);outline-offset:2px}
+  .reviews-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+  .reviews-privacy{font-size:.8rem;color:#5f5147;margin:0}
+  .reviews-send{padding:14px;background:var(--brand-d);color:#fff;border:0;border-radius:8px;font:inherit;font-weight:750;cursor:pointer;min-height:48px}
+  .reviews-send:disabled{opacity:.6;cursor:wait}
+  .reviews-status{margin:0;font-weight:700}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  @media print{.reviews{display:none!important}}
+</style>

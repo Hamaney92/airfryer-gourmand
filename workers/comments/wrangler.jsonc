@@ -1,0 +1,17 @@
+{
+  // Worker API des avis (notes + commentaires) — voir README.md de ce dossier.
+  // Déploiement séparé du site statique et du worker meal-assistant.
+  "name": "airfryer-avis",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-11-16",
+  "workers_dev": true,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "airfryer-avis",
+      // À remplacer par l'identifiant réel après `npx wrangler d1 create airfryer-avis`.
+      "database_id": "A_REMPLACER_APRES_CREATION_D1"
+    }
+  ],
+  "observability": { "enabled": false }
+}
