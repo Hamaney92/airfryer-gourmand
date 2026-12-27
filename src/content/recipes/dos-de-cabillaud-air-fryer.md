@@ -55,7 +55,7 @@ La seule règle à retenir : **on ne le retourne pas**. Le cabillaud est fragile
 | Épais | 180 °C | 14–20 min | non |
 | Surgelé | 180 °C | 15–18 min | non |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le repère : la chair qui s'effeuille
 

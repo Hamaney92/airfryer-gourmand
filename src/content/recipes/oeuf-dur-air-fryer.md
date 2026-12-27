@@ -53,7 +53,7 @@ Le secret d'un œuf dur réussi : une **chaleur douce** et le **bain d'eau glac�
 | Mollet | 130 °C | 11–12 min |
 | Dur | 130 °C | 13–16 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : sauter l'eau glacée
 

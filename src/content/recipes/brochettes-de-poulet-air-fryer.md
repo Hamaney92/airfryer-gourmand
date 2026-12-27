@@ -54,7 +54,7 @@ Le secret : une **marinade** et des **pics adaptés** au panier.
 | Cubes moyens (blanc) | 190 °C | 12–14 min |
 | Cubes moyens (cuisse) | 190 °C | 13–15 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : les pics qui brûlent
 

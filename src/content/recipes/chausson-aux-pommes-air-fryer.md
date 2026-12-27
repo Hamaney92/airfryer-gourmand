@@ -54,7 +54,7 @@ Le secret d'un beau chausson : une **compote froide** et des **bords bien soudé
 | Maison (pâte feuilletée) | 180 °C | 12–15 min |
 | Surgelé | 180 °C | 12–15 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : la compote chaude
 

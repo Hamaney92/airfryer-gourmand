@@ -58,7 +58,7 @@ Deux réflexes changent tout : **sortir la viande à la bonne température** et 
 | Gros | 280 g et + | 200 °C | 17–18 min |
 | Surgelé | — | 200 °C | 18–22 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## L'astuce anti-poulet sec
 

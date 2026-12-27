@@ -53,7 +53,7 @@ Le secret pour que le fromage ne **s'échappe** pas : ne pas le **surcuire**.
 | Bouchées panées | 195 °C | 6–7 min |
 | Portions panées | 195 °C | 8–9 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : le fromage qui s'échappe
 

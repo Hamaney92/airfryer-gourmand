@@ -55,7 +55,7 @@ Le secret de carottes réussies : une découpe régulière et une seule couche.
 | Bâtonnets fins (frites) | 200 °C | 12–15 min |
 | Carottes surgelées | 200 °C | 15–18 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : la découpe inégale
 

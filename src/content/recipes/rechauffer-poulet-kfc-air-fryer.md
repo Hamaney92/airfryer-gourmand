@@ -52,7 +52,7 @@ Le secret : une **seule couche** et une chaleur **modérée** pour ne pas dessé
 | Tenders / wings | 175 °C | 4–5 min |
 | Cuisses / pilons | 175 °C | 6–8 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : le micro-ondes (et la chair sèche)
 

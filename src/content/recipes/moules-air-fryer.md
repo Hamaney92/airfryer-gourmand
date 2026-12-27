@@ -54,7 +54,7 @@ Le secret : bien les **nettoyer** et penser **gratinées**.
 | Moules (ouverture) | 200 °C | 6–10 min |
 | Moules farcies (gratin) | 200 °C | 8–10 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : les moules pas fraîches
 

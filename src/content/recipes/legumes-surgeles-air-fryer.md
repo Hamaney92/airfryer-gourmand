@@ -53,7 +53,7 @@ Le secret anti-légumes mous : **ne pas décongeler** et **ne pas surcharger**.
 | Brocoli / haricots verts | 195 °C | 10–12 min |
 | Poêlée / légumes-racines | 195 °C | 15–18 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : les légumes mous et détrempés
 

@@ -55,7 +55,7 @@ Le secret : **badigeonner** et **retourner** pour griller tous les côtés.
 | Épi surgelé | 195 °C | 14–18 min |
 | Grains en vrac (surgelés) | 195 °C | 8–10 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : les grains inégaux
 

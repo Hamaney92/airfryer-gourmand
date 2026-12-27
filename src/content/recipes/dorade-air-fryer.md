@@ -53,7 +53,7 @@ Le secret : **inciser** la peau et **parfumer** l'intérieur.
 | Dorade entière (vidée) | 180 °C | 15–20 min |
 | Filet de dorade | 180 °C | 8–12 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : la dorade sèche
 

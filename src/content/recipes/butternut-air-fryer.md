@@ -55,7 +55,7 @@ Le secret d'une butternut réussie : des morceaux réguliers et une seule couche
 | Frites / bâtonnets | 200 °C | 15–18 min |
 | Demi-butternut (avec peau) | 200 °C | 25–30 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : le panier surchargé
 

@@ -53,7 +53,7 @@ L'astuce numéro un tient en un mot : **sécher**. Des pommes de terre bien essu
 | Quartiers | 200 °C | 25–28 min | fondants dedans |
 | Pommes de terre déjà cuites (restes) | 200 °C | 10–12 min | pour les réchauffer et les dorer |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Sécher, sécher, sécher
 

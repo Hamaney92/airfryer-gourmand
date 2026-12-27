@@ -54,7 +54,7 @@ Le secret d'une boulette dorée partout : **une seule couche** et un bon coup de
 | Cuisson douce | 180 °C | 10–12 min | 74 °C |
 | Surgelées | 200 °C | 12–14 min | 74 °C |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le geste doré : secouer le panier
 

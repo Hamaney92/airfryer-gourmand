@@ -55,7 +55,7 @@ Le secret d'une entrecôte réussie : une **viande sèche**, la **bonne tempéra
 | À point (56-58 °C) | 200 °C | 10 min |
 | Bien cuit (63 °C+) | 200 °C | 12–14 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : la viande froide et humide
 

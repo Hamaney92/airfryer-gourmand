@@ -54,7 +54,7 @@ Le secret : choisir entre l'**entière** (tendre) et les **cubes** (rôtis).
 | Betterave entière (alu) | 190 °C | 25–35 min |
 | Betterave en cubes | 190 °C | 15–20 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : la peau difficile
 

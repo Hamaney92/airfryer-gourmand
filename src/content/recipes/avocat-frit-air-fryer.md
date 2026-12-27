@@ -53,7 +53,7 @@ Le secret : choisir des avocats **fermes** et les manipuler **délicatement**.
 |---|---|---|
 | Quartiers panés | 200 °C | 7–10 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : l'avocat trop mûr
 

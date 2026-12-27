@@ -55,7 +55,7 @@ Le temps dépend de la découpe. Secoue le panier à mi-cuisson.
 | Cubes (2 cm) | 190 °C | 15–18 min | à mi-cuisson |
 | Demi-aubergine | 200 °C | 18–20 min | — |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le geste clé : faire dégorger
 

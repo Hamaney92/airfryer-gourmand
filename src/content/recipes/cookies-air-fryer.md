@@ -57,7 +57,7 @@ Le secret d'un cookie parfait : le sortir **encore un peu mou**. Il continue de 
 | Gros (~60 g) | 160 °C | 10–12 min | cœur fondant type cookie américain |
 | Pâte congelée | 160 °C | +2–3 min | cuire sans décongeler |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## La règle du « pas assez cuit »
 

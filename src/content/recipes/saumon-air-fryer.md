@@ -57,7 +57,7 @@ La règle d'or, contre-intuitive : **on ne le retourne pas**. Le saumon est frag
 | Épais | 200 °C | 11–12 min | non |
 | Surgelé | 170 °C | 12–15 min | non |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Nacré ou bien cuit : à toi de choisir
 
@@ -72,3 +72,5 @@ Contrairement à la viande, **on ne retourne pas le saumon**. Déposé côté pe
 - une [poêlée de courgettes au air fryer](/recettes/courgette-air-fryer/) ou des légumes rôtis ;
 - du riz, du quinoa ou une purée de patate douce ;
 - une sauce yaourt-aneth et un filet de citron.
+
+Un panier assez large pour ne pas serrer les pavés change le résultat : notre [comparatif des meilleurs air fryers](/guides/meilleur-air-fryer-2026/) aide à choisir la bonne taille.

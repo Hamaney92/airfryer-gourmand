@@ -56,7 +56,7 @@ Le secret de falafels réussis : les bons **pois chiches** et une **pulvérisati
 | Falafels surgelés | 190 °C | 8–10 min |
 | Réchauffage | 180 °C | 3–4 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : les pois chiches en conserve
 

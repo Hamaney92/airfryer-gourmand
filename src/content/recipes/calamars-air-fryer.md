@@ -56,7 +56,7 @@ Le secret de calamars réussis : les **éponger** et ne pas les surcuire.
 | Non panés (huilés) | 200 °C | 6–8 min |
 | Beignets surgelés | 200 °C | 8–12 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : le calamar caoutchouteux
 

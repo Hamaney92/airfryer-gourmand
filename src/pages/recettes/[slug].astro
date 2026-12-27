@@ -12,7 +12,7 @@ import ChestnutGear from '../../components/ChestnutGear.astro';
 import ContextualProducts from '../../components/ContextualProducts.astro';
 import { recipeOffers, bookFor } from '../../lib/commerce';
 import { render } from 'astro:content';
-import { SITE, catInfo, isoDuration, totalTime, fmtDate, getPublishedRecipes, pairingCategories, isMinceur } from '../../lib/site';
+import { SITE, catInfo, isoDuration, totalTime, fmtDate, getPublishedRecipes, pairingCategories, isMinceur, gearFor, normalizeCategory, amazonProduct, amazonSearch } from '../../lib/site';
 import
 RecipeGuideBridge
 from
@@ -30,6 +30,7 @@ const { recipe } = Astro.props;
 const { data } = recipe;
 const hasChestnutGear = recipe.id === 'chataigne-air-fryer';
 const offers = recipeOffers(recipe.id, data.category);
+const gear = gearFor({ category: data.category, slug: recipe.id, keyword: data.keyword });
 const primaryOffer = offers[0];
 const gearStepPatterns: Partial<Record<string, RegExp>> = {
   office: /(?:coupe|évide)\b/i,
@@ -66,13 +67,13 @@ const autres = allPublished.filter((r) => r.id !== recipe.id);
 // Sortie n°1 — la suite logique du repas (intention réelle : « et avec ça ? »).
 const pairing = pairingCategories(data.category);
 const pairingRecipes = pairing
-  ? autres.filter((r) => pairing.cats.includes(r.data.category)).slice(0, 4)
+  ? autres.filter((r) => pairing.cats.includes(normalizeCategory(r.data.category))).slice(0, 4)
   : [];
 const dejaVus = new Set(pairingRecipes.map((r) => r.id));
 
 // Sortie n°2 — plus de recettes du même genre, en évitant les doublons de la 1re section.
-const sameCat = autres.filter((r) => r.data.category === data.category && !dejaVus.has(r.id));
-const others = autres.filter((r) => r.data.category !== data.category && !dejaVus.has(r.id));
+const sameCat = autres.filter((r) => normalizeCategory(r.data.category) === normalizeCategory(data.category) && !dejaVus.has(r.id));
+const others = autres.filter((r) => normalizeCategory(r.data.category) !== normalizeCategory(data.category) && !dejaVus.has(r.id));
 const related = [...sameCat, ...others].slice(0, 4);
 //Merguez:suggestionssansporcnialcool.
 if(recipe.id==='merguez-air-fryer')related.splice(0,related.length,...autres.filter((r)=>['kefta-air-fryer','poulet-chermoula-air-fryer','maakouda-air-fryer'].includes(r.id)));
@@ -184,6 +185,19 @@ const jsonLd = [recipeLd, breadcrumbLd, ...(faqLd ? [faqLd] : [])];
     ) : (
       <div class="ph" style="height:320px;border-radius:18px;margin-bottom:22px"><span>Photo à venir</span></div>
     )}
+
+    <aside class="gear-box gear-box--primary" aria-label="Accessoire recommandé pour cette recette">
+      <div class="gear-box__eyebrow">L'accessoire qui aide vraiment</div>
+      <div class="gear-box__title">{gear.emoji} {gear.nom}</div>
+      <p>{gear.util}</p>
+      {gear.href ? (
+        <p class="gear-box__guide">Pour comparer les modèles : <a href={gear.href}>voir notre comparatif double panier →</a></p>
+      ) : (
+        <a class="gear-box__cta" href={gear.asin ? amazonProduct(gear.asin) : amazonSearch(gear.query)} target="_blank" rel="sponsored nofollow noopener" data-affiliate-network="amazon" data-product-name={gear.model ?? gear.nom} data-product-asin={gear.asin} data-product-id={gear.id} data-product-type="kitchen" data-placement="recipe_gear_box" data-page-type="recipe" data-page-id={recipe.id}>{gear.asin ? `Voir le ${gear.nom.toLowerCase()} sur Amazon` : 'Comparer sur Amazon'} →</a>
+      )}
+      {gear.fitNote && <p class="gear-box__fit">⚠️ {gear.fitNote}</p>}
+      {!gear.href && <p class="gear-box__disclosure">Lien affilié Amazon : une petite commission peut nous être versée, sans surcoût pour vous.</p>}
+    </aside>
 
     <DualBasketChoice slug={recipe.id} />
     <NewsletterBanner pageType="recipe" />

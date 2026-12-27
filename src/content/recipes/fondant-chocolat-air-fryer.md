@@ -54,7 +54,7 @@ Toute la réussite tient au timing : on sort les fondants quand le contour est p
 | Grand ramequin (12 cm), à partager | 160 °C | 14–16 min | vérifier au centre |
 | Fondants préparés à l'avance, sortis du frigo | 160 °C | +2 min | ne pas cuire glacés |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le repère du centre tremblotant
 

@@ -55,7 +55,7 @@ Le secret d'un poulet doré : **essorer** la marinade avant de cuire.
 | Blancs / escalopes | 190 °C | 14–16 min |
 | Hauts de cuisse / pilons | 190 °C | 18–20 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : le poulet qui ne dore pas
 

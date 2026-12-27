@@ -57,7 +57,7 @@ Le secret d'un poulet frit réussi : la **marinade au babeurre** et une **pulvé
 | Blanc / aiguillettes (sans os) | 190 °C | 12–15 min |
 | Réchauffage (déjà cuit) | 180 °C | 3–5 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : la panure blanche et farineuse
 

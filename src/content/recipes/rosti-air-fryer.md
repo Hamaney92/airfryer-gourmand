@@ -54,7 +54,7 @@ Le secret d'un rösti croustillant : **essorer** un maximum les pommes de terre.
 | Grande galette | 195 °C | 15–20 min |
 | Röstis individuels | 195 °C | 12–15 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : le rösti mou
 

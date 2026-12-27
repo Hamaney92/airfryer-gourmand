@@ -55,7 +55,7 @@ Le secret d'une croûte croustillante : **tasser** la farine et **huiler** gén�
 | Pilons | 195 °C | 22–24 min |
 | Hauts de cuisse | 195 °C | 22–25 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : la panure blanche et sèche
 

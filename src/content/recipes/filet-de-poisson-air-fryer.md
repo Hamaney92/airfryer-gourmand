@@ -54,7 +54,7 @@ Le secret d'un poisson réussi : ne pas trop le **cuire**, et ne pas le **retour
 | Filet moyen | 180 °C | 9–10 min |
 | Pavé épais (saumon, dos) | 180 °C | 10–12 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : le poisson sec
 

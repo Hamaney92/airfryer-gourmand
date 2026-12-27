@@ -54,7 +54,7 @@ Le secret de Saint-Jacques réussies : les **sortir à temps**, avant qu'elles n
 | Fraîches | 200 °C | 6–8 min |
 | Surgelées | 200 °C | 8–10 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : la surcuisson
 

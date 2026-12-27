@@ -53,7 +53,7 @@ Le secret : une **basse température** pour ne pas brûler le feuilletage.
 | Pain au chocolat | 155 °C | 3–4 min |
 | Viennoiserie surgelée | 155 °C | 5–7 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : le feuilletage brûlé
 

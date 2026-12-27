@@ -57,7 +57,7 @@ Le secret d'un steak qui ne sèche pas : une température élevée (200 °C) sur
 | Bien cuit | 200 °C | 9–10 min | 71 °C |
 | Surgelé, sans décongeler | 200 °C | 10–13 min | 71 °C |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 **Une précision de sécurité qui compte** : contrairement à une pièce de bœuf entière, la viande hachée est contaminée à cœur, pas seulement en surface. Pour les enfants, les femmes enceintes et les personnes âgées, la recommandation officielle est **une cuisson à cœur complète (71 °C)**, pas saignante.
 
@@ -84,3 +84,5 @@ Si tu fais un cheeseburger : pose la tranche de fromage **sur les 60 dernières 
 - avec des [frites maison au air fryer](/recettes/frites-maison-air-fryer/), le duo évident ;
 - avec des [pommes de terre sautées au air fryer](/recettes/pommes-de-terre-sautees-air-fryer/) ;
 - avec des [haricots verts au air fryer](/recettes/haricots-verts-air-fryer/) pour une version plus légère.
+
+Pour cuire les steaks et les frites en même temps sans jongler, un [air fryer double panier](/guides/meilleur-air-fryer-double-panier/) fait les deux en parallèle.

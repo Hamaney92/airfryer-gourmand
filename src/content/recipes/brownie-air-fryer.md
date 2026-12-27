@@ -57,7 +57,7 @@ Le secret d'un brownie parfait, c'est de le sortir **avant** qu'il ne soit compl
 | Fondant classique | 160 °C | 18–20 min |
 | Plus cuit / cakey | 160 °C | 21–22 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## L'astuce du couteau
 
