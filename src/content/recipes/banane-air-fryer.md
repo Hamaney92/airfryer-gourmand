@@ -53,7 +53,7 @@ Choisis la température selon le résultat voulu. Retourne à mi-cuisson.
 | Rôtie, fondante | 180 °C | 8–10 min |
 | Chips de banane | 160 °C | 10–15 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le bon degré de maturité
 

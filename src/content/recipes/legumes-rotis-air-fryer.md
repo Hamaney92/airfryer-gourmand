@@ -55,7 +55,7 @@ Le secret de légumes rôtis réussis : une **découpe régulière** et une seul
 | Légumes denses (carotte, courge) | 200 °C | 18–22 min |
 | Légumes surgelés | 200 °C | 15–20 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : le panier surchargé
 

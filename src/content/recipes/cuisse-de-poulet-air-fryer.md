@@ -56,7 +56,7 @@ Deux gestes font la différence : **commencer peau vers le bas** puis la retourn
 | Pilon | 190 °C | 18–22 min | 74 °C |
 | Cuisse surgelée | 190 °C | 28–32 min | 74 °C |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## La peau croustillante en 2 temps
 

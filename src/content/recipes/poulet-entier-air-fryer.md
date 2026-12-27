@@ -60,11 +60,11 @@ Règle simple : **environ 30 min par kg + 15 min**, à 180 °C.
 | 1,4 kg | 180 °C | 50–55 min |
 | 1,6 kg | 180 °C | 55–65 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : se fier au temps, pas à la température
 
-Chaque poulet et chaque air fryer sont différents. Se fier uniquement à la montre, c'est risquer un poulet soit sec, soit pas assez cuit — dangereux pour la volaille. **La seule certitude, c'est 75 °C à cœur** dans la partie la plus épaisse de la cuisse. Un thermomètre à moins de 15 € règle la question définitivement.
+Chaque poulet et chaque air fryer sont différents. Se fier uniquement à la montre, c'est risquer un poulet soit sec, soit pas assez cuit — dangereux pour la volaille. **La seule certitude, c'est 75 °C à cœur** dans la partie la plus épaisse de la cuisse. Un thermomètre à moins de 15 € règle la question définitivement. Et si ton appareil est trop juste pour une volaille entière, notre [guide des air fryers XXL familiaux](/guides/air-fryer-xxl-familial/) compare les capacités adaptées.
 
 ## Poitrine vers le bas, puis on retourne
 

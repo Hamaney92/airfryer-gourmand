@@ -61,7 +61,7 @@ Les appareils d'une même marque peuvent différer : ajuste selon la taille des 
 
 ## Réussir le pliage en triangle
 
-Coupe chaque feuille de brick en deux bandes. Pose une cuillère de farce en bas de la bande, puis replie en **triangles successifs** (comme on plie un drapeau) jusqu'au bout de la bande. Scelle le dernier rabat avec un peu d'eau au doigt. L'important : un pliage **bien serré**, sans trou, pour que la farce ne s'échappe pas et que le samoussa garde sa forme.
+Coupe chaque feuille de brick en deux bandes. Pose une cuillère de farce en bas de la bande, puis replie en **triangles successifs** (comme on plie un drapeau) jusqu'au bout de la bande. Scelle le dernier rabat avec un peu d'eau au doigt. L'important : un pliage **bien serré**, sans trou, pour que la farce ne s'échappe pas et que le samoussa garde sa forme. Avant la cuisson, un voile d'huile au pinceau donne le croustillant : le pinceau fait partie des [accessoires air fryer vraiment utiles](/guides/accessoires-air-fryer/).
 
 ## Nos farces préférées
 

@@ -61,7 +61,7 @@ Le secret d'un gratin réussi : des tranches **fines et régulières**, bien nap
 | Gratinage (avec fromage) | 180 °C | 10 min |
 | Finition croustillante | 200 °C | +5 min (option) |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : les tranches trop épaisses
 

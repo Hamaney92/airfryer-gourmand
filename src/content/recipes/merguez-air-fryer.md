@@ -62,3 +62,5 @@ Les merguez rendent du gras épicé. Si votre air fryer fume, versez 2 cuillère
 ## Servir
 
 Laissez reposer 2 minutes, puis servez avec une semoule fine, des [frites maison à l'air fryer](/recettes/frites-maison-air-fryer/) ou des légumes du soleil grillés. En sandwich, avec oignons confits et un trait de harissa, c'est un classique.
+
+Pour une tablée, un [air fryer double panier](/guides/meilleur-air-fryer-double-panier/) permet de lancer les frites dans le second tiroir pendant que les merguez grillent.

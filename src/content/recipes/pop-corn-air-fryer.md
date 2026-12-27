@@ -53,7 +53,7 @@ Le secret anti-catastrophe : **caler les grains** avec du papier cuisson.
 |---|---|---|
 | Grains à éclater | 200 °C | 8–12 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : les grains qui s'envolent
 

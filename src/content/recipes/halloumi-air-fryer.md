@@ -58,7 +58,7 @@ Le secret d'un halloumi réussi : le sortir **au bon moment**, avant qu'il ne du
 | Frites / bâtonnets panés | 200 °C | 10–12 min |
 | Dés | 200 °C | 8–9 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : le halloumi caoutchouteux
 

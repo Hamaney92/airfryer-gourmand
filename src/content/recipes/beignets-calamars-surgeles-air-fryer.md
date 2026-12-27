@@ -53,7 +53,7 @@ Le secret : les **espacer** et ne pas les décongeler.
 | Surgelés | 200 °C | 8–12 min | à mi-cuisson |
 | Réchauffage (déjà cuits) | 180 °C | 3–4 min | 1× |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## L'astuce croustillant sans friture
 

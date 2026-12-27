@@ -55,7 +55,7 @@ Le secret d'une peau vraiment craquante tient en un mot : la **sécheresse**.
 | Extra croustillant | 190 °C puis 205 °C | 18 min + 6-8 min | peau très craquante |
 | Surgelées | 200 °C | 20–24 min | sans décongeler |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le secret d'une peau craquante
 

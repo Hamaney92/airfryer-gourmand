@@ -56,7 +56,7 @@ Le secret de gambas réussies : les **sortir à temps**, avant qu'elles ne durci
 | Gambas surgelées | 200 °C | 8–10 min |
 | Déjà cuites (réchauffage) | 200 °C | 3–4 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : la surcuisson
 

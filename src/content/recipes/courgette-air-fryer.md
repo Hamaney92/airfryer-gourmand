@@ -55,7 +55,7 @@ Le piège classique, c'est la courgette **molle et détrempée**. Bonne nouvelle
 | Bâtonnets (frites) | 200 °C | 12–15 min | à mi-cuisson |
 | Demi-longueurs | 200 °C | 14–16 min | à mi-cuisson |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## L'astuce anti-courgette molle
 

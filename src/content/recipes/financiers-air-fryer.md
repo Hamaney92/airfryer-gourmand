@@ -54,7 +54,7 @@ Le secret du goût : le **beurre noisette**, à ne surtout pas zapper.
 | Financiers | 175 °C | 8–12 min |
 | Mini-financiers | 175 °C | 7–9 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : les financiers secs
 

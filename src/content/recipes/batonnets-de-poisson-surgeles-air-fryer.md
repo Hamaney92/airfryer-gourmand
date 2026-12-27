@@ -51,7 +51,7 @@ Le secret : les **espacer** et les **retourner** à mi-cuisson.
 |---|---|---|
 | Bâtonnets panés surgelés | 200 °C | 8–10 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : le panier surchargé
 

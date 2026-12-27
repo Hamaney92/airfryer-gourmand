@@ -54,7 +54,7 @@ Reste dans la bonne plage de température. Retourne à mi-cuisson.
 | Maison (pâte à choux) | 180 °C | 10–12 min | à mi-cuisson |
 | Surgelés | 190 °C | 8 min | à mi-cuisson |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## La température, tout se joue là
 

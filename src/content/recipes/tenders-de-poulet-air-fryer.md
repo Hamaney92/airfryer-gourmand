@@ -57,7 +57,7 @@ Le secret de tenders réussis : une bonne **panure** et une **pulvérisation d'h
 | Surgelés | 200 °C | 10–12 min |
 | Réchauffage | 180 °C | 3–4 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : la panure blanche
 

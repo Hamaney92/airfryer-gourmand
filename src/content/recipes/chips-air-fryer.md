@@ -53,7 +53,7 @@ Le secret de chips croustillantes : les couper **très fines** et bien les **sé
 | Chips fines | 170 °C | 12–15 min |
 | Chips un peu plus épaisses | 180 °C | 15–18 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : les chips molles
 

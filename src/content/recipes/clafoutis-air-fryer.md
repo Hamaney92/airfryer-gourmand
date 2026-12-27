@@ -54,7 +54,7 @@ Le secret d'un clafoutis moelleux : une **température modérée**.
 | Ramequins individuels | 165 °C | 15–18 min |
 | Petit moule | 165 °C | 18–20 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : le clafoutis sec
 

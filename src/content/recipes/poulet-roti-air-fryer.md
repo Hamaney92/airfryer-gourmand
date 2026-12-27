@@ -56,11 +56,13 @@ Le secret d'un poulet qui ne sèche pas : une cuisson à 180 °C, un poulet bien
 | 1,5 kg | 180 °C | 45–50 min | 75 °C |
 | Demi-poulet | 180 °C | 25–30 min | 75 °C |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Vérifie ta cuve avant d'acheter le poulet
 
 C'est la vraie contrainte du poulet entier. Il faut **au moins 2 cm d'espace libre au-dessus** : sans cela, le blanc touche la résistance et brûle avant que les cuisses soient cuites. Sur un air fryer de 4 à 5 litres, la limite pratique est un poulet de **1,2 kg**. Au-delà, prends un demi-poulet ou des [cuisses](/recettes/cuisse-de-poulet-air-fryer/).
+
+Si les volailles entières font partie de tes habitudes, notre [guide des air fryers XXL familiaux](/guides/air-fryer-xxl-familial/) compare les capacités qui les accueillent sans forcer.
 
 ## Commencer poitrine vers le bas
 

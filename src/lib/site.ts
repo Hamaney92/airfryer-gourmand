@@ -24,6 +24,25 @@ export const CATEGORIES: Record<string, { slug: string; label: string }> = {
   'Œufs': { slug: 'oeufs', label: 'Œufs' },
 };
 
+// Certaines recettes (surtout les récentes) écrivent leur catégorie au pluriel
+// — « Plats », « Poissons », « Desserts » — alors que tout le code raisonne sur
+// les formes canoniques de CATEGORIES. On normalise à la lecture plutôt que de
+// réécrire les frontmatters : la correction vaut pour toutes les recettes,
+// présentes et futures, sans toucher au contenu.
+const CATEGORY_ALIASES: Record<string, string> = {
+  Plats: 'Plat',
+  Poissons: 'Poisson',
+  Desserts: 'Dessert',
+  Viandes: 'Viande',
+  Légumes: 'Legume',
+  Surgelés: 'Surgelé',
+  Accompagnements: 'Accompagnement',
+  Apéros: 'Apéro',
+};
+export function normalizeCategory(category: string): string {
+  return CATEGORY_ALIASES[category] ?? category;
+}
+
 // ===== CAPTURE EMAIL =====
 // Formulaire ponctuel, groupe et workflow séparés de la newsletter et des relances historiques.
 // Les champs recette et url_recette personnalisent le seul email demandé.
@@ -84,22 +103,23 @@ const GEAR: Record<string, Gear> = {
 const MAGNET = { nom: 'le tableau des temps aimanté', query: 'tableau temps cuisson air fryer magnétique' };
 
 /** Renvoie l'accessoire pertinent pour une recette (même logique que les pins Pinterest). */
-export function gearFor(data: { category?: string; slug?: string; keyword?: string }): Gear {
+export function gearFor(data: { category?: string; slug?: string; keyword?: string }): Gear & { id: string } {
   const sl = (data.slug || data.keyword || '').toLowerCase();
+  const pickGear = (k: keyof typeof GEAR): Gear & { id: string } => ({ id: k, ...GEAR[k] });
   // Frustration de capacite : recettes qui remplissent le panier -> guide double panier (interne).
-  if (/(poulet-entier|poulet-roti|dinde|gratin-dauphinois|lasagnes|hachis-parmentier|legumes-rotis)/.test(sl)) return GEAR.capacite;
-  if (/(magret|entrecote|bavette|cote-de|steak|onglet|brochette)/.test(sl)) return GEAR.grill;
-  if (/(cake|muffin|cupcake|madeleine|financier|clafoutis|brownie|gateau|gâteau|quatre-quart|far-breton)/.test(sl)) return GEAR.moule;
-  if (/(frite|chips|pomme-de-terre|potatoes)/.test(sl)) return GEAR.spray;
-  if (sl.includes('papillote')) return GEAR.papier;
-  if (sl.includes('oeuf') || sl.includes('œuf')) return GEAR.moule;
+  if (/(poulet-entier|poulet-roti|dinde|gratin-dauphinois|lasagnes|hachis-parmentier|legumes-rotis)/.test(sl)) return pickGear('capacite');
+  if (/(magret|entrecote|bavette|cote-de|steak|onglet|brochette)/.test(sl)) return pickGear('grill');
+  if (/(cake|muffin|cupcake|madeleine|financier|clafoutis|brownie|gateau|gâteau|quatre-quart|far-breton)/.test(sl)) return pickGear('moule');
+  if (/(frite|chips|pomme-de-terre|potatoes)/.test(sl)) return pickGear('spray');
+  if (sl.includes('papillote')) return pickGear('papier');
+  if (sl.includes('oeuf') || sl.includes('œuf')) return pickGear('moule');
   const byCat: Record<string, keyof typeof GEAR> = {
     Volaille: 'thermo', Viande: 'thermo', Plat: 'plat', Poisson: 'papier',
     Dessert: 'moule', Legume: 'spray', Accompagnement: 'liner', 'Apéro': 'liner',
     Charcuterie: 'grille', 'Surgelé': 'liner', 'Œufs': 'moule',
   };
-  const key = byCat[data.category || ''] || 'coffret';
-  return GEAR[key];
+  const key = byCat[normalizeCategory(data.category || '')] || 'coffret';
+  return pickGear(key);
 }
 
 export const magnetUpsell = MAGNET;
@@ -116,6 +136,7 @@ const COTES = ['Accompagnement', 'Legume'];
 
 /** Catégories à proposer en accompagnement d'une recette, selon sa catégorie. */
 export function pairingCategories(category: string): { titre: string; cats: string[] } | null {
+  category = normalizeCategory(category);
   if (PLATS.includes(category)) return { titre: 'Avec quoi le servir ?', cats: COTES };
   if (COTES.includes(category)) return { titre: 'Avec quel plat le servir ?', cats: PLATS };
   if (category === 'Apéro') return { titre: 'Pour compléter l’apéro', cats: ['Apéro', 'Surgelé'] };
@@ -143,7 +164,7 @@ export function isRapide(r: Recipe) {
 
 /** Recettes « minceur » : légumes, poissons et blancs de volaille, sans friture. */
 export function isMinceur(r: Recipe) {
-  const c = r.data.category;
+  const c = normalizeCategory(r.data.category);
   if (c === 'Legume' || c === 'Poisson') return true;
   return c === 'Volaille' && /blanc|aiguillette|filet/i.test(r.id);
 }
@@ -151,7 +172,7 @@ export function isMinceur(r: Recipe) {
 export type Recipe = CollectionEntry<'recipes'>;
 
 export function catInfo(category: string) {
-  return CATEGORIES[category] ?? { slug: slugify(category), label: category };
+  return CATEGORIES[normalizeCategory(category)] ?? { slug: slugify(category), label: category };
 }
 
 export function slugify(s: string) {

@@ -55,7 +55,7 @@ Le secret, comme pour tous les légumes verts : les **sécher** et les cuire en 
 | Épais | 190 °C | 12 min | fondants |
 | Surgelés | 190 °C | 12 min | sans décongeler |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## L'astuce croquant
 

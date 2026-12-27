@@ -1,3 +1,5 @@
+import { normalizeCategory } from './site';
+
 // Sélections par usage. Une recherche marchande n'est pas une référence testée.
 export type KitchenOffer = { id: string; name: string; reason: string; check: string; query: string; product?: { asin: string; name: string; source: string; checkedOn: string; ctaLabel: string; alternativesLabel: string } };
 const items: Record<string, KitchenOffer> = {
@@ -22,6 +24,7 @@ const items: Record<string, KitchenOffer> = {
 const pick = (...ids: string[]) => ids.map(id => items[id]);
 
 export function recipeOffers(slug: string, category: string): KitchenOffer[] {
+  category = normalizeCategory(category);
   // Un produit déjà préparé ne demande ni pesée de pâte ni dorure maison.
   if (category === 'Surgelé' || /surgel/.test(slug)) return pick('tongs');
   if (/chips/.test(slug)) return pick('mandoline', 'spray');

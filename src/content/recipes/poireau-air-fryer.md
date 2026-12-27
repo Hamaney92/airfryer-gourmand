@@ -54,7 +54,7 @@ Le secret : bien le **laver** et bien l'**huiler**.
 | Tronçons | 185 °C | 12–15 min |
 | Lanières | 185 °C | 10–12 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : le sable et le dessèchement
 

@@ -54,7 +54,7 @@ Comme tous les légumes à l'air fryer, la règle est simple : **sécher et ne p
 | Grosses fleurettes | 190 °C | 15–18 min | rôti, tendre |
 | Chou-fleur entier | 180 °C | 30–40 min | doré dehors |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## L'astuce anti-chou-fleur mou
 

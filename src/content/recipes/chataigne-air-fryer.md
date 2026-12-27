@@ -88,7 +88,7 @@ En cuisine, les « marrons chauds » sont des fruits comestibles du châtaignier
 
 Sers les châtaignes tièdes avec une [butternut rôtie à l'air fryer](/recettes/butternut-air-fryer/), des [légumes rôtis](/recettes/legumes-rotis-air-fryer/) ou un [poulet rôti](/recettes/poulet-roti-air-fryer/). Des châtaignes émiettées complètent aussi un velouté de courge. Le dossier [recettes air fryer d'automne](/dossiers/recettes-air-fryer-automne/) propose d'autres idées de saison.
 
-Pour une table de fête, tu peux aussi servir ces châtaignes en accompagnement. Consulte le [menu de Noël et son ordre des fournées](/dossiers/menu-noel-air-fryer/) pour réserver le panier à chaque préparation, puis choisis un [dessert de Noël à cuire séparément](/dossiers/desserts-noel-air-fryer/).
+Pour une table de fête, tu peux aussi servir ces châtaignes en accompagnement. Consulte le [menu de Noël et son ordre des fournées](/dossiers/menu-noel-air-fryer/) pour réserver le panier à chaque préparation, puis choisis un [dessert de Noël à cuire séparément](/dossiers/desserts-noel-air-fryer/). Et pour le petit matériel qui facilite la préparation, notre [guide des accessoires air fryer](/guides/accessoires-air-fryer/) fait le tri entre l'utile et le gadget.
 
 ## Comment conserver et réutiliser les châtaignes cuites ?
 

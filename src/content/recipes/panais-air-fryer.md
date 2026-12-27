@@ -54,7 +54,7 @@ Le secret : des morceaux **réguliers** et une **seule couche**.
 | Frites de panais | 195 °C | 15–18 min |
 | Cubes | 195 °C | 15–20 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : le cœur fibreux
 

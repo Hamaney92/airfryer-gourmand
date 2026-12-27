@@ -54,7 +54,7 @@ Le secret : couper **fin**, cuire **doucement** et **surveiller** la fin.
 | Betterave / panais | 165 °C | 10–12 min |
 | Patate douce | 165 °C | 12–15 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : les chips qui brûlent
 
