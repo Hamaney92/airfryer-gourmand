@@ -4,6 +4,7 @@ import NewsletterBanner from '../../components/NewsletterBanner.astro';
 import Layout from '../../layouts/Layout.astro';
 import RecipeCard from '../../components/RecipeCard.astro';
 import SaveRecipe from '../../components/SaveRecipe.astro';
+import RecipeReviews from '../../components/RecipeReviews.astro';
 import RecipeMenuAction from '../../components/RecipeMenuAction.astro';
 import { eligible } from '../../lib/meal-search.mjs';
 import RecipePrompts from '../../components/RecipePrompts.astro';
@@ -193,6 +194,7 @@ const jsonLd = [recipeLd, breadcrumbLd, ...(faqLd ? [faqLd] : [])];
       <a href="#etapes">Étapes de préparation</a>
       <a href="#conseils">Conseils et variantes</a>
       <a href="#materiel">Matériel utile (facultatif)</a>
+      <a href="#avis">Avis des lecteurs</a>
     </nav>
 <RecipeGuideBridge
 slug={recipe.id}/>
@@ -265,6 +267,8 @@ slug={recipe.id}/>
       </div>
     </div>
 
+    <RecipeReviews slug={recipe.id} />
+
     {pairing && pairingRecipes.length > 0 && (
       <section>
         <div class="row"><div class="h2">{pairing.titre}</div></div>
@@ -316,7 +320,7 @@ slug={recipe.id}/>
   @media print{.recipe-jump{display:none}}
   .recipe-shortcuts{display:flex;gap:10px 18px;flex-wrap:wrap;margin:12px 0 22px}
   .recipe-shortcuts a{display:inline-flex;align-items:center;min-height:44px;color:var(--brand-d);font-weight:700;text-decoration:underline}
-  #recette,#ingredients,#etapes,#conseils,[id^="etape-"]{scroll-margin-top:100px}
+  #recette,#ingredients,#etapes,#conseils,#avis,[id^="etape-"]{scroll-margin-top:100px}
   .gear-step-link{text-decoration:underline;text-underline-offset:.15em}
   :global(#materiel){scroll-margin-top:100px}
   .gear-box--primary{background:linear-gradient(135deg,var(--cream,#fff7ef),#fff);border:1px solid var(--line);border-radius:16px;padding:18px 22px;margin:14px 0 26px;scroll-margin-top:80px;box-shadow:var(--shadow)}
