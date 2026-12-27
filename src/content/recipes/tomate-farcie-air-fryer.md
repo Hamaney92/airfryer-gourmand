@@ -14,7 +14,7 @@ temp: "180 °C"
 quickAnswer: "Cuis les tomates farcies 18 à 22 min à 180 °C au air fryer. La farce doit être bien chaude et le dessus doré."
 ingredients:
   - "4 grosses tomates"
-  - "400 g de chair à saucisse ou viande hachée"
+  - "400 g de viande hachée (bœuf ou volaille)"
   - "1 oignon, 1 gousse d'ail"
   - "Persil, sel, poivre"
   - "Un peu de chapelure"
@@ -66,7 +66,7 @@ C'est ce qui rate le plus souvent. La tomate est un fruit gorgé d'eau : chauff�
 
 ## La farce : les proportions qui marchent
 
-Pour 4 grosses tomates, compte **400 g de viande** et un tiers de volume d'« autre chose » : oignon fondu, ail, persil, un œuf pour lier. La chair à saucisse apporte le gras qui empêche la farce de sécher ; si tu utilises du bœuf maigre à 5 %, ajoute une cuillère d'huile d'olive.
+Pour 4 grosses tomates, compte **400 g de viande** et un tiers de volume d'« autre chose » : oignon fondu, ail, persil, un œuf pour lier. Une viande hachée pas trop maigre apporte le gras qui empêche la farce de sécher ; si tu utilises du bœuf maigre à 5 %, ajoute une cuillère d'huile d'olive.
 
 Ne tasse pas la farce : garnis en dôme, sans presser. Une farce compressée cuit en boule dense, une farce aérée reste fondante.
 

@@ -40,7 +40,7 @@ export function recipeOffers(slug: string, category: string): KitchenOffer[] {
   if (/pain-perdu|wrap|panini|croque|quesadilla|pizza|bruschetta|rechauffer/.test(slug)) return pick('tongs', 'storage');
   if (/chausson|feuillete|bricks|samoussa|galette-des-rois|brioche/.test(slug)) return pick('brush', 'scale');
   if (/frite|potato|pomme-de-terre|pommes-de-terre|rosti/.test(slug)) return pick('spray', 'chef');
-  if (/poulet|dinde|canard|steak|roti-de-(?:boeuf|porc)|entrecote|brochette|boulettes|filet-mignon|gigot|bavette/.test(slug)) return pick('thermo', 'tongs');
+  if (/poulet|dinde|canard|steak|roti-de-(?:boeuf|porc|veau)|entrecote|brochette|boulettes|filet-mignon|gigot|bavette/.test(slug)) return pick('thermo', 'tongs');
   if (category === 'Poisson') return pick('tongs', 'thermo');
   if (category === 'Legume' || category === 'Accompagnement') return pick('chef', 'spray');
   if (category === 'Volaille' || category === 'Viande' || category === 'Charcuterie') return pick('thermo', 'tongs');

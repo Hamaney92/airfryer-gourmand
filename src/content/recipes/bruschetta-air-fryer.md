@@ -37,7 +37,7 @@ faq:
   - q: "Combien de temps griller le pain de la bruschetta au air fryer ?"
     a: "2 à 3 minutes à 190 °C pour un pain doré et croustillant, avant d'ajouter la garniture. Surveillez : selon l'épaisseur et le pain, il peut griller vite. Un filet d'huile d'olive sur le pain accentue le croustillant et la couleur."
   - q: "Quelle garniture pour une bruschetta au air fryer ?"
-    a: "La classique : tomates concassées, ail, basilic, huile d'olive et balsamique. Vous pouvez aussi ajouter de la mozzarella ou du parmesan (qui gratinent à la deuxième cuisson), de la tapenade, des légumes grillés ou du jambon cru ajouté après cuisson."
+    a: "La classique : tomates concassées, ail, basilic, huile d'olive et balsamique. Vous pouvez aussi ajouter de la mozzarella ou du parmesan (qui gratinent à la deuxième cuisson), de la tapenade, des légumes grillés ou du jambon de dinde ajouté après cuisson."
 pubDate: 2099-01-01
 ---
 

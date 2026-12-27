@@ -70,4 +70,4 @@ Chaud, tranché fin avec des pommes de terre ; froid, en salade ou en sandwich �
 
 - avec un [gratin dauphinois](/recettes/gratin-dauphinois-air-fryer/) ou des [pommes de terre sautées au air fryer](/recettes/pommes-de-terre-sautees-air-fryer/) ;
 - une sauce au poivre ou une béarnaise ;
-- pour d'autres viandes, vois le [rôti de porc](/recettes/roti-de-porc-air-fryer/) et le [magret de canard au air fryer](/recettes/magret-de-canard-air-fryer/).
+- pour d'autres viandes, vois le [rôti de veau](/recettes/roti-de-veau-air-fryer/) et le [magret de canard au air fryer](/recettes/magret-de-canard-air-fryer/).

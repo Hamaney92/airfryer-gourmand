@@ -38,7 +38,7 @@ faq:
 pubDate: 2026-07-10
 ---
 
-Le cordon bleu surgelé au air fryer, c'est le repas express imbattable : une **panure croustillante**, un **cœur fondant** (jambon + fromage coulant), sans une goutte d'huile et sans four à préchauffer 15 minutes.
+Le cordon bleu surgelé au air fryer, c'est le repas express imbattable : une **panure croustillante**, un **cœur fondant** (jambon de dinde + fromage coulant), sans une goutte d'huile et sans four à préchauffer 15 minutes.
 
 Le meilleur ? Aucune préparation : direct du congélateur au panier, et l'air fryer fait le reste.
 

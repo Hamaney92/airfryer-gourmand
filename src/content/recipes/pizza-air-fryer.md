@@ -16,7 +16,7 @@ ingredients:
   - "1 pâte à pizza (maison, fraîche du commerce, ou 1 pizza surgelée)"
   - "3 c. à soupe de sauce tomate"
   - "125 g de mozzarella râpée"
-  - "Garniture au choix : jambon, champignons, olives, basilic"
+  - "Garniture au choix : jambon de dinde, champignons, olives, basilic"
   - "Un filet d'huile d'olive"
 steps:
   - "Découpe la pâte à la taille du panier de l'air fryer et pose-la sur un papier cuisson perforé."

@@ -14,11 +14,11 @@ temp: "190 °C"
 quickAnswer: "Cuis un panini au air fryer 5 à 8 min à 190 °C, en le retournant à mi-cuisson, jusqu'à ce que le pain soit doré et croustillant et le fromage fondu. Pose une grille ou un petit poids dessus pour qu'il ne s'envole pas et reste bien pressé. Pas besoin d'appareil à panini."
 ingredients:
   - "2 pains à panini"
-  - "Jambon, fromage (mozzarella, emmental)"
+  - "Jambon de dinde, fromage (mozzarella, emmental)"
   - "Tomate, pesto ou sauce au choix"
   - "Optionnel : un peu d'huile ou de beurre"
 steps:
-  - "Garnis les pains (jambon-fromage, tomate-mozza-pesto…)."
+  - "Garnis les pains (jambon de dinde-fromage, tomate-mozza-pesto…)."
   - "Badigeonne légèrement le dessus d'huile ou de beurre."
   - "Pose une petite grille ou un poids léger dessus (anti-envol)."
   - "Cuis 5 à 8 min à 190 °C, en retournant à mi-cuisson."
@@ -62,10 +62,10 @@ Le **souffle** puissant de l'air fryer peut **soulever** un panini léger et l'e
 
 ## Croustillant sans machine
 
-**Badigeonne** légèrement le pain d'huile ou de beurre, **retourne** à mi-cuisson, et le panini dore sur les **deux faces**. Les classiques marchent tous : jambon-fromage, tomate-mozzarella-pesto, chèvre-miel. Ne surcharge pas pour que le fromage fonde sans déborder. Un panini de bar, fait maison en 6 minutes.
+**Badigeonne** légèrement le pain d'huile ou de beurre, **retourne** à mi-cuisson, et le panini dore sur les **deux faces**. Les classiques marchent tous : jambon de dinde-fromage, tomate-mozzarella-pesto, chèvre-miel. Ne surcharge pas pour que le fromage fonde sans déborder. Un panini de bar, fait maison en 6 minutes.
 
 ## Pour aller plus loin
 
-- tomate-mozzarella-pesto, jambon-fromage ou chèvre-miel ;
+- tomate-mozzarella-pesto, jambon de dinde-fromage ou chèvre-miel ;
 - pour d'autres plats express, vois le [wrap](/recettes/wrap-air-fryer/) et le [croque-monsieur au air fryer](/recettes/croque-monsieur-air-fryer/) ;
 - accompagné d'une salade ou de [potato wedges au air fryer](/recettes/potato-wedges-air-fryer/).

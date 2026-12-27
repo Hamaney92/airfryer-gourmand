@@ -16,7 +16,7 @@ ingredients:
   - "500 g de choux de Bruxelles (frais ou surgelés)"
   - "1,5 c. à s. d'huile d'olive"
   - "Sel, poivre, ail en poudre"
-  - "Optionnel : miel, balsamique, parmesan, lardons"
+  - "Optionnel : miel, balsamique, parmesan, lardons de dinde"
 steps:
   - "Coupe les choux en deux (retire les feuilles abîmées)."
   - "Mélange avec l'huile et les assaisonnements."
@@ -62,10 +62,10 @@ Bouillis, les choux de Bruxelles sont **fades et amers** — d'où leur mauvaise
 
 ## Croustillants et caramélisés
 
-Coupés en deux et posés **face coupée vers le bas**, les choux dorent et caramélisent à merveille ; les feuilles extérieures se détachent et **croustillent** (le meilleur !). Mélange-les avec un peu d'**huile**, secoue à mi-cuisson, et gourmandise avec des **lardons**, du **parmesan** ou des amandes grillées.
+Coupés en deux et posés **face coupée vers le bas**, les choux dorent et caramélisent à merveille ; les feuilles extérieures se détachent et **croustillent** (le meilleur !). Mélange-les avec un peu d'**huile**, secoue à mi-cuisson, et gourmandise avec des **lardons de dinde**, du **parmesan** ou des amandes grillées.
 
 ## Pour aller plus loin
 
-- avec des lardons croustillants et un filet de miel ;
+- avec des lardons de dinde croustillants et un filet de miel ;
 - saupoudrés de parmesan ou d'amandes grillées ;
 - avec d'autres [légumes rôtis au air fryer](/recettes/legumes-rotis-air-fryer/) en accompagnement d'automne.

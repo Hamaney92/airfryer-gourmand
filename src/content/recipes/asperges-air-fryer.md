@@ -68,5 +68,5 @@ Simples avec un filet d'huile, sel et poivre, les asperges se subliment facileme
 ## Pour aller plus loin
 
 - avec un œuf poché ou un [filet de poisson au air fryer](/recettes/filet-de-poisson-air-fryer/) ;
-- enroulées de jambon cru ou de bacon ;
+- enroulées de jambon de dinde ou de bacon de bœuf ;
 - avec d'autres légumes rôtis comme le [brocoli au air fryer](/recettes/brocoli-air-fryer/).

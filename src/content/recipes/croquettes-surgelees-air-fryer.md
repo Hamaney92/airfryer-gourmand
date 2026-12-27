@@ -39,7 +39,7 @@ faq:
 pubDate: 2099-01-01
 ---
 
-Les croquettes surgelées au air fryer, c'est l'apéro ou l'accompagnement croustillant sans effort : **une panure dorée et croquante, un cœur fondant** (pomme de terre, fromage, jambon-fromage…), sans le bain d'huile de la friteuse ni la décongélation. Du congélateur au panier, en 10 minutes.
+Les croquettes surgelées au air fryer, c'est l'apéro ou l'accompagnement croustillant sans effort : **une panure dorée et croquante, un cœur fondant** (pomme de terre, fromage, jambon de dinde-fromage…), sans le bain d'huile de la friteuse ni la décongélation. Du congélateur au panier, en 10 minutes.
 
 Le secret : les **espacer** et les **retourner** à mi-cuisson.
 

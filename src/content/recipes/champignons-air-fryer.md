@@ -66,6 +66,6 @@ L'ail brûle vite à l'air fryer et devient amer. Mélange-le aux champignons **
 
 ## Avec quoi les servir
 
-- en garniture d'une [côte de porc au air fryer](/recettes/cote-de-porc-air-fryer/) ou d'un steak ;
+- en garniture de [côtes d'agneau au air fryer](/recettes/cotes-d-agneau-air-fryer/) ou d'un steak ;
 - dans une omelette, un risotto ou des pâtes ;
 - sur une tartine grillée avec du fromage frais.
