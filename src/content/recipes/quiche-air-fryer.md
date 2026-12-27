@@ -57,7 +57,7 @@ Le secret d'une quiche réussie : une **cuisson douce** et le bon **moule**.
 | Sans pâte (flan salé) | 170 °C | 18–25 min |
 | Surgelée | 170 °C | 15–20 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : la température trop haute
 

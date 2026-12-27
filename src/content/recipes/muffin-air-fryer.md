@@ -56,7 +56,7 @@ Le secret d'un muffin réussi : une **température douce** et des **moules en si
 | Mini-muffins | 160 °C | 8–10 min |
 | Egg muffins (salés) | 160 °C | 10–12 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : la température trop haute
 

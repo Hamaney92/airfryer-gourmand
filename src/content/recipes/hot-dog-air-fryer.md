@@ -55,7 +55,7 @@ Le secret d'un bon hot dog : une **saucisse dorée** et un **pain chauffé** à 
 | Pains (à chauffer) | 200 °C | dernière min |
 | Gratinage (fromage) | 200 °C | +2 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : la saucisse bouillie
 

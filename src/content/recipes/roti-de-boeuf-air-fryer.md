@@ -56,7 +56,7 @@ Saisie 5 min à 200 °C, puis 180 °C. Vise la température à cœur voulue.
 
 **Température à cœur :** 52-55 °C saignant · 58-60 °C à point · 65 °C+ bien cuit.
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : se fier au temps, pas à la température
 

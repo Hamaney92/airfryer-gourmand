@@ -54,7 +54,7 @@ Le secret : bien les **espacer** (la pâte gonfle) et les **dorer** à l'œuf.
 | Roulés maison | 180 °C | 8–12 min |
 | Feuilletés surgelés | 180 °C | 10–14 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : les roulés qui se collent
 

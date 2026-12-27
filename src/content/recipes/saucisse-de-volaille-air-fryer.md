@@ -49,7 +49,7 @@ La saucisse de volaille est la saucisse légère du quotidien : même plaisir de
 
 ## Avec quoi les servir
 
-Des frites maison et une salade, une purée, ou en tronçons dans une poêlée de légumes. Dans le même esprit, nos [merguez à l'air fryer](/recettes/merguez-air-fryer/) pour la version relevée bœuf-agneau, les [chipolatas de volaille à l'air fryer](/recettes/chipolata-de-volaille-air-fryer/) pour le format fin des barbecues, et les [roulés feuilletés à l'air fryer](/recettes/roules-feuilletes-air-fryer/) qui les accueillent en apéro. Le [tableau des temps de cuisson](/tableau-temps-cuisson-air-fryer/) donne les réglages des autres saucisses, et notre guide de l'[air fryer double panier](/guides/meilleur-air-fryer-double-panier/) aide à cuire saucisses et frites en même temps.
+Des frites maison et une salade, une purée, ou en tronçons dans une poêlée de légumes. Dans le même esprit, nos [merguez à l'air fryer](/recettes/merguez-air-fryer/) pour la version relevée bœuf-agneau, les [chipolatas de volaille à l'air fryer](/recettes/chipolata-de-volaille-air-fryer/) pour le format fin des barbecues, et les [knackis de volaille à l'air fryer](/recettes/knacki-de-volaille-air-fryer/) qui les accompagnent en apéro. Le [tableau des temps de cuisson](/tableau-temps-cuisson-air-fryer/) donne les réglages des autres saucisses, et notre guide de l'[air fryer double panier](/guides/meilleur-air-fryer-double-panier/) aide à cuire saucisses et frites en même temps.
 
 ## Variantes
 

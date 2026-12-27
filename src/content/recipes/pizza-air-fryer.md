@@ -61,7 +61,7 @@ Le secret d'une pizza réussie au air fryer : ne pas surcharger la garniture et 
 | Mini-pizzas / pizzette | 180 °C | 6–8 min |
 | Réchauffer une part | 160 °C | 3–4 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : la garniture trop lourde
 

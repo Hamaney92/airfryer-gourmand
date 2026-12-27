@@ -56,7 +56,7 @@ Le secret d'un œuf cocotte réussi : une **température douce** et un œil sur 
 | Jaune moelleux | 160 °C | 9–10 min |
 | Jaune pris | 160 °C | 11 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : la température trop haute
 

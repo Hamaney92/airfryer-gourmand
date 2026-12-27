@@ -54,7 +54,7 @@ Le secret d'une belle tenue : faire dégorger les tomates salées quelques minut
 | Grosses tomates (250 g et +) | 180 °C | 22–26 min | farce à 70 °C à cœur |
 | Farce déjà cuite (restes) | 180 °C | 12–15 min | juste réchauffer et gratiner |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le vrai problème des tomates farcies : l'eau
 

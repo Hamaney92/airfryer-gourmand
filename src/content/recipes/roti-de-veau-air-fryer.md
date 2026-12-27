@@ -52,7 +52,7 @@ Le rôti de veau est le rôti du dimanche : une belle pièce ficelée, une croû
 
 ## Avec quoi le servir
 
-Un gratin dauphinois, des haricots verts, une sauce aux champignons ou au jus d'échalotes. Dans le même esprit de pièces de viande au réglage précis, notre [rôti de bœuf à l'air fryer](/recettes/roti-de-boeuf-air-fryer/), le [filet mignon de veau à l'air fryer](/recettes/filet-mignon-de-veau-air-fryer/) pour la version pièce noble, et le [gigot d'agneau à l'air fryer](/recettes/gigot-d-agneau-air-fryer/) pour les grandes tablées. Le [tableau des temps de cuisson](/tableau-temps-cuisson-air-fryer/) donne les réglages des autres rôtis, et pour les grosses pièces, notre guide de l'[air fryer XXL familial](/guides/air-fryer-xxl-familial/) aide à choisir un panier où le rôti ne touche pas les parois.
+Un gratin dauphinois, des haricots verts, une sauce aux champignons ou au jus d'échalotes. Dans le même esprit de pièces de viande au réglage précis, notre [rôti de bœuf à l'air fryer](/recettes/roti-de-boeuf-air-fryer/), le [filet mignon de veau à l'air fryer](/recettes/filet-mignon-de-veau-air-fryer/) pour la version pièce noble, et le [poulet rôti à l'air fryer](/recettes/poulet-roti-air-fryer/) pour les grandes tablées. Le [tableau des temps de cuisson](/tableau-temps-cuisson-air-fryer/) donne les réglages des autres rôtis, et pour les grosses pièces, notre guide de l'[air fryer XXL familial](/guides/air-fryer-xxl-familial/) aide à choisir un panier où le rôti ne touche pas les parois.
 
 ## Variantes
 

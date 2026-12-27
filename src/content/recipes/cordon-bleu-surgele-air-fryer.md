@@ -52,7 +52,7 @@ Le meilleur ? Aucune préparation : direct du congélateur au panier, et l'air f
 | Cuisson douce | 180–190 °C | 14–16 min | à mi-cuisson |
 | Extra croustillant | 200 °C puis 240 °C | 12 min + 3 min | à mi-cuisson |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Sans huile, sans décongélation
 

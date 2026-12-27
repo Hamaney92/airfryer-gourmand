@@ -53,7 +53,7 @@ Les œufs en coquille cuisent **à sec**, posés directement dans le panier. Aju
 | Œuf à la coque | 150 °C | 8 min | Jaune liquide |
 | Œuf au plat | 190 °C | 6 min | Au moule/ramequin huilé |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## L'étape à ne pas sauter : l'eau glacée
 

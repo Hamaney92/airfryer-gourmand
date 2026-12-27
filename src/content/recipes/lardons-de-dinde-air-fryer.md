@@ -49,7 +49,7 @@ Les lardons de dinde sont le remplaçant malin des lardons classiques : même fo
 
 ## Avec quoi les servir
 
-Dans une quiche, une salade frisée tiède, des pâtes ou une tartiflette allégée. Dans le même esprit, notre [quiche à l'air fryer](/recettes/quiche-air-fryer/) qui les accueille en version lorraine légère, les [choux de Bruxelles à l'air fryer](/recettes/chou-de-bruxelles-air-fryer/) dont ils relèvent la douceur, et l'[omelette à l'air fryer](/recettes/omelette-air-fryer/) pour le brunch. Le [tableau des temps de cuisson](/tableau-temps-cuisson-air-fryer/) donne les réglages des autres petites pièces, et notre guide des [accessoires air fryer](/guides/accessoires-air-fryer/) aide à choisir le plat qui récupère les lardons sans les casser.
+Dans une quiche, une salade frisée tiède, des pâtes ou une tartiflette allégée. Dans le même esprit, notre [quiche à l'air fryer](/recettes/quiche-air-fryer/) qui les accueille en version lorraine légère, les [asperges à l'air fryer](/recettes/asperges-air-fryer/) dont ils relèvent la finesse, et l'[omelette à l'air fryer](/recettes/omelette-air-fryer/) pour le brunch. Le [tableau des temps de cuisson](/tableau-temps-cuisson-air-fryer/) donne les réglages des autres petites pièces, et notre guide des [accessoires air fryer](/guides/accessoires-air-fryer/) aide à choisir le plat qui récupère les lardons sans les casser.
 
 ## Variantes
 

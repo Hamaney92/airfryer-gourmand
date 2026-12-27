@@ -54,7 +54,7 @@ Choisis la température selon la texture voulue. Secoue à mi-cuisson.
 | Entiers, fondants | 180 °C | 8–12 min | tendres |
 | Gros / farcis | 180 °C | 10–12 min | farce dorée |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : ne pas les tremper
 

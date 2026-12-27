@@ -54,7 +54,7 @@ Le secret : des **moules en silicone** pour le maison, et l'air fryer pour un r�
 | Maison (moules silicone) | 180 °C | 8–10 min |
 | Surgelées (réchauffage) | 180 °C | 3–4 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Sans gaufrier, avec des moules en silicone
 

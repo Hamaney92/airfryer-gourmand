@@ -55,7 +55,7 @@ Le secret d'une belle pomme de terre au four : la **piquer**, la frotter d'**hui
 | Moyenne | 200 °C | 35–45 min |
 | Grosse | 200 °C | 45–50 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : l'aluminium
 

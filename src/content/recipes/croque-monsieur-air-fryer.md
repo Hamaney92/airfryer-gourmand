@@ -59,7 +59,7 @@ Le secret d'un bon croque : le **maintenir fermé** et surveiller la couleur du 
 | Doré classique | 180 °C | 6–8 min |
 | Express (surveillé) | 200 °C | 5–6 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : le croque qui s'ouvre
 

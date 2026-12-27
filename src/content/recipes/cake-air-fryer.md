@@ -54,7 +54,7 @@ Le secret d'un cake réussi : une **température douce** et le bon **moule**.
 | Petit / individuel | 160 °C | 20–25 min |
 | Moule à cake standard | 160 °C | 28–35 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : la température trop haute
 

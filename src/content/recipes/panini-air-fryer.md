@@ -54,7 +54,7 @@ Le secret : un **léger poids** dessus pour presser et empêcher l'envol.
 | Panini fin | 190 °C | 5–6 min |
 | Panini bien garni | 190 °C | 7–8 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : le panini qui s'envole
 

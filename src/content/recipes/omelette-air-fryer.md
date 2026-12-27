@@ -56,7 +56,7 @@ Le secret d'une belle omelette : des **œufs bien battus** et un moule beurré.
 | Prise et moelleuse | 180 °C | 8–10 min |
 | Bien cuite | 180 °C | 10–12 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : le moule qui attache
 
