@@ -26,7 +26,7 @@ const newVisuals: Partial<Record<string, ProductVisual>> = {
     return <section id={isPrimary ? 'accessoire-principal' : undefined} class:list={['product-card', { 'primary-offer': isPrimary }]}>
     <h3>{offer.name}</h3>
     <p>{offer.reason}</p><p class="check"><strong>Avant de choisir :</strong> {offer.check}</p>
-    <a class="product-cta" href={offer.product ? amazonProduct(offer.product.asin) : amazonSearch(offer.query)} target="_blank" rel="sponsored nofollow noopener" data-affiliate-network="amazon" data-product-name={offer.product?.name ?? offer.name} data-product-asin={offer.product?.asin} data-product-id={offer.id} data-product-type="kitchen" data-placement="contextual_products" data-page-type={pageType} data-page-id={pageId}>{offer.product?.ctaLabel ?? `Comparer sur Amazon · ${offer.name}`}</a>
+    <a class="product-cta" href={offer.product ? amazonProduct(offer.product.asin, 'contextual_products') : amazonSearch(offer.query, 'contextual_products')} target="_blank" rel="sponsored nofollow noopener" data-affiliate-network="amazon" data-product-name={offer.product?.name ?? offer.name} data-product-asin={offer.product?.asin} data-product-id={offer.id} data-product-type="kitchen" data-placement="contextual_products" data-page-type={pageType} data-page-id={pageId}>{offer.product?.ctaLabel ?? `Comparer sur Amazon · ${offer.name}`}</a>
     {visual && <ProductIllustration id={visual} />}
     {illustration && <figure class="product-illustration">
       <img src={illustration.src} alt={illustration.alt} width="660" height="440" loading="lazy" decoding="async" />
@@ -35,7 +35,7 @@ const newVisuals: Partial<Record<string, ProductVisual>> = {
         : 'Illustration générée. La boîte sert à conserver les restes après cuisson.'}</figcaption>
     </figure>}
     {offer.product && <p class="reference"><strong>Référence :</strong> {offer.product.name}. <a class="manufacturer" href={offer.product.source} target="_blank" rel="noopener">Documentation fabricant{offer.product.source.endsWith('.pdf') ? ' (PDF)' : ''}</a></p>}
-    {offer.product && <a class="other-models" href={amazonSearch(offer.query)} target="_blank" rel="sponsored nofollow noopener" data-affiliate-network="amazon" data-product-name={offer.name} data-product-id={offer.id} data-product-type="kitchen" data-placement="contextual_products_alternatives" data-page-type={pageType} data-page-id={pageId}>{offer.product.alternativesLabel}</a>}
+    {offer.product && <a class="other-models" href={amazonSearch(offer.query, 'contextual_products_alternatives')} target="_blank" rel="sponsored nofollow noopener" data-affiliate-network="amazon" data-product-name={offer.name} data-product-id={offer.id} data-product-type="kitchen" data-placement="contextual_products_alternatives" data-page-type={pageType} data-page-id={pageId}>{offer.product.alternativesLabel}</a>}
   </section>;
   })}</div>
   <p class="disclosure">Sélection documentaire, sans test produit réalisé par notre équipe. Les références nommées ouvrent leur fiche Amazon. Les liens de comparaison ouvrent une recherche. Vérifie le modèle, le prix livré et le vendeur.</p>

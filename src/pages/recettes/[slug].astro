@@ -193,7 +193,7 @@ const jsonLd = [recipeLd, breadcrumbLd, ...(faqLd ? [faqLd] : [])];
       {gear.href ? (
         <p class="gear-box__guide">Pour comparer les modèles : <a href={gear.href}>voir notre comparatif double panier →</a></p>
       ) : (
-        <a class="gear-box__cta" href={gear.asin ? amazonProduct(gear.asin) : amazonSearch(gear.query)} target="_blank" rel="sponsored nofollow noopener" data-affiliate-network="amazon" data-product-name={gear.model ?? gear.nom} data-product-asin={gear.asin} data-product-id={gear.id} data-product-type="kitchen" data-placement="recipe_gear_box" data-page-type="recipe" data-page-id={recipe.id}>{gear.asin ? `Voir le ${gear.nom.toLowerCase()} sur Amazon` : 'Comparer sur Amazon'} →</a>
+        <a class="gear-box__cta" href={gear.asin ? amazonProduct(gear.asin, 'recipe_gear_box') : amazonSearch(gear.query, 'recipe_gear_box')} target="_blank" rel="sponsored nofollow noopener" data-affiliate-network="amazon" data-product-name={gear.model ?? gear.nom} data-product-asin={gear.asin} data-product-id={gear.id} data-product-type="kitchen" data-placement="recipe_gear_box" data-page-type="recipe" data-page-id={recipe.id}>{gear.asin ? gear.cta : 'Comparer sur Amazon'} →</a>
       )}
       {gear.fitNote && <p class="gear-box__fit">⚠️ {gear.fitNote}</p>}
       {!gear.href && <p class="gear-box__disclosure">Lien affilié Amazon : une petite commission peut nous être versée, sans surcoût pour vous.</p>}
