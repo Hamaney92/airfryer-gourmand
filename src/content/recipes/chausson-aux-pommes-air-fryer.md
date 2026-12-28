@@ -67,5 +67,5 @@ Deux gestes de boulanger : **dore au jaune d'œuf** avant cuisson (couleur brill
 ## Pour aller plus loin
 
 - saupoudré de sucre glace ou nappé d'un filet de caramel ;
-- pour d'autres douceurs aux fruits, teste la [banane](/recettes/banane-air-fryer/) ou le [pain perdu au air fryer](/recettes/pain-perdu-air-fryer/) ;
+- pour d'autres douceurs aux fruits, teste la [banane](/recettes/banane-air-fryer/), la [pomme au four au air fryer](/recettes/pomme-au-four-air-fryer/) ou le [pain perdu au air fryer](/recettes/pain-perdu-air-fryer/) ;
 - une version poire-chocolat pour changer.

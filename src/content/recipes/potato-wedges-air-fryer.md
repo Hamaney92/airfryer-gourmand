@@ -69,4 +69,4 @@ Les wedges se déclinent facilement : version **ail-parmesan** (ail en poudre av
 
 - avec une sauce barbecue, aïoli ou fromagère à tremper ;
 - l'accompagnement parfait d'un [steak haché](/recettes/steak-hache-air-fryer/) ou d'ailes de poulet ;
-- pour d'autres façons de cuisiner la pomme de terre, vois les [frites maison](/recettes/frites-maison-air-fryer/) et les [pommes de terre sautées au air fryer](/recettes/pommes-de-terre-sautees-air-fryer/).
+- pour d'autres façons de cuisiner la pomme de terre, vois les [frites maison](/recettes/frites-maison-air-fryer/), les [pommes de terre sautées au air fryer](/recettes/pommes-de-terre-sautees-air-fryer/) et les [pommes de terre grenaille](/recettes/pommes-de-terre-grenaille-air-fryer/), sans épluchage.

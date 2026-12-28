@@ -68,4 +68,5 @@ Pour des boulettes maison qui restent tendres, incorpore à la viande un peu de 
 
 - en sauce tomate sur des pâtes ou une purée ;
 - dans un sandwich avec du fromage fondu ;
-- en apéro avec des cure-dents et une sauce, à côté de [nuggets](/recettes/nuggets-surgeles-air-fryer/).
+- en apéro avec des cure-dents et une sauce, à côté de [nuggets](/recettes/nuggets-surgeles-air-fryer/) ;
+- pour changer des boulettes, le [rôti de bœuf au air fryer](/recettes/roti-de-boeuf-air-fryer/) : la pièce entière, saisie puis tranchée finement.

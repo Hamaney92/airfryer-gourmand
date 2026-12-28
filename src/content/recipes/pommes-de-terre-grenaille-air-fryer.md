@@ -1,6 +1,6 @@
 ---
 title: "Pommes de terre grenaille à l'air fryer : dorées et fondantes"
-metaTitle: "Pommes de terre grenaille air fryer : temps de cuisson"
+metaTitle: "Grenaille à l'air fryer : 18-22 min à 200 °C, peau dorée et croustillante"
 description: "Fais dorer les grenailles avec leur peau en 18 à 22 min à 200 °C. Secoue le panier à mi-cuisson pour obtenir une peau dorée et un cœur fondant."
 category: "Accompagnement"
 image: "/img/pommes-de-terre-grenaille-air-fryer.jpg"
@@ -38,10 +38,14 @@ faq:
     a: "Non, ce n'est pas nécessaire. Crues, bien enrobées d'huile et en une seule couche, elles cuisent parfaitement en 20 minutes."
   - q: "Pourquoi mes pommes de terre ne sont pas croustillantes ?"
     a: "Le plus souvent, elles étaient humides ou trop serrées. Sèche-les bien avant de les huiler, et cuis-les en une seule couche sans surcharger le panier."
+  - q: "Quelles pommes de terre grenaille choisir ?"
+    a: "Des grenailles à chair ferme (Charlotte, Jazzy, Ratte) : elles gardent leur forme et leur fine peau devient croustillante. Choisissez-les de taille homogène, ou coupez les plus grosses en deux pour une cuisson régulière."
+  - q: "Peut-on cuire des grenailles surgelées à l'air fryer ?"
+    a: "Oui, directement sans décongélation : 200 °C, en ajoutant 3 à 5 minutes au temps habituel et en secouant le panier deux fois. Espacez-les bien, l'humidité de surface est plus importante qu'avec des grenailles fraîches."
 author: "L'équipe Airfryer Gourmand"
 note: "La grenaille, c'est l'accompagnement le plus facile de l'air fryer : pas besoin d'éplucher, la peau devient dorée et croustillante toute seule. Nos deux réflexes : bien les SÉCHER avant de les huiler (sinon la peau ne croustille pas), et ne jamais surcharger le panier. En une seule couche, elles dorent à la perfection."
 pubDate: 2026-09-18
-updatedDate: 2026-07-13
+updatedDate: 2026-12-28
 ---
 
 Les pommes de terre grenaille à l'air fryer, c'est l'accompagnement idéal : **croustillantes dehors, fondantes dedans**, et surtout **sans épluchage**. Leur fine peau dore à merveille et retient les herbes. En 20 minutes, on a une garniture qui va avec absolument tout — viandes, poissons, œufs.
@@ -66,7 +70,13 @@ C'est l'avantage de la grenaille : sa **fine peau** n'a pas besoin d'être retir
 
 ## Avec quoi les servir
 
-Avec un gigot d'agneau, un poulet rôti, un poisson, ou simplement une salade et un œuf. Une pointe de **fleur de sel** et de persil frais à la sortie, et c'est parfait.
+Avec un gigot d'agneau, un poulet rôti, un poisson, ou simplement une salade et un œuf. Une pointe de **fleur de sel** et de persil frais à la sortie, et c'est parfait. Et quand le plat principal cuit en même temps dans un second panier, tout arrive chaud ensemble : c'est le principe des [air fryers double panier](/guides/meilleur-air-fryer-double-panier/), pratiques pour ce type d'accompagnement.
+
+## Variantes
+
+- **Ail et parmesan** : une pincée d'ail en poudre dans l'enrobage, le parmesan râpé à la sortie du panier.
+- **Paprika fumé** : remplace les herbes de Provence par du paprika fumé et une pointe de cumin, pour un côté barbecue.
+- **Romarin et citron** : romarin frais haché pendant la cuisson, zeste de citron et fleur de sel au moment de servir.
 
 ## Conservation
 

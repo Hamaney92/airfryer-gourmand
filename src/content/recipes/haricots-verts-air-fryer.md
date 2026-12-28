@@ -69,4 +69,4 @@ Les 2 dernières minutes, ajoute de l'**ail émincé** et des **amandes effilée
 
 - en accompagnement d'une [cuisse de poulet au air fryer](/recettes/cuisse-de-poulet-air-fryer/) ou d'un [saumon](/recettes/saumon-air-fryer/) ;
 - dans une salade tiède avec tomates et feta ;
-- avec des pommes de terre pour une garniture complète.
+- avec des [carottes rôties au air fryer](/recettes/carotte-air-fryer/) et des pommes de terre pour une garniture complète.

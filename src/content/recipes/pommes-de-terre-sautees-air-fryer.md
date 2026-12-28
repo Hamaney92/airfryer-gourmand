@@ -77,4 +77,5 @@ Sale en début de cuisson, mais **garde l'ail en poudre, le paprika et les herbe
 
 - avec une [cuisse de poulet au air fryer](/recettes/cuisse-de-poulet-air-fryer/) cuite juste avant ;
 - avec un [steak haché au air fryer](/recettes/steak-hache-air-fryer/) et une salade ;
-- avec des [champignons au air fryer](/recettes/champignons-air-fryer/), pour une poêlée complète.
+- avec des [champignons au air fryer](/recettes/champignons-air-fryer/), pour une poêlée complète ;
+- en version sans épluchage, les [pommes de terre grenaille à l'air fryer](/recettes/pommes-de-terre-grenaille-air-fryer/), dorées avec leur peau.

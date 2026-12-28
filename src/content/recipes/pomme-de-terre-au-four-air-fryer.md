@@ -69,4 +69,4 @@ Deux gestes font la différence : l'**huile** (elle transmet la chaleur et dore 
 
 - garnie cheddar-bacon de bœuf, chili, thon-mayo ou simplement beurre-ciboulette ;
 - en accompagnement d'un [steak haché](/recettes/steak-hache-air-fryer/) ou d'ailes de poulet ;
-- pour d'autres pommes de terre, vois les [frites maison](/recettes/frites-maison-air-fryer/) et les [potato wedges au air fryer](/recettes/potato-wedges-air-fryer/).
+- pour d'autres pommes de terre, vois les [frites maison](/recettes/frites-maison-air-fryer/), les [potato wedges au air fryer](/recettes/potato-wedges-air-fryer/) et les [pommes de terre grenaille](/recettes/pommes-de-terre-grenaille-air-fryer/), prêtes en 20 minutes.

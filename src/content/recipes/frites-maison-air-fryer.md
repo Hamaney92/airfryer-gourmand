@@ -66,7 +66,7 @@ Pas le temps ? Un rinçage à l'eau froide + un séchage soigneux récupère dé
 
 ## La bonne variété de pomme de terre
 
-Toutes ne donnent pas des frites. Il faut une variété **farineuse, pauvre en eau** : Bintje, Agria, Manon, Marabel. Les pommes de terre à chair ferme (Charlotte, Ratte) restent molles et un peu translucides — elles sont excellentes en [pommes de terre sautées](/recettes/pommes-de-terre-sautees-air-fryer/), pas en frites.
+Toutes ne donnent pas des frites. Il faut une variété **farineuse, pauvre en eau** : Bintje, Agria, Manon, Marabel. Les pommes de terre à chair ferme (Charlotte, Ratte) restent molles et un peu translucides — elles sont excellentes en [pommes de terre sautées](/recettes/pommes-de-terre-sautees-air-fryer/) ou en [pommes de terre grenaille](/recettes/pommes-de-terre-grenaille-air-fryer/) dorées avec leur peau, pas en frites.
 
 ## Une couche, pas deux
 
