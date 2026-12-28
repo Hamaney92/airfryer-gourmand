@@ -39,6 +39,7 @@ faq:
   - q: "Peut-on faire une soupe de butternut avec l'air fryer ?"
     a: "Oui : rôtissez les cubes de butternut au air fryer (leur goût est plus prononcé que bouillis), puis mixez-les avec du bouillon et de la crème. La cuisson à l'air fryer donne une soupe plus savoureuse."
 pubDate: 2026-09-17
+updatedDate: 2026-12-28
 ---
 
 La butternut au air fryer, c'est le meilleur de l'automne en version express : **fondante à cœur, caramélisée et dorée sur les bords**, en moins de 20 minutes. La chaleur tournante concentre ses sucres naturels et lui donne un goût bien plus prononcé que la cuisson à l'eau.
@@ -59,7 +60,7 @@ Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cu
 
 ## Le piège à éviter : le panier surchargé
 
-Comme pour tous les légumes rôtis, l'ennemi c'est l'entassement. Serrés, les morceaux de butternut **cuisent à la vapeur** et ressortent mous et pâles. En **une seule couche**, espacés, ils caramélisent sur toutes les faces. Coupe aussi des morceaux **réguliers** pour que tout cuise en même temps.
+Comme pour tous les légumes rôtis, l'ennemi c'est l'entassement. Serrés, les morceaux de butternut **cuisent à la vapeur** et ressortent mous et pâles. En **une seule couche**, espacés, ils caramélisent sur toutes les faces. Coupe aussi des morceaux **réguliers** pour que tout cuise en même temps. Et quand la butternut accompagne un plat qui cuit en même temps, un [air fryer double panier](/guides/meilleur-air-fryer-double-panier/) évite d'enchaîner les fournées : chacun son tiroir, tout arrive chaud ensemble.
 
 ## En cubes, en frites ou en soupe
 

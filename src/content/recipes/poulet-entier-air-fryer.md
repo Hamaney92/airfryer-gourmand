@@ -42,7 +42,7 @@ faq:
   - q: "Peut-on cuire un poulet entier dans un Ninja ou un air fryer double panier ?"
     a: "Oui, la méthode et les temps sont identiques sur tous les modèles (Ninja, Moulinex, Cosori, Seb, Silvercrest). Sur un double panier comme le Ninja Dual Zone, utilisez une seule zone assez grande ; si le poulet ne rentre pas, coupez-le en deux ou cuisez des morceaux."
 note: "Un poulet entier réussi tient à un détail : commence poitrine vers le bas pour protéger la chair blanche, puis retourne à mi-cuisson pour dorer la peau. Vérifie toujours 75 °C à cœur dans la cuisse, c'est le seul repère qui ne ment pas."
-updatedDate: 2026-07-12
+updatedDate: 2026-12-28
 pubDate: 2026-08-06
 ---
 
@@ -64,8 +64,8 @@ Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cu
 
 ## Le piège à éviter : se fier au temps, pas à la température
 
-Chaque poulet et chaque air fryer sont différents. Se fier uniquement à la montre, c'est risquer un poulet soit sec, soit pas assez cuit — dangereux pour la volaille. **La seule certitude, c'est 75 °C à cœur** dans la partie la plus épaisse de la cuisse. Un thermomètre à moins de 15 € règle la question définitivement. Et si ton appareil est trop juste pour une volaille entière, notre [guide des air fryers XXL familiaux](/guides/air-fryer-xxl-familial/) compare les capacités adaptées.
+Chaque poulet et chaque air fryer sont différents. Se fier uniquement à la montre, c'est risquer un poulet soit sec, soit pas assez cuit — dangereux pour la volaille. **La seule certitude, c'est 75 °C à cœur** dans la partie la plus épaisse de la cuisse. Un [thermomètre](https://www.amazon.fr/dp/B01LXI5HYH/?tag=airfryergourm-21) à moins de 15 € règle la question définitivement. Et si ton appareil est trop juste pour une volaille entière, notre [guide des air fryers XXL familiaux](/guides/air-fryer-xxl-familial/) compare les capacités adaptées.
 
 ## Poitrine vers le bas, puis on retourne
 
-Le blanc est la partie qui sèche le plus vite. En démarrant **poitrine vers le bas**, elle cuit dans son jus et reste moelleuse ; on retourne ensuite pour dorer la peau du dessus. Et surtout, **sèche bien la peau** avant cuisson : c'est l'humidité qui empêche le crou
+Le blanc est la partie qui sèche le plus vite. En démarrant **poitrine vers le bas**, elle cuit dans son jus et reste moelleuse ; on retourne ensuite pour dorer la peau du dessus. Et surtout, **sèche bien la peau** avant cuisson : c'est l'humidité qui empêche le croustillant. Tamponne la peau au papier absorbant, dessus et dans la cavité, juste avant d'assaisonner : une peau sèche dore et craque, une peau humide ramollit à la vapeur.

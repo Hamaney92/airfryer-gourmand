@@ -65,7 +65,7 @@ Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de 
 
 ## Le piège à éviter : se fier au temps, pas à la température
 
-Un rosbif se joue à quelques degrés près. Se fier uniquement à la montre, c'est risquer une viande soit grise, soit crue. **Le seul repère fiable, c'est le thermomètre à cœur** : 52-55 °C pour saignant, 58-60 °C pour à point. Sors le rôti un peu avant la cible — la température **monte encore de 2-3 °C** pendant le repos.
+Un rosbif se joue à quelques degrés près. Se fier uniquement à la montre, c'est risquer une viande soit grise, soit crue. **Le seul repère fiable, c'est le [thermomètre à cœur](https://www.amazon.fr/dp/B01LXI5HYH/?tag=airfryergourm-21)** : 52-55 °C pour saignant, 58-60 °C pour à point. Sors le rôti un peu avant la cible — la température **monte encore de 2-3 °C** pendant le repos.
 
 ## Rosbif chaud ou froid
 
