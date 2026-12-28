@@ -67,6 +67,8 @@ const AVATAR_IDS = Array.from({ length: 10 }, (_, i) => `avatar-${String(i + 1).
 
     <p class="reviews-privacy">Votre adresse e-mail ne sera jamais publiée ni affichée. Votre commentaire apparaîtra sur la page après validation. <a href="/confidentialite/">Confidentialité</a>.</p>
 
+    <p class="reviews-legal">Avis contrôlés : déposés par les lecteurs de cette recette, ils sont relus avant publication, affichés sans modification hormis la correction des fautes d'orthographe, et classés du plus récent au plus ancien. Aucune contrepartie n'est offerte en échange d'un avis. Pour signaler un avis : contact@airfryergourmand.fr.</p>
+
     <button class="reviews-send" type="submit">Envoyer mon avis</button>
     <p class="reviews-status" role="status" aria-live="polite" data-reviews-status></p>
   </form>
@@ -248,6 +250,7 @@ const AVATAR_IDS = Array.from({ length: 10 }, (_, i) => `avatar-${String(i + 1).
   .avatar-choice input:focus-visible + img{outline:3px solid var(--brand);outline-offset:2px}
   .reviews-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
   .reviews-privacy{font-size:.8rem;color:#5f5147;margin:0}
+  .reviews-legal{font-size:.8rem;color:#5f5147;margin:0}
   .reviews-send{padding:14px;background:var(--brand-d);color:#fff;border:0;border-radius:8px;font:inherit;font-weight:750;cursor:pointer;min-height:48px}
   .reviews-send:disabled{opacity:.6;cursor:wait}
   .reviews-status{margin:0;font-weight:700}
