@@ -54,7 +54,7 @@ Choisis la température selon la texture voulue. Secoue à mi-cuisson.
 | Entiers, fondants | 180 °C | 8–12 min | tendres |
 | Gros / farcis | 180 °C | 10–12 min | farce dorée |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : ne pas les tremper
 
@@ -66,6 +66,6 @@ L'ail brûle vite à l'air fryer et devient amer. Mélange-le aux champignons **
 
 ## Avec quoi les servir
 
-- en garniture d'une [côte de porc au air fryer](/recettes/cote-de-porc-air-fryer/) ou d'un steak ;
+- en garniture de [côtes d'agneau au air fryer](/recettes/cotes-d-agneau-air-fryer/) ou d'un steak ;
 - dans une omelette, un risotto ou des pâtes ;
 - sur une tartine grillée avec du fromage frais.

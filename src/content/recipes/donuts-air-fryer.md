@@ -54,7 +54,7 @@ Le secret de donuts réussis : une **pulvérisation d'huile** et un glaçage pos
 | Donuts classiques | 180 °C | 6–8 min |
 | Mini-donuts | 180 °C | 5–6 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : la pâte pâle
 

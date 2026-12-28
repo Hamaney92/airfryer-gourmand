@@ -22,7 +22,7 @@ steps:
   - "Réchauffe 3 à 5 min à 160 °C selon l'épaisseur de la garniture."
   - "Sers immédiatement : une crêpe réchauffée attend mal."
 tips:
-  - "Version salée : jambon-fromage ou fromage seul, 4 à 6 min à 170 °C, le temps que le fromage fonde."
+  - "Version salée : jambon de dinde-fromage ou fromage seul, 4 à 6 min à 170 °C, le temps que le fromage fonde."
   - "Crêpes surgelées : 6 à 8 min à 160 °C couvertes, sans décongélation préalable."
   - "Évite les températures élevées : les bords fins brûlent avant que le centre soit chaud."
 faq:

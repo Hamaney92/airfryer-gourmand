@@ -1,3 +1,5 @@
+import { normalizeCategory } from './site';
+
 // Sélections par usage. Une recherche marchande n'est pas une référence testée.
 export type KitchenOffer = { id: string; name: string; reason: string; check: string; query: string; product?: { asin: string; name: string; source: string; checkedOn: string; ctaLabel: string; alternativesLabel: string } };
 const items: Record<string, KitchenOffer> = {
@@ -22,6 +24,7 @@ const items: Record<string, KitchenOffer> = {
 const pick = (...ids: string[]) => ids.map(id => items[id]);
 
 export function recipeOffers(slug: string, category: string): KitchenOffer[] {
+  category = normalizeCategory(category);
   // Un produit déjà préparé ne demande ni pesée de pâte ni dorure maison.
   if (category === 'Surgelé' || /surgel/.test(slug)) return pick('tongs');
   if (/chips/.test(slug)) return pick('mandoline', 'spray');
@@ -35,12 +38,18 @@ export function recipeOffers(slug: string, category: string): KitchenOffer[] {
   if (/churros/.test(slug)) return pick('piping', 'spray');
   if (/banane|pomme-au-four/.test(slug)) return pick('knife');
   if (/muffin/.test(slug)) return pick('muffins', 'scale');
-  if (/cake|brownie|gateau|flan|clafoutis|far-breton|quiche|tarte/.test(slug)) return pick('cake', 'scale');
+  // Brownie : l'encadré du haut (gearFor, gear « moule ») pointe déjà sur la fiche
+  // IBILI 20 cm vérifiée (ASIN B0DK5TDKXT). Le bloc du bas doit raconter la même
+  // histoire : l'offre générique « moule à gâteau » (simple recherche) est remplacée
+  // par cette même fiche produit. La balance reste en 2e offre — complémentaire,
+  // pas concurrente. Override par slug : les autres gâteaux gardent l'offre générique.
+  if (/brownie/.test(slug)) return [{ ...items.cake, product: { asin: 'B0DK5TDKXT', name: 'IBILI récipient silicone 20 cm', source: 'https://www.amazon.fr/dp/B0DK5TDKXT', checkedOn: '2026-12-27', ctaLabel: 'Voir le moule IBILI sur Amazon →', alternativesLabel: 'Comparer d’autres moules à gâteau' } }, items.scale];
+  if (/cake|gateau|flan|clafoutis|far-breton|quiche|tarte/.test(slug)) return pick('cake', 'scale');
   if (/lasagnes|gratin|hachis|feta-rotie|camembert-roti|tomate-farcie/.test(slug)) return pick('dish', 'storage');
   if (/pain-perdu|wrap|panini|croque|quesadilla|pizza|bruschetta|rechauffer/.test(slug)) return pick('tongs', 'storage');
   if (/chausson|feuillete|bricks|samoussa|galette-des-rois|brioche/.test(slug)) return pick('brush', 'scale');
   if (/frite|potato|pomme-de-terre|pommes-de-terre|rosti/.test(slug)) return pick('spray', 'chef');
-  if (/poulet|dinde|canard|steak|roti-de-(?:boeuf|porc)|entrecote|brochette|boulettes|filet-mignon|gigot|bavette/.test(slug)) return pick('thermo', 'tongs');
+  if (/poulet|dinde|canard|steak|roti-de-(?:boeuf|porc|veau)|entrecote|brochette|boulettes|filet-mignon|gigot|bavette/.test(slug)) return pick('thermo', 'tongs');
   if (category === 'Poisson') return pick('tongs', 'thermo');
   if (category === 'Legume' || category === 'Accompagnement') return pick('chef', 'spray');
   if (category === 'Volaille' || category === 'Viande' || category === 'Charcuterie') return pick('thermo', 'tongs');

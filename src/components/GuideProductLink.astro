@@ -9,7 +9,7 @@ const { query, name } = Astro.props;
 const guide = Astro.url.pathname.split('/').filter(Boolean).at(-1);
 ---
 <span class="guide-product-link">
-  <a href={amazonSearch(query)} rel="sponsored nofollow noopener" target="_blank"
+  <a href={amazonSearch(query, 'guide_contextual_search')} rel="sponsored nofollow noopener" target="_blank"
     data-affiliate-network="amazon" data-product-name={name} data-product-id={`guide-${guide}`} data-product-type="kitchen"
     data-page-type="guide" data-page-id={guide} data-placement="guide_contextual_search"
   ><slot /></a>

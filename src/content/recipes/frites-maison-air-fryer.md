@@ -54,7 +54,7 @@ Le geste qui change tout : **tremper puis sécher** les bâtonnets avant cuisson
 | Grosses frites / steak fries (1,5 cm) | 200 °C | 20–25 min | fondantes dedans |
 | Pommes de terre en robe, coupées après | 200 °C | 10–12 min | pour finir des restes |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le trempage : ce qu'il fait vraiment
 
@@ -66,11 +66,11 @@ Pas le temps ? Un rinçage à l'eau froide + un séchage soigneux récupère dé
 
 ## La bonne variété de pomme de terre
 
-Toutes ne donnent pas des frites. Il faut une variété **farineuse, pauvre en eau** : Bintje, Agria, Manon, Marabel. Les pommes de terre à chair ferme (Charlotte, Ratte) restent molles et un peu translucides — elles sont excellentes en [pommes de terre sautées](/recettes/pommes-de-terre-sautees-air-fryer/), pas en frites.
+Toutes ne donnent pas des frites. Il faut une variété **farineuse, pauvre en eau** : Bintje, Agria, Manon, Marabel. Les pommes de terre à chair ferme (Charlotte, Ratte) restent molles et un peu translucides — elles sont excellentes en [pommes de terre sautées](/recettes/pommes-de-terre-sautees-air-fryer/) ou en [pommes de terre grenaille](/recettes/pommes-de-terre-grenaille-air-fryer/) dorées avec leur peau, pas en frites.
 
 ## Une couche, pas deux
 
-Le panier doit être rempli **aux trois quarts maximum, en une seule couche**. Des frites empilées cuisent à la vapeur les unes contre les autres. Deux petites fournées battent toujours une grosse : la première reste chaude pendant la seconde, et se re-croustille en 2 minutes à la fin.
+Le panier doit être rempli **aux trois quarts maximum, en une seule couche**. Des frites empilées cuisent à la vapeur les unes contre les autres. Deux petites fournées battent toujours une grosse : la première reste chaude pendant la seconde, et se re-croustille en 2 minutes à la fin. Si les grosses fournées sont ton quotidien, un modèle familial règle le problème à la source : voir notre [guide des air fryers XXL familiaux](/guides/air-fryer-xxl-familial/).
 
 ## Sale à la sortie
 

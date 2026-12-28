@@ -1,7 +1,7 @@
 ---
 title: "Rôti de bœuf au air fryer : rosbif saignant et doré"
-metaTitle: "Rôti de bœuf air fryer : temps de cuisson par poids"
-description: "Retrouve les repères de cuisson du rôti de bœuf selon son poids et les températures à cœur pour choisir entre une viande saignante et à point."
+metaTitle: "Rôti de bœuf air fryer : temps par poids à 180 °C, saignant à 52-55 °C"
+description: "Rôti de bœuf au air fryer : 15 à 20 min par 500 g à 180 °C après 5 min de saisie. 52-55 °C à cœur pour un rosbif saignant, 58-60 °C à point, repos 10 min. Le tableau par poids."
 category: "Viande"
 image: "/img/roti-de-boeuf-air-fryer.jpg"
 keyword: "roti de boeuf air fryer"
@@ -37,7 +37,12 @@ faq:
     a: "Le repos de 10 minutes sous une feuille d'aluminium permet aux jus de se répartir dans la viande. Sans lui, le jus s'échappe à la découpe et le rôti est plus sec. Tranchez toujours finement."
   - q: "Peut-on manger le rôti de bœuf froid ensuite ?"
     a: "Oui, c'est même délicieux : un rosbif saignant, tranché fin et servi froid, est parfait en salade, sandwich ou plateau. Conservez-le au frais et sortez-le un peu avant de servir."
+  - q: "Quel morceau de bœuf choisir pour un rôti au air fryer ?"
+    a: "Un rôti dans le rumsteck, le faux-filet ou la tende de tranche, bien ficelé et de forme régulière : il cuit uniformément. Évitez les pièces trop plates ou irrégulières, qui cuisent de façon inégale dans le panier. Comptez 600 g à 1 kg pour un air fryer familial."
+  - q: "Comment réchauffer un rôti de bœuf sans le dessécher ?"
+    a: "Tranchez le rôti froid, puis réchauffez les tranches 3 à 5 minutes à 150 °C, juste pour les tiédir : une température douce évite de recuire le cœur. Servez aussitôt, éventuellement avec un jus ou une sauce chaude versée au moment de servir."
 pubDate: 2026-08-10
+updatedDate: 2026-12-28
 ---
 
 Le rôti de bœuf au air fryer, c'est le rosbif du dimanche version rapide : **une croûte dorée et savoureuse, un cœur rosé et fondant**, en moins de 35 minutes. La chaleur tournante saisit la surface et cuit le centre exactement au point voulu — à condition d'avoir un thermomètre.
@@ -56,18 +61,18 @@ Saisie 5 min à 200 °C, puis 180 °C. Vise la température à cœur voulue.
 
 **Température à cœur :** 52-55 °C saignant · 58-60 °C à point · 65 °C+ bien cuit.
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : se fier au temps, pas à la température
 
-Un rosbif se joue à quelques degrés près. Se fier uniquement à la montre, c'est risquer une viande soit grise, soit crue. **Le seul repère fiable, c'est le thermomètre à cœur** : 52-55 °C pour saignant, 58-60 °C pour à point. Sors le rôti un peu avant la cible — la température **monte encore de 2-3 °C** pendant le repos.
+Un rosbif se joue à quelques degrés près. Se fier uniquement à la montre, c'est risquer une viande soit grise, soit crue. **Le seul repère fiable, c'est le [thermomètre à cœur](https://www.amazon.fr/dp/B01LXI5HYH/?tag=airfryergourm-21)** : 52-55 °C pour saignant, 58-60 °C pour à point. Sors le rôti un peu avant la cible — la température **monte encore de 2-3 °C** pendant le repos.
 
 ## Rosbif chaud ou froid
 
-Chaud, tranché fin avec des pommes de terre ; froid, en salade ou en sandwich — le rôti de bœuf saignant est parfait dans les deux cas. Le **repos de 10 minutes** est non négociable : il garde le jus et rend la viande tendre. Sur un air fryer Ninja, Moulinex ou Cosori, le réglage reste 180 °C après la saisie.
+Chaud, tranché fin avec des pommes de terre ; froid, en salade ou en sandwich — le rôti de bœuf saignant est parfait dans les deux cas. Le **repos de 10 minutes** est non négociable : il garde le jus et rend la viande tendre. Sur un air fryer Ninja, Moulinex ou Cosori, le réglage reste 180 °C après la saisie. Un rôti d'1 kg a aussi besoin d'espace autour de lui pour dorer sans étouffer : si ton panier est juste, regarde du côté des [air fryers XXL familiaux](/guides/air-fryer-xxl-familial/), pensés pour les pièces entières.
 
 ## Pour aller plus loin
 
 - avec un [gratin dauphinois](/recettes/gratin-dauphinois-air-fryer/) ou des [pommes de terre sautées au air fryer](/recettes/pommes-de-terre-sautees-air-fryer/) ;
 - une sauce au poivre ou une béarnaise ;
-- pour d'autres viandes, vois le [rôti de porc](/recettes/roti-de-porc-air-fryer/) et le [magret de canard au air fryer](/recettes/magret-de-canard-air-fryer/).
+- pour d'autres viandes, vois le [rôti de veau](/recettes/roti-de-veau-air-fryer/) et le [magret de canard au air fryer](/recettes/magret-de-canard-air-fryer/).

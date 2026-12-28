@@ -1,7 +1,7 @@
 ---
 title: "Roulés feuilletés au air fryer : apéro doré et croustillant"
 metaTitle: "Roulés feuilletés air fryer : temps de cuisson"
-description: "Le temps de cuisson exact des roulés feuilletés apéritifs au air fryer : 180 °C, 8 à 12 min, feuilletage doré et croustillant. Saucisse, pesto ou fromage, faits maison."
+description: "Le temps de cuisson exact des roulés feuilletés apéritifs au air fryer : 180 °C, 8 à 12 min, feuilletage doré et croustillant. Saucisse de volaille, pesto ou fromage, faits maison."
 category: "Apéro"
 image: "/img/roules-feuilletes-air-fryer.jpg"
 keyword: "roules feuilletes air fryer"
@@ -11,10 +11,10 @@ prepTime: 15
 cookTime: 10
 servings: 6
 temp: "180 °C"
-quickAnswer: "Cuis les roulés feuilletés au air fryer 8 à 12 min à 180 °C, dorés à l'œuf, en une seule couche. Le feuilletage gonfle et croustille. Espace-les bien (la pâte gonfle) et dore-les au jaune d'œuf pour un beau brillant. Parfaits à l'apéro, garnis de saucisse, pesto ou fromage."
+quickAnswer: "Cuis les roulés feuilletés au air fryer 8 à 12 min à 180 °C, dorés à l'œuf, en une seule couche. Le feuilletage gonfle et croustille. Espace-les bien (la pâte gonfle) et dore-les au jaune d'œuf pour un beau brillant. Parfaits à l'apéro, garnis de saucisse de volaille, pesto ou fromage."
 ingredients:
   - "1 pâte feuilletée"
-  - "Garniture : saucisses, pesto, fromage, tapenade…"
+  - "Garniture : saucisses de volaille, pesto, fromage, tapenade…"
   - "1 jaune d'œuf (dorure)"
   - "Graines de sésame ou pavot (optionnel)"
 steps:
@@ -31,7 +31,7 @@ faq:
   - q: "Combien de temps cuire des roulés feuilletés au air fryer ?"
     a: "8 à 12 minutes à 180 °C, en une seule couche. Le feuilletage doit être gonflé, doré et croustillant. Surveillez la fin : selon la garniture et l'épaisseur, ils peuvent être prêts dès 8 minutes."
   - q: "Comment faire des roulés feuilletés apéritifs au air fryer ?"
-    a: "Étalez une pâte feuilletée, garnissez-la (saucisse, pesto, fromage, tapenade), roulez-la puis découpez en tronçons ou en escargots. Dorez au jaune d'œuf, espacez bien dans le panier et cuisez 8-12 minutes à 180 °C. Simple et toujours un succès à l'apéro."
+    a: "Étalez une pâte feuilletée, garnissez-la (saucisse de volaille, pesto, fromage, tapenade), roulez-la puis découpez en tronçons ou en escargots. Dorez au jaune d'œuf, espacez bien dans le panier et cuisez 8-12 minutes à 180 °C. Simple et toujours un succès à l'apéro."
   - q: "Pourquoi espacer les roulés feuilletés au air fryer ?"
     a: "Le feuilletage gonfle beaucoup à la cuisson : entassés, les roulés se collent et ne dorent pas partout. Disposez-les en une seule couche, bien espacés, pour qu'ils gonflent librement et croustillent de tous les côtés."
   - q: "Faut-il dorer les roulés feuilletés à l'œuf ?"
@@ -41,7 +41,7 @@ faq:
 pubDate: 2099-01-01
 ---
 
-Les roulés feuilletés au air fryer, c'est l'apéro maison qui fait toujours mouche : **un feuilletage gonflé, doré et croustillant**, garni de saucisse, pesto ou fromage. Faciles à préparer et rapides à cuire, ils remplacent avantageusement les feuilletés surgelés — et l'air fryer les rend parfaits.
+Les roulés feuilletés au air fryer, c'est l'apéro maison qui fait toujours mouche : **un feuilletage gonflé, doré et croustillant**, garni de saucisse de volaille, pesto ou fromage. Faciles à préparer et rapides à cuire, ils remplacent avantageusement les feuilletés surgelés — et l'air fryer les rend parfaits.
 
 Le secret : bien les **espacer** (la pâte gonfle) et les **dorer** à l'œuf.
 
@@ -54,7 +54,7 @@ Le secret : bien les **espacer** (la pâte gonfle) et les **dorer** à l'œuf.
 | Roulés maison | 180 °C | 8–12 min |
 | Feuilletés surgelés | 180 °C | 10–14 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : les roulés qui se collent
 
@@ -62,10 +62,10 @@ Le **feuilletage gonfle beaucoup** : entassés, les roulés se **collent** et ne
 
 ## Dorés, croustillants, façon apéro
 
-**Garnis** la pâte feuilletée (saucisse, **pesto**, fromage, tapenade), roule et découpe en **tronçons** ou en **escargots**. Une **dorure au jaune d'œuf** donne le brillant doré caractéristique ; des **graines** de sésame ou de pavot font la finition. Sers **tièdes**, à l'apéro — succès garanti. Même méthode pour les feuilletés surgelés du commerce.
+**Garnis** la pâte feuilletée (saucisse de volaille, **pesto**, fromage, tapenade), roule et découpe en **tronçons** ou en **escargots**. Une **dorure au jaune d'œuf** donne le brillant doré caractéristique ; des **graines** de sésame ou de pavot font la finition. Sers **tièdes**, à l'apéro — succès garanti. Même méthode pour les feuilletés surgelés du commerce.
 
 ## Pour aller plus loin
 
-- en escargots au pesto, saucisse-moutarde ou chèvre-miel ;
+- en escargots au pesto, saucisse de volaille-moutarde ou chèvre-miel ;
 - pour d'autres apéros chauds, vois la [bruschetta](/recettes/bruschetta-air-fryer/) et les [bâtonnets de mozzarella au air fryer](/recettes/batonnets-de-mozzarella-air-fryer/) ;
 - en version sucrée (pâte feuilletée, sucre, cannelle) pour le goûter.

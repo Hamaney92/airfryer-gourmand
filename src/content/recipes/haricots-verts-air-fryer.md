@@ -55,7 +55,7 @@ Le secret, comme pour tous les légumes verts : les **sécher** et les cuire en 
 | Épais | 190 °C | 12 min | fondants |
 | Surgelés | 190 °C | 12 min | sans décongeler |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## L'astuce croquant
 
@@ -69,4 +69,4 @@ Les 2 dernières minutes, ajoute de l'**ail émincé** et des **amandes effilée
 
 - en accompagnement d'une [cuisse de poulet au air fryer](/recettes/cuisse-de-poulet-air-fryer/) ou d'un [saumon](/recettes/saumon-air-fryer/) ;
 - dans une salade tiède avec tomates et feta ;
-- avec des pommes de terre pour une garniture complète.
+- avec des [carottes rôties au air fryer](/recettes/carotte-air-fryer/) et des pommes de terre pour une garniture complète.

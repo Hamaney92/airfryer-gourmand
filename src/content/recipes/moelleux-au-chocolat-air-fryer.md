@@ -56,7 +56,7 @@ Le secret d'un cœur coulant : le **timing**, à la minute près.
 | Coulant classique | 180 °C | 10 min |
 | Fondant (moins coulant) | 180 °C | 11–12 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : la minute de trop
 

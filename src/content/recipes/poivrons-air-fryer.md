@@ -54,7 +54,7 @@ Choisis la méthode selon l'usage. Retourne ou remue à mi-cuisson.
 | Lanières | 180 °C | 12 min | remuer à mi-cuisson |
 | Demi-poivrons farcis | 180 °C | 15–18 min | — |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## L'astuce pour peler les poivrons
 

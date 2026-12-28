@@ -17,7 +17,7 @@ ingredients:
   - "100 g de sucre, 2 œufs"
   - "10 cl de lait, 60 g de beurre fondu (ou huile / yaourt)"
   - "Au choix : pépites de chocolat, banane écrasée, myrtilles, dés de pomme"
-  - "Version salée : jambon-fromage, chorizo, courgette"
+  - "Version salée : jambon de dinde-fromage, chorizo de bœuf, courgette"
 steps:
   - "Mélange les ingrédients secs, puis ajoute les œufs, le lait et le beurre fondu."
   - "Incorpore la garniture (pépites, fruits ou version salée) sans trop travailler la pâte."
@@ -36,7 +36,7 @@ faq:
   - q: "Quel moule utiliser pour les muffins au air fryer ?"
     a: "Des moules ou caissettes en silicone individuels, qui tiennent debout dans le panier, supportent la chaleur et se démoulent facilement. Vérifiez qu'ils rentrent avec un peu d'espace autour pour l'air chaud."
   - q: "Comment faire des egg muffins (muffins salés aux œufs) au air fryer ?"
-    a: "Battez des œufs avec du fromage, du jambon ou des légumes, versez dans des moules en silicone et cuisez 10 à 12 minutes à 160 °C. Parfaits pour un petit-déjeuner protéiné, sans farine."
+    a: "Battez des œufs avec du fromage, du jambon de dinde ou des légumes, versez dans des moules en silicone et cuisez 10 à 12 minutes à 160 °C. Parfaits pour un petit-déjeuner protéiné, sans farine."
   - q: "Peut-on faire des muffins à la banane ou à la myrtille au air fryer ?"
     a: "Oui : ajoutez de la banane écrasée, des myrtilles, des pépites de chocolat ou des dés de pomme à la pâte de base. Le temps de cuisson reste 12 à 15 minutes à 160 °C."
 pubDate: 2026-08-08
@@ -56,7 +56,7 @@ Le secret d'un muffin réussi : une **température douce** et des **moules en si
 | Mini-muffins | 160 °C | 8–10 min |
 | Egg muffins (salés) | 160 °C | 10–12 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : la température trop haute
 
@@ -64,10 +64,10 @@ C'est LE point critique. À la température habituelle de l'air fryer (180-200 �
 
 ## Sucrés, salés et le bon moule
 
-La pâte de base se décline à l'infini : **pépites de chocolat**, **banane**, **myrtille**, **pomme**, cœur **Nutella**, ou versions **salées** (jambon-fromage, chorizo, courgette, **egg muffins** aux œufs pour le petit-déjeuner). Côté matériel, des **moules en silicone** individuels sont idéaux : ils tiennent debout dans le panier, supportent la chaleur et se démoulent tout seuls. Et ne travaille pas trop la pâte — mélangée juste ce qu'il faut, elle donne des muffins bien moelleux.
+La pâte de base se décline à l'infini : **pépites de chocolat**, **banane**, **myrtille**, **pomme**, cœur **Nutella**, ou versions **salées** (jambon de dinde-fromage, chorizo de bœuf, courgette, **egg muffins** aux œufs pour le petit-déjeuner). Côté matériel, des **moules en silicone** individuels sont idéaux : ils tiennent debout dans le panier, supportent la chaleur et se démoulent tout seuls. Et ne travaille pas trop la pâte — mélangée juste ce qu'il faut, elle donne des muffins bien moelleux.
 
 ## Pour aller plus loin
 
-- pour un petit-déjeuner complet, des egg muffins avec du [bacon au air fryer](/recettes/bacon-air-fryer/) ;
+- pour un petit-déjeuner complet, des egg muffins avec du [bacon de bœuf au air fryer](/recettes/bacon-de-boeuf-air-fryer/) ;
 - envie d'autres pâtisseries express ? Teste le [brownie](/recettes/brownie-air-fryer/), les [cookies](/recettes/cookies-air-fryer/) ou le [fondant au chocolat au air fryer](/recettes/fondant-chocolat-air-fryer/) ;
 - version plus légère : remplace le beurre par du yaourt.

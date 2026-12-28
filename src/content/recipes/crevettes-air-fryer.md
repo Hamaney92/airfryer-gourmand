@@ -55,7 +55,7 @@ Le seul risque avec les crevettes, c'est la **surcuisson** : quelques secondes d
 | Grosses (gambas) crues | 190 °C | 8–10 min | chair opaque |
 | Surgelées | 190 °C | 8–10 min | +2 min vs fraîches |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le repère infaillible : la couleur et la forme
 

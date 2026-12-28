@@ -14,13 +14,13 @@ temp: "180 °C"
 quickAnswer: "Cuis le croque-monsieur au air fryer 6 à 8 min à 180 °C, en le retournant à mi-cuisson, jusqu'à ce que le pain soit doré et le fromage fondu. Surveille la fin : le pain fonce vite."
 ingredients:
   - "4 tranches de pain de mie"
-  - "4 tranches de jambon blanc"
+  - "4 tranches de jambon de dinde"
   - "80 g de fromage râpé (emmental, comté)"
   - "Un peu de beurre"
   - "Optionnel : béchamel pour un croque plus fondant"
 steps:
   - "Beurre légèrement l'extérieur des tranches de pain."
-  - "Garnis : fromage, jambon, fromage (et un peu de béchamel si tu veux)."
+  - "Garnis : fromage, jambon de dinde, fromage (et un peu de béchamel si tu veux)."
   - "Referme et place dans le panier, sans superposer."
   - "Cuis 6 à 8 min à 180 °C, en retournant à mi-cuisson."
   - "Sors dès que le pain est doré et le fromage coulant."
@@ -59,7 +59,7 @@ Le secret d'un bon croque : le **maintenir fermé** et surveiller la couleur du 
 | Doré classique | 180 °C | 6–8 min |
 | Express (surveillé) | 200 °C | 5–6 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : le croque qui s'ouvre
 

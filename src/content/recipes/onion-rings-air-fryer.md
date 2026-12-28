@@ -55,7 +55,7 @@ Le secret d'onion rings réussis : une bonne **panure** et une **pulvérisation 
 | Maison (panés) | 200 °C | 8–12 min |
 | Surgelés | 200 °C | 8–10 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : la panure blanche
 

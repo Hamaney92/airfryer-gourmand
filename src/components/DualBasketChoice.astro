@@ -37,7 +37,7 @@ const models = [
             <div><dt>Hauteur</dt><dd>{m.height} cm</dd></div>
           </dl>
           <p>{m.tip}</p>
-          <a href={amazonSearch(m.name)} data-affiliate-network="amazon" data-product-id={m.id}
+          <a href={amazonSearch(m.name, 'recipe_dual_basket')} data-affiliate-network="amazon" data-product-id={m.id}
              data-product-name={m.name} data-placement="recipe_dual_basket" data-page-type="recipe"
              target="_blank" rel="sponsored nofollow noopener"
              aria-label={'Chercher ' + m.name + ' sur Amazon (nouvel onglet)'}>Chercher sur Amazon ↗</a>

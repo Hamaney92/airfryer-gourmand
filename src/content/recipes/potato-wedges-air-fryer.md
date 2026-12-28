@@ -55,7 +55,7 @@ Le secret de wedges croustillants : les **sécher**, les **espacer**, et ne pas 
 | Wedges de patate douce | 200 °C | 15–18 min |
 | Wedges surgelés | 200 °C | 12–15 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : le panier surchargé
 
@@ -69,4 +69,4 @@ Les wedges se déclinent facilement : version **ail-parmesan** (ail en poudre av
 
 - avec une sauce barbecue, aïoli ou fromagère à tremper ;
 - l'accompagnement parfait d'un [steak haché](/recettes/steak-hache-air-fryer/) ou d'ailes de poulet ;
-- pour d'autres façons de cuisiner la pomme de terre, vois les [frites maison](/recettes/frites-maison-air-fryer/) et les [pommes de terre sautées au air fryer](/recettes/pommes-de-terre-sautees-air-fryer/).
+- pour d'autres façons de cuisiner la pomme de terre, vois les [frites maison](/recettes/frites-maison-air-fryer/), les [pommes de terre sautées au air fryer](/recettes/pommes-de-terre-sautees-air-fryer/) et les [pommes de terre grenaille](/recettes/pommes-de-terre-grenaille-air-fryer/), sans épluchage.

@@ -56,7 +56,7 @@ Le secret d'un gâteau au chocolat réussi : la bonne **température** et l'astu
 | Moelleux classique | 160 °C | 20–25 min |
 | Plus cuit / cakey | 160 °C | 25–28 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : la température trop haute
 

@@ -55,7 +55,7 @@ Le secret d'asperges réussies : retirer la **base dure** et une seule couche.
 | Asperges vertes moyennes | 200 °C | 8–10 min |
 | Asperges blanches (épluchées) | 200 °C | 10–12 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : la base fibreuse
 
@@ -68,5 +68,5 @@ Simples avec un filet d'huile, sel et poivre, les asperges se subliment facileme
 ## Pour aller plus loin
 
 - avec un œuf poché ou un [filet de poisson au air fryer](/recettes/filet-de-poisson-air-fryer/) ;
-- enroulées de jambon cru ou de bacon ;
+- enroulées de jambon de dinde ou de bacon de bœuf ;
 - avec d'autres légumes rôtis comme le [brocoli au air fryer](/recettes/brocoli-air-fryer/).

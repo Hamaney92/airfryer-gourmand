@@ -52,7 +52,7 @@ Un seul geste fait toute la différence : **une seule couche dans le panier**. E
 | Standards | 200 °C | 10–11 min | à mi-cuisson |
 | Gros / maison panés | 200 °C | 11–12 min | à mi-cuisson |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Selon ta marque d'air fryer
 

@@ -54,7 +54,7 @@ Le secret : les **espacer** et saucer **en fin de cuisson**.
 | Wings nature surgelées | 200 °C | 14–16 min |
 | Laque (avec sauce) | 200 °C | +2 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : la sauce ajoutée trop tôt
 

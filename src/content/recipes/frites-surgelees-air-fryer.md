@@ -57,7 +57,7 @@ Toutes les frites ne se valent pas : plus elles sont épaisses, plus elles deman
 | Gaufrettes (waffle) | 18 min | Bien étaler pour éviter qu'elles collent |
 | Patate douce | 15 min | Plus fragiles, secoue délicatement |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le secret du croustillant : ne pas surcharger
 

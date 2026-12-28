@@ -54,7 +54,7 @@ Le secret : un **petit plat** adapté au panier et un bon filet d'**huile d'oliv
 | Feta + tomates cerises | 190 °C | 10–12 min |
 | Feta seule (tartinable) | 180 °C | 8–10 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : la feta qui sèche
 

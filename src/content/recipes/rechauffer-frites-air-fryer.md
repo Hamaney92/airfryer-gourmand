@@ -52,7 +52,7 @@ Le secret : une **seule couche** et un bon coup de **secousse**.
 | Frites fines | 180 °C | 3 min |
 | Frites épaisses / wedges | 180 °C | 4–5 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : le micro-ondes (et le panier surchargé)
 

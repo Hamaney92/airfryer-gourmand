@@ -54,7 +54,7 @@ Le secret d'un flan crémeux : la **basse température**.
 | Flan sans pâte | 155 °C | 25–30 min |
 | Flan pâtissier (avec pâte) | 155 °C | 30–35 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : le flan qui crache
 

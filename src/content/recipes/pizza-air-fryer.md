@@ -16,7 +16,7 @@ ingredients:
   - "1 pâte à pizza (maison, fraîche du commerce, ou 1 pizza surgelée)"
   - "3 c. à soupe de sauce tomate"
   - "125 g de mozzarella râpée"
-  - "Garniture au choix : jambon, champignons, olives, basilic"
+  - "Garniture au choix : jambon de dinde, champignons, olives, basilic"
   - "Un filet d'huile d'olive"
 steps:
   - "Découpe la pâte à la taille du panier de l'air fryer et pose-la sur un papier cuisson perforé."
@@ -61,7 +61,7 @@ Le secret d'une pizza réussie au air fryer : ne pas surcharger la garniture et 
 | Mini-pizzas / pizzette | 180 °C | 6–8 min |
 | Réchauffer une part | 160 °C | 3–4 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : la garniture trop lourde
 

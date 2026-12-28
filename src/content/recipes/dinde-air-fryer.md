@@ -54,7 +54,7 @@ Le repère de 12 à 15 minutes à 180 °C concerne les escalopes. Contrôle la c
 | Escalope | 180 °C | 12–15 min |
 | Rôti | Selon les consignes du produit et de l'appareil | À contrôler au thermomètre, pas de durée universelle |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : la dinde sèche
 

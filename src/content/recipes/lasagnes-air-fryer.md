@@ -57,7 +57,7 @@ Le secret : **couvrir d'alu** au début, puis **gratiner** à découvert.
 
 Tes lasagnes sont déjà cuites et sortent du réfrigérateur ? Retrouve les [repères pour réchauffer une part de lasagnes](/dossiers/rechauffer-restes-air-fryer/#rechauffer-lasagnes).
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : dessus brûlé, pâtes crues
 

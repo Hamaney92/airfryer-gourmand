@@ -54,7 +54,7 @@ Le secret : **baisser la température** par rapport au four.
 | Tarte (petit moule) | 165 °C | 18–25 min |
 | Tartelettes individuelles | 165 °C | 15–20 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : le dessus qui brûle
 

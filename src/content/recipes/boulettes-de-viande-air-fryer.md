@@ -37,6 +37,7 @@ faq:
   - q: "Peut-on cuire les boulettes directement dans la sauce ?"
     a: "Mieux vaut les dorer d'abord au air fryer, puis les mijoter quelques minutes dans la sauce tomate. Elles gardent ainsi leur tenue et un extérieur doré."
 pubDate: 2026-07-20
+updatedDate: 2026-12-28
 ---
 
 Les boulettes de viande au air fryer, c'est le plat qui met tout le monde d'accord : **dorées tout autour, juteuses au centre**, sans les faire rouler dans une poêle grasse ni surveiller la cuisson. En 10 minutes, elles sont prêtes — nature, en sauce tomate ou dans un sandwich.
@@ -54,18 +55,19 @@ Le secret d'une boulette dorée partout : **une seule couche** et un bon coup de
 | Cuisson douce | 180 °C | 10–12 min | 74 °C |
 | Surgelées | 200 °C | 12–14 min | 74 °C |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le geste doré : secouer le panier
 
-Une boulette est ronde : posée immobile, seule sa base dore. La solution, c'est de **secouer le panier à mi-cuisson** (ou de retourner les boulettes) pour qu'elles roulent et présentent une nouvelle face à l'air chaud. Résultat : un doré uniforme, comme à la poêle mais sans le gras. Et surtout, **une seule couche** — entassées, elles cuisent à la vapeur.
+Une boulette est ronde : posée immobile, seule sa base dore. La solution, c'est de **secouer le panier à mi-cuisson** (ou de retourner les boulettes) pour qu'elles roulent et présentent une nouvelle face à l'air chaud. Résultat : un doré uniforme, comme à la poêle mais sans le gras. Et surtout, **une seule couche** — entassées, elles cuisent à la vapeur. Si tu cuis pour une grande tablée, un [air fryer double panier](/guides/meilleur-air-fryer-double-panier/) lance les boulettes et leur accompagnement en parallèle, au lieu d'enchaîner les fournées.
 
 ## L'astuce moelleux (boulettes maison)
 
-Pour des boulettes maison qui restent tendres, incorpore à la viande un peu de **pain de mie trempé dans du lait** (la panade) : il retient l'humidité et évite la boulette compacte et sèche. Et comme toute viande hachée, sors-les à **74 °C à cœur**.
+Pour des boulettes maison qui restent tendres, incorpore à la viande un peu de **pain de mie trempé dans du lait** (la panade) : il retient l'humidité et évite la boulette compacte et sèche. Et comme toute viande hachée, sors-les à **74 °C à cœur** — un [thermomètre](https://www.amazon.fr/dp/B01LXI5HYH/?tag=airfryergourm-21) le confirme en deux secondes, sans devoir les ouvrir.
 
 ## Comment les servir
 
 - en sauce tomate sur des pâtes ou une purée ;
 - dans un sandwich avec du fromage fondu ;
-- en apéro avec des cure-dents et une sauce, à côté de [nuggets](/recettes/nuggets-surgeles-air-fryer/).
+- en apéro avec des cure-dents et une sauce, à côté de [nuggets](/recettes/nuggets-surgeles-air-fryer/) ;
+- pour changer des boulettes, le [rôti de bœuf au air fryer](/recettes/roti-de-boeuf-air-fryer/) : la pièce entière, saisie puis tranchée finement.

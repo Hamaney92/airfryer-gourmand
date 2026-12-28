@@ -53,7 +53,7 @@ Le secret : les cuire **congelés** et les sortir **à temps**.
 | Surgelés | 200 °C | 6–8 min |
 | Réchauffage (déjà cuits) | 180 °C | 2–3 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : le fromage qui fuit
 

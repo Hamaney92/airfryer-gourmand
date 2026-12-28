@@ -52,7 +52,7 @@ Le secret : une **seule couche** et un **retournement** à mi-parcours.
 | Nuggets (température ambiante) | 175 °C | 3–4 min |
 | Nuggets (sortis du frigo) | 175 °C | 4–5 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : le micro-ondes
 

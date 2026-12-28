@@ -55,7 +55,7 @@ La clé d'une cuisson réussie tient en un mot : la **découpe**. Des morceaux r
 | Rondelles | 200 °C | 12–15 min | à mi-cuisson |
 | Entière | 200 °C | 25–35 min | retourner 1× |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Frites de patate douce : l'astuce croustillant
 

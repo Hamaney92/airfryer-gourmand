@@ -1,7 +1,7 @@
 ---
 import ProductIllustration from '../../components/ProductIllustration.astro';
 import Base from '../../layouts/Base.astro';
-import { amazonSearch } from '../../lib/site';
+import { amazonProduct, amazonSearch } from '../../lib/site';
 
 const title = "Meilleur air fryer 2026 : comparatif pour choisir (par budget)";
 const description = "Notre comparatif air fryer 2026 : les meilleurs modèles par besoin (polyvalent, compact, double panier, XXL, petit budget) et les critères pour bien choisir. Objectif, sans blabla.";
@@ -10,11 +10,11 @@ const description = "Notre comparatif air fryer 2026 : les meilleurs modèles pa
 const amazonLink = amazonSearch;
 
 const modeles = [
-  { visual: 'turbo' as const, cat: "🏆 Meilleur rapport qualité-prix / polyvalent", nom: "Cosori TurboBlaze 6L", lien: "Cosori TurboBlaze 6L air fryer", capa: "6 L", puis: "1725 W", prix: "~100-140 €", pour: "Un seul appareil pour tout faire, sans se ruiner.", plus: "Moteur silencieux, chauffe rapide, écran tactile, 30-230 °C.", moins: "Panier unique (pas de double zone)." },
+  { visual: 'turbo' as const, cat: "🏆 Meilleur rapport qualité-prix / polyvalent", nom: "Cosori TurboBlaze 6L", lien: "Cosori TurboBlaze 6L air fryer", asin: "B0DQ127PKX", capa: "6 L", puis: "1725 W", prix: "~100-140 €", pour: "Un seul appareil pour tout faire, sans se ruiner.", plus: "Moteur silencieux, chauffe rapide, écran tactile, 30-230 °C.", moins: "Panier unique (pas de double zone)." },
   { visual: 'af100' as const, cat: "👥 Meilleur compact (1-2 personnes)", nom: "Ninja AF100EU", lien: "Ninja AF100EU air fryer", capa: "3,8 L", puis: "1550 W", prix: "~90-100 €", pour: "Solo, couple ou petite cuisine.", plus: "Compact mais 3,8 L, panier lave-vaisselle, marque fiable.", moins: "Juste pour 1-2 personnes, fonctions basiques." },
-  { visual: 'af400' as const, cat: "🍽️ Meilleur double panier (2 plats à la fois)", nom: "Ninja Foodi MAX Dual Zone AF400EU", lien: "Ninja Foodi MAX Dual Zone AF400EU", capa: "9,5 L (2 × 4,75 L)", puis: "2470 W", prix: "~160-229 €", pour: "Un repas complet (protéine + accompagnement) en une fois.", plus: "Deux zones indépendantes, fonction Sync, grande capacité.", moins: "Encombrant et un peu bruyant, prix élevé." },
-  { visual: 'moulinex' as const, cat: "💶 Meilleur double panier abordable", nom: "Moulinex Dual Easy Fry & Grill 8.3L", lien: "Moulinex Dual Easy Fry Grill 8.3L", capa: "8,3 L (5,2 + 3,1 L)", puis: "~2450 W", prix: "~110-150 €", pour: "Le double panier sans le prix Ninja.", plus: "Deux tiroirs, marque française, moins cher.", moins: "Tiroirs de tailles inégales." },
-  { visual: 'twin' as const, cat: "👨‍👩‍👧‍👦 Meilleur XXL / familial", nom: "Cosori gamme 10L (Dual Blaze)", lien: "Cosori Dual Blaze air fryer 10L", capa: "~9-11 L", puis: "~1700-2600 W", prix: "~150-250 €", pour: "Grandes tablées et batch cooking.", plus: "Énorme capacité, certaines versions évitent de retourner les aliments.", moins: "Très encombrant, prix élevé." },
+  { visual: 'af400' as const, cat: "🍽️ Meilleur double panier (2 plats à la fois)", nom: "Ninja Foodi MAX Dual Zone AF400EU", lien: "Ninja Foodi MAX Dual Zone AF400EU", asin: "B09ZYLM43B", capa: "9,5 L (2 × 4,75 L)", puis: "2470 W", prix: "~160-229 €", pour: "Un repas complet (protéine + accompagnement) en une fois.", plus: "Deux zones indépendantes, fonction Sync, grande capacité.", moins: "Encombrant et un peu bruyant, prix élevé." },
+  { visual: 'moulinex' as const, cat: "💶 Meilleur double panier abordable", nom: "Moulinex Dual Easy Fry & Grill 8.3L", lien: "Moulinex Dual Easy Fry Grill 8.3L", asin: "B0CG6CK5FZ", capa: "8,3 L (5,2 + 3,1 L)", puis: "~2450 W", prix: "~110-150 €", pour: "Le double panier sans le prix Ninja.", plus: "Deux tiroirs, marque française, moins cher.", moins: "Tiroirs de tailles inégales." },
+  { visual: 'twin' as const, cat: "👨‍👩‍👧‍👦 Meilleur XXL / familial", nom: "Cosori gamme 10L (Dual Blaze)", lien: "Cosori Dual Blaze air fryer 10L", asin: "B0D3HQKCQ9", capa: "~9-11 L", puis: "~1700-2600 W", prix: "~150-250 €", pour: "Grandes tablées et batch cooking.", plus: "Énorme capacité, certaines versions évitent de retourner les aliments.", moins: "Très encombrant, prix élevé." },
   { visual: 'xiaomi' as const, cat: "🪙 Meilleur petit budget", nom: "Xiaomi Smart Air Fryer 6.5L", lien: "Xiaomi Smart Air Fryer 6.5L", capa: "6,5 L", puis: "~1800-2150 W", prix: "~60-80 €", pour: "Grande capacité au prix d'un compact.", plus: "Imbattable sur le prix, connecté, performances honnêtes.", moins: "Fonctions avancées via l'appli, SAV plus limité." },
 ];
 
@@ -72,7 +72,8 @@ const faqSchema = {
           <p style="margin:6px 0;color:#6a5d54"><span class="chip" style="background:var(--cream);color:var(--brand-d);padding:2px 9px;border-radius:20px;font-size:.8rem;font-weight:700">{m.capa}</span> <span class="chip" style="background:var(--cream);color:var(--brand-d);padding:2px 9px;border-radius:20px;font-size:.8rem;font-weight:700">{m.puis}</span> <span class="chip" style="background:var(--cream);color:var(--brand-d);padding:2px 9px;border-radius:20px;font-size:.8rem;font-weight:700">{m.prix}</span></p>
           <p style="margin:6px 0;color:#5f5147"><b>Pour qui :</b> {m.pour}</p>
           <p style="margin:6px 0;color:#5f5147"><b>👍</b> {m.plus}<br/><b>👎</b> {m.moins}</p>
-          <a href={amazonLink(m.lien)} data-affiliate-network="amazon" data-product-name={m.nom} data-page-type="guide" data-placement="guide_model" target="_blank" rel="sponsored nofollow noopener" style="display:inline-block;background:#FF9900;color:#111;font-weight:800;text-decoration:none;padding:11px 20px;border-radius:10px;margin-top:6px">Comparer les offres sur Amazon →</a>
+          <a href={m.asin ? amazonProduct(m.asin, 'guide_model') : amazonLink(m.lien, 'guide_model')} data-affiliate-network="amazon" data-product-name={m.nom} data-product-asin={m.asin} data-page-type="guide" data-placement="guide_model" target="_blank" rel="sponsored nofollow noopener" style="display:inline-block;background:#FF9900;color:#111;font-weight:800;text-decoration:none;padding:11px 20px;border-radius:10px;margin-top:6px">{m.asin ? "Voir ce modèle sur Amazon →" : "Comparer les offres sur Amazon →"}</a>
+          {m.asin && <a href={amazonLink(m.lien, 'guide_model_alternatives')} data-affiliate-network="amazon" data-product-name={m.nom} data-page-type="guide" data-placement="guide_model_alternatives" target="_blank" rel="sponsored nofollow noopener" style="display:inline-block;margin-left:14px;font-weight:700;color:var(--brand-d);text-decoration:underline;text-underline-offset:3px">Comparer d'autres offres</a>}
           <ProductIllustration id={m.visual} />
         </div>
       ))}
@@ -104,7 +105,7 @@ const faqSchema = {
       <h3>Faut-il beaucoup de watts ?</h3>
       <p>1400-1700 W suffisent pour un compact ; les grands formats montent à 2400-2700 W pour chauffer plus vite et plus uniformément.</p>
 
-      <p style="margin-top:26px"><a class="cta" href="/temps-de-cuisson/">🌡️ En attendant, découvre les temps de cuisson air fryer</a></p>
+      <p style="margin-top:26px"><a class="cta" href="/tableau-temps-cuisson-air-fryer/">🌡️ En attendant, découvre les temps de cuisson air fryer</a></p>
     </article>
   </div>
 </Base>

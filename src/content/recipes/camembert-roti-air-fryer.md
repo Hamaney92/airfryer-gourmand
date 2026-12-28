@@ -54,7 +54,7 @@ Tout le secret tient dans la **surveillance** : quelques minutes de trop et le f
 | Cœur coulant | 180 °C | 8 min |
 | Totalement fondu | 180 °C | 10 min |
 
-Commence toujours par 8 minutes et prolonge par tranches d'1 minute selon ta préférence. Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Commence toujours par 8 minutes et prolonge par tranches d'1 minute selon ta préférence. Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## La préparation qui change tout
 

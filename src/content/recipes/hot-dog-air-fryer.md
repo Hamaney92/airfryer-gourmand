@@ -13,7 +13,7 @@ servings: 2
 temp: "200 °C"
 quickAnswer: "Cuis les saucisses de hot dog au air fryer 5 à 7 min à 200 °C, en les retournant à mi-cuisson, jusqu'à ce qu'elles soient dorées. Ajoute les pains la dernière minute pour les chauffer. Monte avec moutarde, ketchup et oignons frits."
 ingredients:
-  - "2 saucisses type Francfort/knacki"
+  - "2 knacki de volaille (saucisses de Strasbourg à la volaille)"
   - "2 pains à hot dog"
   - "Moutarde, ketchup"
   - "Fromage râpé, oignons frits (optionnel)"
@@ -37,7 +37,7 @@ faq:
   - q: "Peut-on faire un hot dog gratiné au air fryer ?"
     a: "Oui : posez du fromage râpé sur la saucisse (dans le pain) et repassez 2 minutes à l'air fryer pour le faire fondre. Un hot dog gratiné, façon chili cheese dog."
   - q: "Quelles saucisses utiliser pour un hot dog au air fryer ?"
-    a: "Des saucisses de Francfort, de Strasbourg (knacki) ou des saucisses fumées. Toutes cuisent en 5 à 7 minutes à 200 °C. Les saucisses fraîches (chipolata) demandent un peu plus de temps."
+    a: "Des knacki de volaille (saucisses de Strasbourg à la volaille) ou des saucisses de volaille fumées. Toutes cuisent en 5 à 7 minutes à 200 °C. Les saucisses fraîches (chipolata) demandent un peu plus de temps."
 pubDate: 2026-08-26
 ---
 
@@ -51,11 +51,11 @@ Le secret d'un bon hot dog : une **saucisse dorée** et un **pain chauffé** à 
 
 | Élément | Température | Durée |
 |---|---|---|
-| Saucisses (Francfort/knacki) | 200 °C | 5–7 min |
+| Knacki de volaille | 200 °C | 5–7 min |
 | Pains (à chauffer) | 200 °C | dernière min |
 | Gratinage (fromage) | 200 °C | +2 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : la saucisse bouillie
 
@@ -69,4 +69,4 @@ Chauffe les pains **la dernière minute** : ils restent moelleux et chauds sans 
 
 - avec des [frites maison](/recettes/frites-maison-air-fryer/) ou des [potato wedges au air fryer](/recettes/potato-wedges-air-fryer/) ;
 - une version chili cheese dog avec du fromage fondu ;
-- pour d'autres charcuteries, vois la [saucisse de Toulouse](/recettes/saucisse-de-toulouse-air-fryer/) et la [chipolata au air fryer](/recettes/chipolata-air-fryer/).
+- pour d'autres saucisses, vois la [saucisse de volaille](/recettes/saucisse-de-volaille-air-fryer/) et les [chipolatas de volaille au air fryer](/recettes/chipolata-de-volaille-air-fryer/).

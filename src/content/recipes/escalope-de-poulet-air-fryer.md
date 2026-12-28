@@ -55,7 +55,7 @@ Ces durées sont indicatives, pas des temps garantis pour toutes les épaisseurs
 | Escalope épaisse nature | 180 °C | 12–14 min |
 | Escalope panée (milanaise) | 200 °C | 11–13 min |
 
-Retrouve tous les aliments et leurs réglages sur notre [convertisseur temps de cuisson air fryer](/temps-de-cuisson/).
+Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
 ## Le piège à éviter : l'escalope sèche
 

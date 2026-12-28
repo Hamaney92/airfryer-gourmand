@@ -15,7 +15,7 @@ const offers = [
       <p class="label">{offer.label}</p><h3>{offer.name}</h3>
       <p>{offer.text}</p>
       {index === 0 && <p class="disclosure">Lien affilié : commission possible, sans surcoût. Vérifie la référence et le prix parmi les résultats.</p>}
-      <a class="cta" href={amazonSearch(offer.query)} target="_blank" rel="sponsored nofollow noopener" data-affiliate-network="amazon" data-product-name={offer.name} data-placement="chestnut_gear" data-page-type="recipe" data-page-id="chataigne-air-fryer">{offer.cta} sur Amazon →</a>
+      <a class="cta" href={amazonSearch(offer.query, 'chestnut_gear')} target="_blank" rel="sponsored nofollow noopener" data-affiliate-network="amazon" data-product-name={offer.name} data-placement="chestnut_gear" data-page-type="recipe" data-page-id="chataigne-air-fryer">{offer.cta} sur Amazon →</a>
       <ProductIllustration id={offer.visual} />
       {offer.source && <a class="source" href={offer.source} target="_blank" rel="noopener">Consulter la source fabricant</a>}
     </section>)}
