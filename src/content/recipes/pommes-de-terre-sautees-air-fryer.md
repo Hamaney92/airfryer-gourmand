@@ -36,6 +36,7 @@ faq:
   - q: "Pourquoi mes pommes de terre ne sont pas croustillantes ?"
     a: "Le plus souvent parce qu'elles n'ont pas été bien séchées, ou parce que le panier est trop rempli."
 pubDate: 2026-07-06
+updatedDate: 2026-12-28
 ---
 
 Les pommes de terre sautées au air fryer, c'est le meilleur des deux mondes : le **croustillant des frites** sans le bain d'huile. Avec une seule cuillère d'huile, tu obtiens des dés dorés et fondants, parfaits en accompagnement.
@@ -67,7 +68,7 @@ Ne verse pas l'huile dans le panier : mélange les dés et l'huile **dans un sal
 
 ## Ne remplis pas le panier
 
-Le air fryer cuit par circulation d'air : un panier plein bloque la circulation et tu obtiens une purée dorée sur le dessus, blanche en dessous. **Une couche, à peine superposée.** Pour 4 personnes, fais deux fournées — la première se réchauffe en 3 minutes pendant que tu sers.
+Le air fryer cuit par circulation d'air : un panier plein bloque la circulation et tu obtiens une purée dorée sur le dessus, blanche en dessous. **Une couche, à peine superposée.** Pour 4 personnes, fais deux fournées — la première se réchauffe en 3 minutes pendant que tu sers. Ou lance tout en parallèle dans un [air fryer double panier](/guides/meilleur-air-fryer-double-panier/) : les pommes de terre d'un côté, la viande de l'autre.
 
 ## Quand saler et quand assaisonner
 

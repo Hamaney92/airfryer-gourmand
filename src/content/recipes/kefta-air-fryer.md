@@ -40,13 +40,13 @@ faq:
     a: "Décongelez-la au réfrigérateur avant cuisson, puis cuisez-la comme une kefta fraîche, jusqu'à 71 °C à cœur."
 author: "L'équipe Airfryer Gourmand"
 pubDate: 2026-12-23
-updatedDate: 2026-12-24
+updatedDate: 2026-12-28
 ---
 La kefta marocaine — bœuf haché, oignon, persil, coriandre, cumin et paprika — est faite pour l'air fryer : la chaleur tournante dore la surface comme un grill, sans dessécher le cœur, et vous obtenez des brochettes juteuses en une dizaine de minutes. Le point délicat n'est pas la cuisson, c'est la tenue sur le pic, et elle se joue avant même d'allumer l'appareil.
 
 ## Le réglage de base
 
-**200 °C, 10 à 12 minutes** pour des brochettes d'environ 70 g, retournement à mi-cuisson. Les recettes traditionnelles au grill montent plus haut, mais l'air fryer concentre la chaleur : à 200 °C la surface caramélise pendant que le cœur reste juteux. Au-delà, les herbes brûlent et la viande se rétracte. En dessous de 190 °C, la kefta rend son jus et bout au lieu de griller. Le repère qui ne trompe pas : **71 °C à cœur** au thermomètre, la température de sécurité pour la viande hachée selon le [guide des températures de cuisson de l'USDA FSIS](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart) (160 °F).
+**200 °C, 10 à 12 minutes** pour des brochettes d'environ 70 g, retournement à mi-cuisson. Les recettes traditionnelles au grill montent plus haut, mais l'air fryer concentre la chaleur : à 200 °C la surface caramélise pendant que le cœur reste juteux. Au-delà, les herbes brûlent et la viande se rétracte. En dessous de 190 °C, la kefta rend son jus et bout au lieu de griller. Le repère qui ne trompe pas : **71 °C à cœur** au [thermomètre](https://www.amazon.fr/dp/B01LXI5HYH/?tag=airfryergourm-21), la température de sécurité pour la viande hachée selon le [guide des températures de cuisson de l'USDA FSIS](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart) (160 °F).
 
 Ne serrez pas les brochettes : laissez au moins 1 cm entre elles, quitte à cuire en deux fournées. Entassées, elles cuisent à la vapeur et restent grises.
 

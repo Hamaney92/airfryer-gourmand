@@ -39,7 +39,7 @@ faq:
     a: "200 °C est la température idéale pour dorer l'extérieur tout en gardant l'intérieur juteux."
 note: "Le piège qu'on voit tout le temps : vouloir bien cuire un steak haché fin. Au-delà de 8 minutes, il se dessèche à vitesse grand V. Notre repère : sors-le à 8 min pour un cœur encore rosé, laisse-le reposer 1 minute, et il finit de cuire tout seul en gardant son jus."
 pubDate: 2026-07-06
-updatedDate: 2026-07-12
+updatedDate: 2026-12-28
 ---
 
 Le steak haché à l'air fryer, c'est la solution express pour une viande **dorée dehors, juteuse dedans**, sans poêle qui éclabousse ni surveillance. Encore faut-il le bon temps de cuisson — trop, et il devient sec ; trop peu, et il reste cru au centre. Voici les réglages exacts, pour le frais comme pour le surgelé.
@@ -59,7 +59,7 @@ Le secret d'un steak qui ne sèche pas : une température élevée (200 °C) sur
 
 Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cuisson air fryer](/tableau-temps-cuisson-air-fryer/).
 
-**Une précision de sécurité qui compte** : contrairement à une pièce de bœuf entière, la viande hachée est contaminée à cœur, pas seulement en surface. Pour les enfants, les femmes enceintes et les personnes âgées, la recommandation officielle est **une cuisson à cœur complète (71 °C)**, pas saignante.
+**Une précision de sécurité qui compte** : contrairement à une pièce de bœuf entière, la viande hachée est contaminée à cœur, pas seulement en surface. Pour les enfants, les femmes enceintes et les personnes âgées, la recommandation officielle est **une cuisson à cœur complète (71 °C)**, pas saignante. Un [thermomètre à sonde](https://www.amazon.fr/dp/B01LXI5HYH/?tag=airfryergourm-21) à lecture instantanée le vérifie en deux secondes.
 
 ## Le creux au centre
 

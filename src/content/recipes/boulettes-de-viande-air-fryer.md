@@ -37,6 +37,7 @@ faq:
   - q: "Peut-on cuire les boulettes directement dans la sauce ?"
     a: "Mieux vaut les dorer d'abord au air fryer, puis les mijoter quelques minutes dans la sauce tomate. Elles gardent ainsi leur tenue et un extérieur doré."
 pubDate: 2026-07-20
+updatedDate: 2026-12-28
 ---
 
 Les boulettes de viande au air fryer, c'est le plat qui met tout le monde d'accord : **dorées tout autour, juteuses au centre**, sans les faire rouler dans une poêle grasse ni surveiller la cuisson. En 10 minutes, elles sont prêtes — nature, en sauce tomate ou dans un sandwich.
@@ -58,11 +59,11 @@ Retrouve tous les aliments et leurs réglages sur notre [tableau des temps de cu
 
 ## Le geste doré : secouer le panier
 
-Une boulette est ronde : posée immobile, seule sa base dore. La solution, c'est de **secouer le panier à mi-cuisson** (ou de retourner les boulettes) pour qu'elles roulent et présentent une nouvelle face à l'air chaud. Résultat : un doré uniforme, comme à la poêle mais sans le gras. Et surtout, **une seule couche** — entassées, elles cuisent à la vapeur.
+Une boulette est ronde : posée immobile, seule sa base dore. La solution, c'est de **secouer le panier à mi-cuisson** (ou de retourner les boulettes) pour qu'elles roulent et présentent une nouvelle face à l'air chaud. Résultat : un doré uniforme, comme à la poêle mais sans le gras. Et surtout, **une seule couche** — entassées, elles cuisent à la vapeur. Si tu cuis pour une grande tablée, un [air fryer double panier](/guides/meilleur-air-fryer-double-panier/) lance les boulettes et leur accompagnement en parallèle, au lieu d'enchaîner les fournées.
 
 ## L'astuce moelleux (boulettes maison)
 
-Pour des boulettes maison qui restent tendres, incorpore à la viande un peu de **pain de mie trempé dans du lait** (la panade) : il retient l'humidité et évite la boulette compacte et sèche. Et comme toute viande hachée, sors-les à **74 °C à cœur**.
+Pour des boulettes maison qui restent tendres, incorpore à la viande un peu de **pain de mie trempé dans du lait** (la panade) : il retient l'humidité et évite la boulette compacte et sèche. Et comme toute viande hachée, sors-les à **74 °C à cœur** — un [thermomètre](https://www.amazon.fr/dp/B01LXI5HYH/?tag=airfryergourm-21) le confirme en deux secondes, sans devoir les ouvrir.
 
 ## Comment les servir
 
