@@ -67,4 +67,5 @@ Le vrai atout de la banane rôtie, c'est qu'elle **caramélise seule**, grâce �
 
 - tiède, avec une boule de glace vanille (le combo chaud-froid) ;
 - sur un yaourt grec avec des noix et du miel ;
-- en topping d'un porridge ou de pancakes.
+- en topping d'un porridge ou de pancakes ;
+- dans le même esprit fruit rôti, la [pomme au four au air fryer](/recettes/pomme-au-four-air-fryer/), fondante à la cannelle.

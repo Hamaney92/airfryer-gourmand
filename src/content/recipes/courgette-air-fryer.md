@@ -69,4 +69,5 @@ Envie de plus ? Les 3 dernières minutes, saupoudre les courgettes de **parmesan
 
 - en accompagnement d'un [blanc de poulet au air fryer](/recettes/blanc-de-poulet-air-fryer/) ou d'un [saumon](/recettes/saumon-air-fryer/) ;
 - dans un bowl avec du riz et des pois chiches ;
+- avec des [carottes rôties au air fryer](/recettes/carotte-air-fryer/), pour un duo de légumes dorés ;
 - en apéro, avec une sauce yaourt-menthe.

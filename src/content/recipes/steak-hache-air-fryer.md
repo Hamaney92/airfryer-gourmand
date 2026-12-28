@@ -83,6 +83,7 @@ Si tu fais un cheeseburger : pose la tranche de fromage **sur les 60 dernières 
 
 - avec des [frites maison au air fryer](/recettes/frites-maison-air-fryer/), le duo évident ;
 - avec des [pommes de terre sautées au air fryer](/recettes/pommes-de-terre-sautees-air-fryer/) ;
-- avec des [haricots verts au air fryer](/recettes/haricots-verts-air-fryer/) pour une version plus légère.
+- avec des [haricots verts au air fryer](/recettes/haricots-verts-air-fryer/) pour une version plus légère ;
+- pour une pièce entière plutôt que hachée, le [rôti de bœuf au air fryer](/recettes/roti-de-boeuf-air-fryer/), avec son tableau de cuisson par poids.
 
 Pour cuire les steaks et les frites en même temps sans jongler, un [air fryer double panier](/guides/meilleur-air-fryer-double-panier/) fait les deux en parallèle.

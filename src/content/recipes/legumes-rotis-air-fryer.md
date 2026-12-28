@@ -69,4 +69,4 @@ Pour un plat homogène, coupe tous les légumes en **morceaux de taille similair
 
 - en accompagnement d'un [poulet rôti](/recettes/poulet-roti-air-fryer/) ou d'un [saumon au air fryer](/recettes/saumon-air-fryer/) ;
 - sur des pâtes, dans un bowl ou une salade tiède ;
-- pour des légumes individuels, vois la [courgette](/recettes/courgette-air-fryer/) et l'[aubergine au air fryer](/recettes/aubergine-air-fryer/).
+- pour des légumes individuels, vois la [courgette](/recettes/courgette-air-fryer/), l'[aubergine au air fryer](/recettes/aubergine-air-fryer/) et la [carotte rôtie au air fryer](/recettes/carotte-air-fryer/), sucrée et caramélisée.

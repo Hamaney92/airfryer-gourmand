@@ -1,6 +1,6 @@
 ---
 title: "Carottes au air fryer : rôties et caramélisées"
-metaTitle: "Carotte air fryer : temps de cuisson et température"
+metaTitle: "Carottes au air fryer : 15-18 min à 200 °C, rôties et caramélisées"
 description: "Le temps de cuisson exact des carottes au air fryer : 200 °C, 15 à 18 min, tendres et caramélisées. Rôties, glacées au miel ou en frites, l'accompagnement facile."
 category: "Legume"
 image: "/img/carotte-air-fryer.jpg"
@@ -38,7 +38,12 @@ faq:
     a: "Oui : coupez les carottes en bâtonnets fins, enrobez d'huile et d'épices, et cuisez 12 à 15 minutes à 200 °C en secouant à mi-cuisson. Une alternative saine et colorée aux frites classiques."
   - q: "Peut-on cuire des carottes surgelées au air fryer ?"
     a: "Oui, directement congelées : 15 à 18 minutes à 200 °C, en secouant à mi-cuisson. Épongez l'excès d'eau à mi-cuisson pour qu'elles dorent au lieu de cuire à la vapeur."
+  - q: "Faut-il éplucher les carottes avant de les rôtir ?"
+    a: "Pour des carottes classiques, oui : la peau devient un peu amère et irrégulière à la cuisson. Pour des carottes bio bien lavées et brossées, la peau fine peut rester — elle apporte même un côté rustique. L'essentiel reste une découpe régulière."
+  - q: "Comment conserver et réchauffer les carottes rôties ?"
+    a: "Elles se gardent 3 jours au réfrigérateur dans une boîte hermétique. Réchauffez-les 3 à 4 minutes à 200 °C : elles retrouvent leurs bords dorés, là où le micro-ondes les ramollirait."
 pubDate: 2026-08-27
+updatedDate: 2026-12-28
 ---
 
 Les carottes au air fryer, c'est l'accompagnement malin qu'on oublie trop souvent : **tendres à cœur, caramélisées et légèrement croustillantes sur les bords**, en un quart d'heure. La chaleur tournante concentre leur sucre naturel — bien plus savoureuses que bouillies.
