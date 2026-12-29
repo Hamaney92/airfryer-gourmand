@@ -11,7 +11,7 @@ cookTime: 40
 servings: 4
 image: "/img/poulet-roti-air-fryer.jpg"
 temp: "180 °C"
-quickAnswer: "Cuis un poulet entier 35 à 45 min à 180 °C au air fryer, en le retournant à mi-cuisson. Il est prêt quand la cuisse atteint 75 °C à cœur."
+quickAnswer: "Cuis un poulet entier 35 à 45 min à 180 °C au air fryer, en le retournant à mi-cuisson. Il est prêt quand le thermomètre affiche 75 °C à cœur à trois endroits : la partie la plus épaisse du blanc, l'intérieur de la cuisse et l'intérieur de l'aile, sans toucher l'os."
 ingredients:
   - "1 poulet entier (environ 1,2 à 1,5 kg)"
   - "2 c. à soupe d'huile d'olive"
@@ -24,7 +24,7 @@ steps:
   - "Préchauffe l'air fryer 3 min à 180 °C."
   - "Place le poulet poitrine vers le bas et cuis 20 min à 180 °C."
   - "Retourne-le (poitrine vers le haut) et poursuis 15 à 25 min selon la taille."
-  - "Vérifie la cuisson : la cuisse doit atteindre 75 °C à cœur. Laisse reposer 5 min avant de découper."
+  - "Vérifie la cuisson au thermomètre : 75 °C à cœur dans la partie la plus épaisse du blanc, l'intérieur de la cuisse et l'intérieur de l'aile, sans toucher l'os. Si un point est en dessous, poursuis la cuisson et revérifie. Laisse reposer 5 min avant de découper."
 tips:
   - "Sécher la peau avant cuisson est l'astuce numéro un pour le croustillant."
   - "Un poulet trop gros risque de toucher la résistance : choisis-le adapté à ton panier."
@@ -35,7 +35,7 @@ faq:
   - q: "À quelle température cuire un poulet au air fryer ?"
     a: "180 °C est idéal : assez chaud pour dorer la peau, assez doux pour que la chair reste juteuse."
   - q: "Comment savoir si le poulet est bien cuit ?"
-    a: "La température à cœur de la cuisse doit atteindre 75 °C, et le jus qui s'écoule doit être clair."
+    a: "Le thermomètre doit afficher 75 °C à cœur à trois endroits : la partie la plus épaisse du blanc, l'intérieur de la cuisse et l'intérieur de l'aile, sonde sans toucher l'os. Si un seul point est en dessous, il faut prolonger la cuisson et revérifier. Le jus clair est un signe encourageant, mais il ne suffit pas à lui seul à prouver la cuisson."
   - q: "Faut-il retourner le poulet ?"
     a: "Oui, commence poitrine vers le bas puis retourne à mi-cuisson pour une cuisson et un dorage uniformes."
 pubDate: 2026-07-06
@@ -49,7 +49,7 @@ Le secret d'un poulet qui ne sèche pas : une cuisson à 180 °C, un poulet bien
 
 À 180 °C, environ **30 minutes par kilo**, en retournant à mi-cuisson. Vérifie toujours la température à cœur : le poids seul ne suffit pas.
 
-| Poids du poulet | Température | Durée | À cœur (cuisse) |
+| Poids du poulet | Température | Durée | À cœur (3 points) |
 |---|---|---|---|
 | 1 kg | 180 °C | 30–35 min | 75 °C |
 | 1,2 kg | 180 °C | 35–40 min | 75 °C |
@@ -70,9 +70,9 @@ Mets le poulet **poitrine vers le bas pour la première moitié de la cuisson**.
 
 ## Où mesurer la température (et où ne pas la mesurer)
 
-Plante le thermomètre **dans la partie la plus épaisse de la cuisse, sans toucher l'os**. L'os conduit la chaleur et donne une lecture faussement haute. 75 °C à la cuisse = poulet cuit ; le blanc, lui, est déjà à bonne température.
+Pour une volaille entière, un seul point de mesure ne suffit pas : plante le thermomètre à **trois endroits — la partie la plus épaisse du blanc, l'intérieur de la cuisse et l'intérieur de l'aile — sans toucher l'os**. L'os conduit la chaleur et donne une lecture faussement haute. Le poulet est cuit quand les trois points affichent 75 °C ; si un seul est en dessous, poursuis la cuisson et revérifie.
 
-Sans thermomètre : pique la jointure cuisse-carcasse, le jus doit être **clair, pas rosé**, et la cuisse doit bouger librement.
+Sans thermomètre, aucun signe ne garantit la cuisson : un jus **clair, pas rosé**, à la jointure cuisse-carcasse et une cuisse qui bouge librement sont de bons signes, mais le jus clair seul ne suffit pas. En cas de doute, prolonge la cuisson de quelques minutes.
 
 ## Le repos de 10 minutes
 
