@@ -22,6 +22,7 @@ export const CATEGORIES: Record<string, { slug: string; label: string }> = {
   'Plat': { slug: 'plats', label: 'Plats' },
   'Accompagnement': { slug: 'accompagnements', label: 'Accompagnements' },
   'Œufs': { slug: 'oeufs', label: 'Œufs' },
+  'Bébé': { slug: 'bebe', label: 'Bébé & DME' },
 };
 
 // Certaines recettes (surtout les récentes) écrivent leur catégorie au pluriel
