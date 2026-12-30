@@ -1,0 +1,65 @@
+---
+import Base from '../../layouts/Base.astro';
+
+const title = "Repas bébé & DME à l'air fryer : le guide par âge (6-12 mois)";
+const description = "DME à l'air fryer : principes, sécurité et réglages par âge, de 6 à 12 mois. Textures fondantes, test d'écrasement, aucun sel ni sucre ni miel avant 1 an, repères Santé publique France.";
+
+const tranches = [
+  ["6-8 mois", "Bâtonnets épais, format doigt d'adulte, qui s'écrasent entre pouce et index", "Précuisson vapeur 5 min, puis 170 °C, 12-15 min"],
+  ["8-10 mois", "Doigts et morceaux mous à saisir, pince pouce-index en développement", "180 °C, 12-14 min, 75 °C à cœur pour les viandes"],
+  ["10-12 mois", "Petits morceaux tendres à mâcher, repas proches de la table familiale, sans sel", "Réglages par recette — la troisième recette du pilote paraît le 1er janvier"],
+];
+const articleSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: title,
+  description,
+  author: { '@type': 'Organization', name: 'L’équipe Airfryer Gourmand', url: 'https://airfryergourmand.fr/a-propos/' },
+  publisher: { '@type': 'Organization', name: 'Airfryer Gourmand', url: 'https://airfryergourmand.fr/' },
+  datePublished: '2026-12-30',
+};
+---
+<Base title={title} description={description}>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(articleSchema)} />
+  <div class="wrap">
+    <article class="article">
+      <p class="crumb"><a href="/">Accueil</a> › Dossiers › Repas bébé &amp; DME</p>
+      <h1>Repas bébé &amp; DME à l’air fryer : le guide par âge</h1>
+      <p>La diversification menée par l’enfant (DME) demande des morceaux fondants, sûrs et faciles à attraper, préparés chaque jour. L’air fryer peut y aider — à condition de l’utiliser à l’inverse de son usage habituel : on n’y cherche pas le croustillant, mais une surface souple qui se tient en main et un cœur fondant. Cette page est le pilier de notre section <a href="/categorie/bebe/">Bébé &amp; DME</a> : les principes, les garde-fous et les réglages par âge, puis les recettes du pilote, une par tranche d’âge.</p>
+
+      <h2>Les garde-fous, avant toute recette</h2>
+      <ul>
+        <li><strong>Sources officielles uniquement.</strong> Les repères d’âge, de textures et de sécurité de cette section suivent Santé publique France et le PNNS (guide « Pas à pas, votre enfant mange comme un grand »), jamais les seules habitudes des blogs de recettes.</li>
+        <li><strong>Aucun sel ajouté, aucun sucre ajouté, aucun miel avant 12 mois.</strong> Le miel est exclu avant 1 an en raison du risque de botulisme infantile ; le sel et le sucre ajoutés s’évitent le plus longtemps possible.</li>
+        <li><strong>Le test d’écrasement.</strong> Tout morceau servi doit s’écraser facilement entre le pouce et l’index de l’adulte. S’il résiste, il retourne cuire — quel que soit le temps écoulé.</li>
+        <li><strong>Formats anti-fausse-route.</strong> Bâtonnets et doigts allongés au début ; jamais de formes rondes entières (boulettes rondes, raisins entiers) sans coupe dans la longueur.</li>
+        <li><strong>Températures à cœur vérifiées.</strong> Viandes et volailles : 75 °C au centre de la partie la plus épaisse, mesurés au thermomètre de cuisine.</li>
+        <li><strong>Allergènes, prudemment.</strong> Santé publique France indique que les allergènes (œuf, arachide, fruits à coque en poudre, gluten) peuvent être introduits dès 4-6 mois, un aliment à la fois. En cas de doute ou d’antécédent familial, l’avis du pédiatre prime.</li>
+        <li><strong>Toujours assis, toujours surveillé.</strong> Bébé mange assis bien droit dans sa chaise, sous la surveillance constante d’un adulte.</li>
+      </ul>
+      <p><strong>Ce guide est informatif, pas médical.</strong> Il ne remplace ni le pédiatre ni le médecin de votre enfant : pour toute question sur l’introduction d’un aliment, une allergie ou le rythme de votre bébé, adressez-vous à eux.</p>
+
+      <h2>Les réglages par âge</h2>
+      <dl>
+        {tranches.map(([age, texture, reglages]) => (
+          <>
+            <dt><strong>{age}</strong> · {texture}</dt>
+            <dd style="margin:0 0 12px">{reglages}</dd>
+          </>
+        ))}
+      </dl>
+      <p>Le principe constant : plus l’enfant est jeune, plus la température baisse et plus le fondant prime sur la couleur. Les durées sont des points de départ — le test d’écrasement et le thermomètre décident, pas le minuteur.</p>
+
+      <h2>Les recettes du pilote, par tranche d’âge</h2>
+      <ul>
+        <li><strong>6-8 mois</strong> · <a href="/recettes/batonnets-legumes-dme-air-fryer/">Bâtonnets de légumes DME à l’air fryer</a> — patate douce et carotte précuites à la vapeur, finies fondantes à 170 °C.</li>
+        <li><strong>8-10 mois</strong> · <a href="/recettes/boulettes-poulet-dme-air-fryer/">Boulettes de poulet DME à l’air fryer</a> — des doigts de poulet et courgette, 75 °C à cœur vérifiés au thermomètre.</li>
+        <li><strong>10-12 mois</strong> · la troisième recette du pilote paraît le 1er janvier 2027 et sera ajoutée ici dès sa publication.</li>
+      </ul>
+      <p>Ce lot de trois recettes et ce guide forment un pilote : leurs résultats dans Search Console seront lus à 14 et 30 jours avant toute extension de la section.</p>
+
+      <h2>Et pour les parents ?</h2>
+      <p>Les mêmes légumes, en version familiale assaisonnée, sont dans nos recettes de <a href="/recettes/carotte-air-fryer/">carotte à l’air fryer</a> et le <a href="/tableau-temps-cuisson-air-fryer/">tableau des temps de cuisson</a> regroupe tous les réglages du site. Le thermomètre de cuisine, indispensable ici, fait partie des <a href="/guides/accessoires-air-fryer/">accessoires qui comptent vraiment</a>.</p>
+    </article>
+  </div>
+</Base>
