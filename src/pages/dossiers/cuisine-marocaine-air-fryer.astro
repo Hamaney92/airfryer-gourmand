@@ -1,0 +1,95 @@
+---
+import Base from '../../layouts/Base.astro';
+
+const title = "Cuisine marocaine à l'air fryer : le guide des recettes";
+const description = "Cuisine marocaine à l'air fryer : batbout, kefta, maakouda, bricks, briouates, chermoula et douceurs, avec les réglages vérifiés de chaque recette et les gestes qui comptent.";
+
+const reglages = [
+  ["Batbout", "Pain marocain qui gonfle en poche", "180 °C, 10-12 min, retourné à mi-cuisson"],
+  ["Harcha", "Galette de semoule dorée, sans poêle", "170 °C, 12-14 min, retournée délicatement"],
+  ["Msemen farci", "Feuilleté farci, croustillant sans bain d'huile", "180 °C, 10-12 min"],
+  ["Bricks à la viande", "Feuille de brick dorée au pinceau d'huile", "180 °C, 12 min, retournées à mi-cuisson"],
+  ["Bricks thon et œuf", "La version rapide du ftour", "180 °C, 7-8 min"],
+  ["Briouates aux crevettes", "Triangles épicés, feuille qui reste croustillante", "180 °C, 8-10 min"],
+  ["Briouates poulet et fromage", "Triangles fondants, garniture qui ne coule pas", "180 °C, 12-15 min"],
+  ["Mini pastillas au poulet", "Feuilleté sucré-salé en format individuel", "180 °C, 10-12 min"],
+  ["Kefta", "Brochettes de bœuf haché aux herbes", "200 °C, 10-12 min, 71 °C à cœur"],
+  ["Maakouda", "Galettes de pommes de terre du ftour, sans friture", "200 °C, 12-15 min, retournées à mi-cuisson"],
+  ["Poulet à la chermoula", "Marinade coriandre, citron et épices", "190 °C, 20-25 min"],
+  ["Sardines à la chermoula", "Poisson mariné, peau qui grille légèrement", "190 °C, 10-12 min"],
+  ["Cornes de gazelle", "Pâte fine et cœur d'amande à la fleur d'oranger", "160 °C, 11-13 min"],
+  ["Cigares aux amandes et au miel", "Croustillant léger, miel versé à la sortie", "180 °C, 8-10 min"],
+];
+const articleSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: title,
+  description,
+  author: { '@type': 'Organization', name: 'L’équipe Airfryer Gourmand', url: 'https://airfryergourmand.fr/a-propos/' },
+  publisher: { '@type': 'Organization', name: 'Airfryer Gourmand', url: 'https://airfryergourmand.fr/' },
+  datePublished: '2027-01-02',
+};
+---
+<Base title={title} description={description}>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(articleSchema)} />
+  <div class="wrap">
+    <article class="article">
+      <p class="crumb"><a href="/">Accueil</a> › Dossiers › Cuisine marocaine</p>
+      <h1>Cuisine marocaine à l’air fryer : le guide des recettes</h1>
+      <p>La cuisine marocaine compte beaucoup de plats qui passent traditionnellement par la poêle, le grill ou le bain de friture : batbout à la poêle, maakouda et bricks frits, kefta grillée. L’air fryer reprend ces trois cuissons avec un simple voile d’huile — à condition de garder les gestes qui font le plat : la double levée du batbout, la chermoula qui marine avant de cuire, la feuille de brick travaillée vite avant qu’elle ne sèche. Cette page est le pilier de notre section cuisine marocaine : les principes, les réglages vérifiés recette par recette, puis toutes nos recettes marocaines et maghrébines pensées ou adaptées pour l’air fryer.</p>
+
+      <h2>Ce que l’air fryer change — et ce qu’il ne change pas</h2>
+      <ul>
+        <li><strong>La friture devient un voile d’huile.</strong> Maakouda, bricks et briouates dorent avec un passage au pinceau ou une vaporisation d’huile, sans bain : la croûte se forme, le cœur reste moelleux, et la cuisine ne garde pas l’odeur de friture un soir de ftour.</li>
+        <li><strong>Le grill se remplace, la marinade non.</strong> Kefta, poulet et sardines gagnent leurs bords dorés à la chaleur tournante, mais la chermoula — coriandre, persil, ail, citron, cumin, paprika — se prépare toujours à l’avance et marine avant cuisson : c’est elle qui fait le goût, pas l’appareil.</li>
+        <li><strong>Les pains demandent la même patience.</strong> Batbout et msemen gardent leurs levées et leurs repos : l’air fryer cuit le pain, il ne lève pas la pâte à votre place. Un disque régulier et un panier préchauffé font la poche du batbout.</li>
+        <li><strong>La feuille de brick se travaille vite.</strong> Elle sèche à l’air en quelques minutes : on la garde sous un linge légèrement humide, on plie, on huile au pinceau et on enfourne aussitôt, en une seule couche.</li>
+        <li><strong>Les ingrédients se trouvent en France.</strong> Semoule fine, feuilles de brick, citron confit, fleur d’oranger, ras el-hanout et herbes fraîches sont en grande surface ou en épicerie orientale : chaque recette de la section indique ses équivalences quand un produit manque.</li>
+      </ul>
+
+      <h2>Les réglages, recette par recette</h2>
+      <dl>
+        {reglages.map(([plat, note, reglage]) => (
+          <>
+            <dt><strong>{plat}</strong> · {note}</dt>
+            <dd style="margin:0 0 12px">{reglage}</dd>
+          </>
+        ))}
+      </dl>
+      <p>Ces réglages sont ceux, vérifiés, de chaque fiche liée ci-dessous : ils valent pour les formats indiqués dans la recette. Une pièce plus épaisse ou un panier plus rempli demande quelques minutes de plus — le <a href="/tableau-temps-cuisson-air-fryer/">tableau des temps de cuisson</a> regroupe tous les réglages du site.</p>
+
+      <h2>Pains et galettes</h2>
+      <ul>
+        <li><a href="/recettes/batbout-air-fryer/">Batbout à l’air fryer</a> — le petit pain marocain moelleux qui gonfle en poche, sans rester devant la poêle.</li>
+        <li><a href="/recettes/harcha-air-fryer/">Harcha à l’air fryer</a> — la galette de semoule du petit-déjeuner et du goûter, dorée sans poêle à surveiller.</li>
+        <li><a href="/recettes/msemen-farci-air-fryer/">Msemen farci à l’air fryer</a> — le feuilleté marocain en version farcie, croustillant sans bain d’huile.</li>
+      </ul>
+
+      <h2>Feuilletés du ftour et de l’apéritif</h2>
+      <ul>
+        <li><a href="/recettes/bricks-a-la-viande-air-fryer/">Bricks à la viande à l’air fryer</a> — pliage, garniture qui ne coule pas et astuce anti-éclatement.</li>
+        <li><a href="/recettes/bricks-thon-oeuf-air-fryer/">Bricks thon et œuf à l’air fryer</a> — la version express, 7 à 8 minutes à 180 °C.</li>
+        <li><a href="/recettes/briouates-crevettes-air-fryer/">Briouates aux crevettes à l’air fryer</a> — triangles épicés à la chermoula légère.</li>
+        <li><a href="/recettes/briouates-poulet-fromage-air-fryer/">Briouates poulet et fromage à l’air fryer</a> — le fondant du fromage, la feuille qui reste croustillante.</li>
+        <li><a href="/recettes/mini-pastillas-poulet-air-fryer/">Mini pastillas au poulet à l’air fryer</a> — le sucré-salé cannelle et amandes en format individuel.</li>
+      </ul>
+
+      <h2>Plats et grillades</h2>
+      <ul>
+        <li><a href="/recettes/kefta-air-fryer/">Kefta à l’air fryer</a> — brochettes de bœuf haché aux herbes, dorées et juteuses, 71 °C à cœur.</li>
+        <li><a href="/recettes/maakouda-air-fryer/">Maakouda à l’air fryer</a> — les galettes de pommes de terre du ftour, dorées sans friture.</li>
+        <li><a href="/recettes/poulet-chermoula-air-fryer/">Poulet à la chermoula à l’air fryer</a> — la marinade marocaine classique, en cuisson directe au panier.</li>
+        <li><a href="/recettes/sardines-chermoula-air-fryer/">Sardines à la chermoula à l’air fryer</a> — le poisson des tables marocaines, mariné puis grillé légèrement.</li>
+      </ul>
+
+      <h2>Douceurs</h2>
+      <ul>
+        <li><a href="/recettes/cornes-de-gazelle-air-fryer/">Cornes de gazelle à l’air fryer</a> — cuisson douce à 160 °C pour garder la pâte claire et le cœur d’amande fondant.</li>
+        <li><a href="/recettes/cigares-amandes-miel-air-fryer/">Cigares aux amandes et au miel à l’air fryer</a> — croustillant léger, miel versé à la sortie du panier.</li>
+      </ul>
+
+      <h2>Composer un ftour à l’air fryer</h2>
+      <p>Un ftour se joue sur l’enchaînement des fournées : commencez par ce qui se réchauffe le mieux (maakouda, 6 à 8 min à 180 °C), enchaînez les feuilletés (bricks et briouates, une seule couche à la fois), terminez par les grillades servies aussitôt (kefta, sardines) et gardez le batbout tiède sous un linge. Pour une grande tablée, un panier large évite les fournées multiples — voir notre guide de l’<a href="/guides/air-fryer-xxl-familial/">air fryer XXL familial</a>. La section grandira au fil des recettes : chaque nouvelle recette marocaine du site rejoindra cette page.</p>
+    </article>
+  </div>
+</Base>
